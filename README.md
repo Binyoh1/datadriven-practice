@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
 | [Beyond the Signup](./practice/spark/beyond-the-signup) | Spark | Hard | 2026-11-22 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-11-22 |
 | [Busiest Pipeline Month](./practice/spark/busiest-pipeline-month) | Spark | Medium | 2026-11-22 |
