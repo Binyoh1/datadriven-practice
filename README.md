@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
 | [Unbroken](./practice/python/unbroken) | Python | Hard | 2026-11-13 |
 | [The Table That Lies](./practice/data_modeling/the-table-that-lies) | Data Modeling | Easy | 2026-11-12 |
