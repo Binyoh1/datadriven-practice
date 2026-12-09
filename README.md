@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-11-26 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-11-26 |
 | [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-11-26 |
 | [Where the Data Breaks](./practice/spark/where-the-data-breaks) | Spark | Medium | 2026-11-26 |
