@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-11-30 |
 | [Service Reliability Tiers](./practice/spark/service-reliability-tiers) | Spark | Hard | 2026-11-29 |
 | [Service Reliability Tiers](./practice/sql/service-reliability-tiers) | SQL | Hard | 2026-11-29 |
 | [Top Campaign by User Revenue](./practice/spark/top-campaign-by-user-revenue) | Spark | Medium | 2026-11-29 |
