@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High Water](./practice/python/high-water) | Python | Easy | 2026-11-27 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-11-27 |
 | [Best in Show](./practice/spark/best-in-show) | Spark | Medium | 2026-11-26 |
 | [Best in Show](./practice/sql/best-in-show) | SQL | Medium | 2026-11-26 |
