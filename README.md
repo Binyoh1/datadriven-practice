@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-12-08 |
 | [Both Ways](./practice/spark/both-ways) | Spark | Medium | 2026-12-08 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-12-08 |
 | [Returning Buyers](./practice/spark/returning-buyers) | Spark | Hard | 2026-12-08 |
