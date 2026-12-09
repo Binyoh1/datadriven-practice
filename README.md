@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
 | [The Score Sorter](./practice/python/the-score-sorter) | Python | Medium | 2026-11-01 |
 | [Click-Through by Campaign](./practice/spark/click-through-by-campaign) | Spark | Medium | 2026-11-01 |
 | [The Freshest Record](./practice/spark/the-freshest-record) | Spark | Medium | 2026-10-31 |
