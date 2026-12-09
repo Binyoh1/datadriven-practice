@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Watch Time by Format](./practice/spark/average-watch-time-by-format) | Spark | Easy | 2026-10-22 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-10-22 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
 | [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-10-21 |
