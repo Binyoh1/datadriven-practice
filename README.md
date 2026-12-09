@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-02 |
 | [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-02 |
 | [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-12-02 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
