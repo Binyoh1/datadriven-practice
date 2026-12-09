@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-10-26 |
 | [Alert Count by Severity Tier](./practice/spark/alert-count-by-severity-tier) | Spark | Easy | 2026-10-25 |
 | [The High and the Low](./practice/spark/the-high-and-the-low) | Spark | Hard | 2026-10-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-10-25 |
