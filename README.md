@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-10-13 |
 | [Build Success vs Failure by Repo](./practice/spark/build-success-vs-failure-by-repo) | Spark | Medium | 2026-10-13 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
 | [Platform Speed](./practice/spark/platform-speed) | Spark | Medium | 2026-10-12 |
