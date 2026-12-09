@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Highest Daily Spend](./practice/spark/highest-daily-spend) | Spark | Hard | 2026-11-19 |
 | [Highest Daily Spend](./practice/sql/highest-daily-spend) | SQL | Hard | 2026-11-19 |
 | [Largest Group](./practice/spark/largest-group) | Spark | Easy | 2026-11-19 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-11-19 |
