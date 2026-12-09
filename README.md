@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-14 |
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
