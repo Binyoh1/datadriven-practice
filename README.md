@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cost Density Extremes](./practice/spark/cost-density-extremes) | Spark | Medium | 2026-11-30 |
 | [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Medium | 2026-11-30 |
 | [The Dormant Accounts](./practice/spark/the-dormant-accounts) | Spark | Hard | 2026-11-30 |
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Hard | 2026-11-30 |
