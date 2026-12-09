@@ -19,6 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
 | [Unbroken](./practice/python/unbroken) | Python | Hard | 2026-11-13 |
 | [The Table That Lies](./practice/data_modeling/the-table-that-lies) | Data Modeling | Easy | 2026-11-12 |
+| [Radio Silence](./practice/spark/radio-silence) | Spark | Hard | 2026-11-12 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-11-11 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-11 |
