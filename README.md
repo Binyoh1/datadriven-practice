@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-11-20 |
 | [Build Success Rate by Trigger](./practice/spark/build-success-rate-by-trigger) | Spark | Easy | 2026-11-20 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-11-20 |
 | [First Light](./practice/spark/first-light) | Spark | Hard | 2026-11-20 |
