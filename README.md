@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-08 |
 | [The Rotated Array](./practice/python/the-rotated-array) | Python | Medium | 2026-12-08 |
 | [Top Repos by Successful Builds](./practice/spark/top-repos-by-successful-builds) | Spark | Easy | 2026-12-08 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-08 |
