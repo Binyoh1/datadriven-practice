@@ -1,0 +1,500 @@
+{
+  "tables": [
+    {
+      "name": "fct_order_lines",
+      "columns": [
+        {
+          "name": "order_line_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "order_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "product_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "quantity",
+          "type": "INT"
+        },
+        {
+          "name": "line_revenue",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "line_discount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "truck_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "operating_location_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "order_timestamp",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "fct_orders",
+      "columns": [
+        {
+          "name": "order_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "payment_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "order_revenue",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "order_discount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "truck_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "operating_location_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "order_timestamp"
+        }
+      ]
+    },
+    {
+      "name": "dim_customers",
+      "columns": [
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "customer_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "customer_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "customer_sex",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_menus",
+      "columns": [
+        {
+          "name": "menu_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "menu_id",
+          "type": "UUID"
+        },
+        {
+          "name": "menu_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_operating_locations",
+      "columns": [
+        {
+          "name": "operating_location_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "location_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "gps_latitude",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "gps_longitude",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_trucks",
+      "columns": [
+        {
+          "name": "truck_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "truck_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "plate_number",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "menu_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "mpg",
+          "type": "FLOAT"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_truck_operators",
+      "columns": [
+        {
+          "name": "operator_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "operator_id",
+          "type": "UUID"
+        },
+        {
+          "name": "operator_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "salary",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "truck_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "registered_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_products",
+      "columns": [
+        {
+          "name": "product_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "product_id",
+          "type": "UUID"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "added_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "bridge_menu_listings",
+      "columns": [
+        {
+          "name": "menu_listing_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "menu_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "product_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "selling_price",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "unit_cost",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fct_order_lines",
+        "column": "customer_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_customers",
+        "column": "customer_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_orders",
+        "column": "customer_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_customers",
+        "column": "customer_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_orders",
+        "column": "operating_location_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_operating_locations",
+        "column": "operating_location_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_order_lines",
+        "column": "operating_location_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_operating_locations",
+        "column": "operating_location_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_order_lines",
+        "column": "truck_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_trucks",
+        "column": "truck_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_orders",
+        "column": "truck_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_trucks",
+        "column": "truck_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_order_lines",
+        "column": "order_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "fct_orders",
+        "column": "order_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_truck_operators",
+        "column": "truck_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_trucks",
+        "column": "truck_key"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_order_lines",
+        "column": "product_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_products",
+        "column": "product_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "bridge_menu_listings",
+        "column": "product_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_products",
+        "column": "product_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "bridge_menu_listings",
+        "column": "menu_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_menus",
+        "column": "menu_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_trucks",
+        "column": "menu_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_menus",
+        "column": "menu_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
