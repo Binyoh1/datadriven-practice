@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pipeline Overhead by Environment](./practice/spark/pipeline-overhead-by-environment) | Spark | Medium | 2026-10-26 |
 | [Pipeline Overhead by Environment](./practice/sql/pipeline-overhead-by-environment) | SQL | Medium | 2026-10-26 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-10-26 |
 | [Alert Count by Severity Tier](./practice/spark/alert-count-by-severity-tier) | Spark | Easy | 2026-10-25 |
