@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [All Told](./practice/python/all-told) | Python | Easy | 2026-11-02 |
 | [The High Mark](./practice/python/the-high-mark) | Python | Medium | 2026-11-02 |
 | [The Runner-Up](./practice/python/the-runner-up) | Python | Medium | 2026-11-02 |
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
