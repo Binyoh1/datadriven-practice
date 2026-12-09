@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-10-21 |
 | [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Easy | 2026-10-21 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-10-21 |
 | [Distinct Product Categories](./practice/spark/distinct-product-categories) | Spark | Easy | 2026-10-21 |
