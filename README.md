@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
 | [The Portfolio](./practice/python/the-portfolio) | Python | Hard | 2026-11-28 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-11-28 |
 | [Where the Line Breaks](./practice/python/where-the-line-breaks) | Python | Hard | 2026-11-28 |
