@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Quarters Apart](./practice/spark/quarters-apart) | Spark | Hard | 2026-12-04 |
 | [The Loudest in the Room](./practice/spark/the-loudest-in-the-room) | Spark | Easy | 2026-12-03 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-12-03 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-12-03 |
