@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-11-28 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-11-28 |
 | [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-11-28 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-11-28 |
