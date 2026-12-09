@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-12-01 |
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-12-01 |
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-12-01 |
 | [Double Vision](./practice/spark/double-vision) | Spark | Medium | 2026-12-01 |
