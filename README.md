@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-12-01 |
 | [Double Vision](./practice/spark/double-vision) | Spark | Medium | 2026-12-01 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-01 |
 | [Against the Clock](./practice/spark/against-the-clock) | Spark | Hard | 2026-12-01 |
