@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Under the Line](./practice/spark/under-the-line) | Spark | Hard | 2026-12-09 |
 | [Under the Line](./practice/sql/under-the-line) | SQL | Hard | 2026-12-09 |
 | [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-12-09 |
 | [Detect Outliers](./practice/python/detect-outliers) | Python | Easy | 2026-12-09 |
