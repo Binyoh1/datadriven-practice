@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
 | [The Slow Build](./practice/spark/the-slow-build) | Spark | Medium | 2026-11-25 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-11-25 |
 | [Cloud Cost Breakdown by Provider](./practice/spark/cloud-cost-breakdown-by-provider) | Spark | Medium | 2026-11-25 |
