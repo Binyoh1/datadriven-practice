@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-12-03 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-12-03 |
 | [Where The Rows Go](./practice/spark/where-the-rows-go) | Spark | Hard | 2026-12-03 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-12-03 |
