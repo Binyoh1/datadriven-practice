@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-10-20 |
 | [The Retail Blueprint](./practice/data_modeling/the-retail-blueprint) | Data Modeling | Medium | 2026-10-19 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-19 |
 | [Above Category Average](./practice/spark/above-category-average) | Spark | Medium | 2026-10-19 |
