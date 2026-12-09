@@ -18,6 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Pipeline Overhead by Environment](./practice/sql/pipeline-overhead-by-environment) | SQL | Medium | 2026-10-26 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-10-26 |
 | [Alert Count by Severity Tier](./practice/spark/alert-count-by-severity-tier) | Spark | Easy | 2026-10-25 |
+| [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-10-25 |
 | [The High and the Low](./practice/spark/the-high-and-the-low) | Spark | Hard | 2026-10-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-10-25 |
 | [Fastest Regions by Latency](./practice/spark/fastest-regions-by-latency) | Spark | Easy | 2026-10-24 |
