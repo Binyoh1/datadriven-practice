@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-11-03 |
 | [The Full Picture](./practice/spark/the-full-picture) | Spark | Hard | 2026-11-03 |
 | [The Full Picture](./practice/sql/the-full-picture) | SQL | Hard | 2026-11-03 |
 | [Shared Category Purchasers](./practice/spark/shared-category-purchasers) | Spark | Medium | 2026-11-02 |
