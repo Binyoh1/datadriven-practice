@@ -1,0 +1,98 @@
+{
+  "tables": [
+    {
+      "name": "dim_customers",
+      "properties": {
+        "updatePattern": "upsert"
+      },
+      "columns": [
+        {
+          "name": "customer_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "first_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "last_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "customer_address_history",
+      "properties": {
+        "updatePattern": "append"
+      },
+      "columns": [
+        {
+          "name": "address_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "customer_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "address_line",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "postal_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_current",
+          "type": "BOOLEAN"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "customer_address_history",
+        "column": "customer_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_customers",
+        "column": "customer_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
