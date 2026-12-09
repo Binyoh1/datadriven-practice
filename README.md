@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Ebb and Flow](./practice/spark/ebb-and-flow) | Spark | Hard | 2026-12-09 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-12-09 |
 | [Under the Line](./practice/spark/under-the-line) | Spark | Hard | 2026-12-09 |
 | [Under the Line](./practice/sql/under-the-line) | SQL | Hard | 2026-12-09 |
