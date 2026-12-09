@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Speed and Substance](./practice/sql/speed-and-substance) | SQL | Hard | 2026-11-30 |
 | [The Steady Few](./practice/spark/the-steady-few) | Spark | Medium | 2026-11-30 |
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-11-30 |
 | [The Single Bit](./practice/python/the-single-bit) | Python | Easy | 2026-11-30 |
