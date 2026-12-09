@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Biggest Deployment Decline](./practice/spark/biggest-deployment-decline) | Spark | Medium | 2026-11-24 |
 | [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
 | [Category Buyers](./practice/spark/category-buyers) | Spark | Easy | 2026-11-23 |
