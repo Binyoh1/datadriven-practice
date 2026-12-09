@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-11-15 |
 | [Market Share](./practice/spark/market-share) | Spark | Hard | 2026-11-15 |
 | [Market Share](./practice/sql/market-share) | SQL | Hard | 2026-11-15 |
 | [Across the Aisles](./practice/spark/across-the-aisles) | Spark | Hard | 2026-11-15 |
