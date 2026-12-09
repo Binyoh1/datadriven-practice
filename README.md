@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-12-03 |
 | [The Upper Rungs](./practice/spark/the-upper-rungs) | Spark | Easy | 2026-12-03 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-12-03 |
 | [Feature Flag Engagement Impact](./practice/spark/feature-flag-engagement-impact) | Spark | Hard | 2026-12-03 |
