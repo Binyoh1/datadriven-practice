@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-12-06 |
 | [The Mirror Image](./practice/python/the-mirror-image) | Python | Easy | 2026-12-06 |
 | [Low-Volume Stream Topics](./practice/spark/low-volume-stream-topics) | Spark | Easy | 2026-12-06 |
