@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Version Parade](./practice/python/the-version-parade) | Python | Medium | 2026-12-07 |
 | [Shared Endpoints](./practice/spark/shared-endpoints) | Spark | Medium | 2026-12-07 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
 | [Above Average](./practice/spark/above-average) | Spark | Medium | 2026-12-06 |
