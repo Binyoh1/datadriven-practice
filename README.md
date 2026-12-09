@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Medium | 2026-12-09 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-12-09 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-12-09 |
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-12-09 |
