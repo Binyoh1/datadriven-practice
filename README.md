@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Cannibalization Report](./practice/spark/the-cannibalization-report) | Spark | Hard | 2026-12-04 |
 | [The Cannibalization Report](./practice/sql/the-cannibalization-report) | SQL | Hard | 2026-12-04 |
 | [Quarters Apart](./practice/spark/quarters-apart) | Spark | Hard | 2026-12-04 |
 | [The Loudest in the Room](./practice/spark/the-loudest-in-the-room) | Spark | Easy | 2026-12-03 |
