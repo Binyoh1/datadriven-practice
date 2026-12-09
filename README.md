@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-11 |
 | [High-Value Electronics](./practice/spark/high-value-electronics) | Spark | Hard | 2026-11-11 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-11 |
 | [Services With Most Checks in 2025](./practice/spark/services-with-most-checks-in-year-1) | Spark | Hard | 2026-11-10 |
