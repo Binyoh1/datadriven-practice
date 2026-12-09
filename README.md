@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [New vs Returning User Share](./practice/sql/new-vs-returning-user-share) | SQL | Hard | 2026-11-08 |
 | [Open Wounds](./practice/spark/open-wounds) | Spark | Hard | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Peak Spending Month](./practice/spark/peak-spending-month) | Spark | Easy | 2026-11-07 |
