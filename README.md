@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Feature Vote Winner](./practice/spark/feature-vote-winner) | Spark | Hard | 2026-10-24 |
 | [Feature Vote Winner](./practice/sql/feature-vote-winner) | SQL | Hard | 2026-10-24 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-22 |
