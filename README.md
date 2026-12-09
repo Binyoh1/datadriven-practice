@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Spend 2025 Campaigns](./practice/spark/high-spend-year-1-campaigns) | Spark | Medium | 2026-10-16 |
 | [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-10-16 |
 | [Above Their Station](./practice/spark/above-their-station) | Spark | Medium | 2026-10-15 |
 | [Above Their Station](./practice/sql/above-their-station) | SQL | Medium | 2026-10-15 |
