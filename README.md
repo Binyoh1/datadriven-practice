@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Medium | 2026-12-09 |
 | [Weekend Warriors](./practice/spark/weekend-warriors) | Spark | Medium | 2026-12-08 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-08 |
 | [Who We Reached](./practice/spark/who-we-reached) | Spark | Medium | 2026-12-08 |

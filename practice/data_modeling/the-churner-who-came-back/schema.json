@@ -1,0 +1,446 @@
+{
+  "tables": [
+    {
+      "name": "dim_subscribers",
+      "columns": [
+        {
+          "name": "subscriber_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "subbscriber_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "subscriber_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "registered_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "account_status",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_subscription_tiers",
+      "columns": [
+        {
+          "name": "tier_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "tier_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "tier_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "tier_description",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "dim_subscription_plans",
+      "columns": [
+        {
+          "name": "plan_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "plan_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "tier_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "plan_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "plan_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "billing_period",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "max_headcount",
+          "type": "INT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "dim_regions",
+      "columns": [
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_province",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country_code",
+          "type": "CHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "reporting_region",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_subscriptions",
+      "columns": [
+        {
+          "name": "subscription_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "subscription_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "subscriber_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "original_plan_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "prev_subscription_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "started_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "ended_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "subscription_status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "fct_subscription_events",
+      "columns": [
+        {
+          "name": "event_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "event_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "subscription_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "event_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "prev_plan_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "new_plan_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "recorded_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "effective_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "fct_monthly_snapshots",
+      "columns": [
+        {
+          "name": "snapshot_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "snapshot_date",
+          "type": "DATE"
+        },
+        {
+          "name": "subscription_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "plan_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "subscription_status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "mrr_amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "currency_code",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_plan_prices",
+      "columns": [
+        {
+          "name": "price_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "plan_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "billing_period",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "effective_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "effective_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_current",
+          "type": "BOOLEAN"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "dim_subscription_plans",
+        "column": "tier_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_subscription_tiers",
+        "column": "tier_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_subscriptions",
+        "column": "subscriber_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_subscribers",
+        "column": "subscriber_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_subscriptions",
+        "column": "original_plan_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_subscription_plans",
+        "column": "plan_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_subscription_events",
+        "column": "subscription_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_subscriptions",
+        "column": "subscription_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_subscription_events",
+        "column": "prev_plan_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_subscription_plans",
+        "column": "plan_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_subscription_events",
+        "column": "new_plan_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_subscription_plans",
+        "column": "plan_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_monthly_snapshots",
+        "column": "subscription_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_subscriptions",
+        "column": "subscription_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_monthly_snapshots",
+        "column": "plan_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_subscription_plans",
+        "column": "plan_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_monthly_snapshots",
+        "column": "region_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_regions",
+        "column": "region_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_plan_prices",
+        "column": "plan_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_subscription_plans",
+        "column": "plan_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_plan_prices",
+        "column": "region_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_regions",
+        "column": "region_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
