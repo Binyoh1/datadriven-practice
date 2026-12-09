@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
 | [High-Spend 2025 Campaigns](./practice/spark/high-spend-year-1-campaigns) | Spark | Medium | 2026-10-16 |
