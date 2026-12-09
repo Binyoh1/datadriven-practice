@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-06 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-12-06 |
 | [Last Migration Record](./practice/spark/last-migration-record) | Spark | Easy | 2026-12-06 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-12-06 |
