@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Row Count Surprise](./practice/spark/the-row-count-surprise) | Spark | Easy | 2026-11-19 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-11-19 |
 | [Best in Class](./practice/spark/best-in-class) | Spark | Easy | 2026-11-19 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-11-19 |
