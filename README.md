@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-12-01 |
 | [Consistent High-Quantity Revenue](./practice/spark/consistent-high-quantity-revenue) | Spark | Medium | 2026-11-30 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-11-30 |
 | [Cost Density Extremes](./practice/spark/cost-density-extremes) | Spark | Medium | 2026-11-30 |
