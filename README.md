@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Full Picture](./practice/sql/the-full-picture) | SQL | Hard | 2026-11-03 |
 | [Shared Category Purchasers](./practice/spark/shared-category-purchasers) | Spark | Medium | 2026-11-02 |
 | [Shared Category Purchasers](./practice/sql/shared-category-purchasers) | SQL | Medium | 2026-11-02 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-02 |
