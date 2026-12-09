@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Sessions Per User](./practice/spark/average-sessions-per-user) | Spark | Easy | 2026-12-06 |
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-12-06 |
 | [The Last Checkout](./practice/spark/the-last-checkout) | Spark | Hard | 2026-12-06 |
 | [Category Sales Summary](./practice/spark/category-sales-summary) | Spark | Medium | 2026-12-06 |
