@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Ninety-Day Comeback](./practice/spark/the-ninety-day-comeback) | Spark | Medium | 2026-12-07 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-12-07 |
 | [The Version Parade](./practice/python/the-version-parade) | Python | Medium | 2026-12-07 |
 | [Shared Endpoints](./practice/spark/shared-endpoints) | Spark | Medium | 2026-12-07 |
