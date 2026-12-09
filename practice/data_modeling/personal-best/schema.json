@@ -1,0 +1,287 @@
+{
+  "tables": [
+    {
+      "name": "fct_workout_sets",
+      "columns": [
+        {
+          "name": "set_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "session_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "user_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "exercise_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "set_number",
+          "type": "INT"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "session_date_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "start_time",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "end_time",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "fct_set_measurements",
+      "columns": [
+        {
+          "name": "set_measurement_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "set_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "metric_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "metric_value",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "metric_unit",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_users",
+      "columns": [
+        {
+          "name": "user_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "user_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "address",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "registered_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_exercises",
+      "columns": [
+        {
+          "name": "exercise_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "exercise_id",
+          "type": "UUID"
+        },
+        {
+          "name": "exercise_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "classification",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "added_on",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "dim_date",
+      "columns": [
+        {
+          "name": "date_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "date",
+          "type": "DATE"
+        },
+        {
+          "name": "day_of_week",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "weekday_num",
+          "type": "INT"
+        },
+        {
+          "name": "month_num",
+          "type": "INT"
+        },
+        {
+          "name": "month",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "week_num",
+          "type": "INT"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "dim_regions",
+      "columns": [
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_code",
+          "type": "CHAR"
+        },
+        {
+          "name": "satte",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country_code",
+          "type": "CHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fct_set_measurements",
+        "column": "set_key",
+        "cardinality": "exactlyOne"
+      },
+      "to": {
+        "table": "fct_workout_sets",
+        "column": "set_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_workout_sets",
+        "column": "user_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_users",
+        "column": "user_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_workout_sets",
+        "column": "exercise_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_exercises",
+        "column": "exercise_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_workout_sets",
+        "column": "session_date_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_users",
+        "column": "region_key"
+      },
+      "to": {
+        "table": "dim_regions",
+        "column": "region_key"
+      },
+      "foreign_key": true
+    }
+  ]
+}
