@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Last Known Good](./practice/python/the-last-known-good) | Python | Medium | 2026-11-27 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-11-27 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-11-27 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-11-27 |
