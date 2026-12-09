@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Spending by Account Status](./practice/spark/average-spending-by-account-status) | Spark | Medium | 2026-10-19 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-10-19 |
 | [Auth Endpoint Callers](./practice/spark/auth-endpoint-callers) | Spark | Easy | 2026-10-19 |
 | [Where You Stand](./practice/spark/where-you-stand) | Spark | Hard | 2026-10-19 |
