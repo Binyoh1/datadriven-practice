@@ -19,6 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
 | [The Score Sorter](./practice/python/the-score-sorter) | Python | Medium | 2026-11-01 |
 | [Click-Through by Campaign](./practice/spark/click-through-by-campaign) | Spark | Medium | 2026-11-01 |
+| [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-11-01 |
 | [The Freshest Record](./practice/spark/the-freshest-record) | Spark | Medium | 2026-10-31 |
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-10-31 |
 | [Retailer Data Warehouse Design](./practice/data_modeling/retailer-data-warehouse-design) | Data Modeling | Medium | 2026-10-31 |
