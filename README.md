@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The First of Their Kind](./practice/python/the-first-of-their-kind) | Python | Hard | 2026-12-04 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-12-04 |
 | [Recent Price Drops](./practice/spark/recent-price-drops) | Spark | Hard | 2026-12-04 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-12-04 |
