@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Above the Line](./practice/spark/above-the-line) | Spark | Hard | 2026-11-19 |
 | [Above the Line](./practice/sql/above-the-line) | SQL | Hard | 2026-11-19 |
 | [The Row Count Surprise](./practice/spark/the-row-count-surprise) | Spark | Easy | 2026-11-19 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-11-19 |
