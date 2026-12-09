@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Members Only](./practice/python/members-only) | Python | Easy | 2026-12-09 |
 | [Proof of Presence](./practice/spark/proof-of-presence) | Spark | Hard | 2026-12-09 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
 | [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Medium | 2026-12-09 |
