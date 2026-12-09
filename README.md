@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Double Vision](./practice/spark/double-vision) | Spark | Medium | 2026-12-01 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-01 |
 | [Against the Clock](./practice/spark/against-the-clock) | Spark | Hard | 2026-12-01 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-01 |
