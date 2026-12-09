@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-12-09 |
 | [Detect Outliers](./practice/python/detect-outliers) | Python | Easy | 2026-12-09 |
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Medium | 2026-12-09 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-12-09 |
