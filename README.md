@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-02 |
 | [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-12-02 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
 | [Who Comes Early](./practice/spark/who-comes-early) | Spark | Hard | 2026-12-02 |
