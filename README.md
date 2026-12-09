@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Q by Q](./practice/spark/q-by-q) | Spark | Medium | 2026-11-21 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
 | [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-21 |
 | [Spending by Account Status](./practice/spark/spending-by-account-status) | Spark | Medium | 2026-11-20 |
