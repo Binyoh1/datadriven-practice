@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Second Highest Cloud Cost](./practice/spark/second-highest-cloud-cost) | Spark | Medium | 2026-11-26 |
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-11-26 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-26 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-11-26 |
