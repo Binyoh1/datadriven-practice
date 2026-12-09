@@ -1,0 +1,145 @@
+{
+  "tables": [
+    {
+      "name": "fct_sales",
+      "columns": [
+        {
+          "name": "sales_line_id",
+          "type": "UUID"
+        },
+        {
+          "name": "sale_id",
+          "type": "UUID"
+        },
+        {
+          "name": "listing_version_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "seller_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "sold_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "units_sold",
+          "type": "INT"
+        },
+        {
+          "name": "amount",
+          "type": "DECIMAL"
+        }
+      ]
+    },
+    {
+      "name": "dim_sellers",
+      "columns": [
+        {
+          "name": "seller_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "seller_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "registered_on",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "dim_listings",
+      "columns": [
+        {
+          "name": "listing_version_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "listing_id",
+          "type": "UUID"
+        },
+        {
+          "name": "seller_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "product_id",
+          "type": "UUID"
+        },
+        {
+          "name": "product_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_price",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_current",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "dim_listings",
+        "column": "seller_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_sellers",
+        "column": "seller_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales",
+        "column": "seller_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_sellers",
+        "column": "seller_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales",
+        "column": "listing_version_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_listings",
+        "column": "listing_version_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
