@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
 | [Deploy Outcomes by Service](./practice/sql/deploy-outcomes-by-service) | SQL | Medium | 2026-11-25 |
 | [Cheapest Line for Network-Heavy Teams](./practice/spark/cheapest-line-for-network-heavy-teams) | Spark | Easy | 2026-11-24 |
 | [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Easy | 2026-11-24 |
