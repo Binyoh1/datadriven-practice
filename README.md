@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Buyers Who Never Browsed](./practice/spark/buyers-who-never-browsed) | Spark | Medium | 2026-10-27 |
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-10-27 |
 | [Error Category Breakdown](./practice/spark/error-category-breakdown) | Spark | Medium | 2026-10-27 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
