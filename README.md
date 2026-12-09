@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Stock Status](./practice/spark/stock-status) | Spark | Medium | 2026-10-28 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
 | [Buyers Who Never Browsed](./practice/spark/buyers-who-never-browsed) | Spark | Medium | 2026-10-27 |
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-10-27 |
