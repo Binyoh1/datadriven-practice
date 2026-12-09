@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-11-28 |
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-11-28 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-28 |
 | [Ad Clickers](./practice/spark/ad-clickers) | Spark | Easy | 2026-11-28 |
