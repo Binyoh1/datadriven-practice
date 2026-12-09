@@ -14,6 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-11-09 |
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-11-08 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-08 |
+| [New vs Returning User Share](./practice/spark/new-vs-returning-user-share) | Spark | Hard | 2026-11-08 |
 | [New vs Returning User Share](./practice/sql/new-vs-returning-user-share) | SQL | Hard | 2026-11-08 |
 | [Open Wounds](./practice/spark/open-wounds) | Spark | Hard | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
