@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cloud Cost Breakdown by Provider](./practice/spark/cloud-cost-breakdown-by-provider) | Spark | Medium | 2026-11-25 |
 | [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-11-25 |
 | [Between Worlds](./practice/spark/between-worlds) | Spark | Hard | 2026-11-25 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-25 |
