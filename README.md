@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-12-06 |
 | [Last Migration Record](./practice/spark/last-migration-record) | Spark | Easy | 2026-12-06 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-12-06 |
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-12-06 |
