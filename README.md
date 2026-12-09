@@ -20,6 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Top Accuracy Model](./practice/spark/top-accuracy-model) | Spark | Hard | 2026-10-08 |
 | [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-10-08 |
 | [Bronze Medal](./practice/spark/bronze-medal) | Spark | Medium | 2026-10-07 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-07 |
 | [Above Average Product Prices](./practice/spark/above-average-product-prices) | Spark | Hard | 2026-10-06 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-10-06 |
 | [Big Spenders](./practice/spark/big-spenders) | Spark | Easy | 2026-10-06 |
