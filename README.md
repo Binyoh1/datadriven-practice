@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Merge Champion](./practice/python/the-merge-champion) | Python | Medium | 2026-11-17 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-17 |
 | [Time Served](./practice/spark/time-served) | Spark | Medium | 2026-11-16 |
 | [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-11-16 |
