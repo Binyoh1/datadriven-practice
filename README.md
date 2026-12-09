@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between Worlds](./practice/spark/between-worlds) | Spark | Hard | 2026-11-25 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-25 |
 | [Campaign Click Rate](./practice/spark/campaign-click-rate) | Spark | Hard | 2026-11-25 |
 | [Campaign Click Rate](./practice/sql/campaign-click-rate) | SQL | Hard | 2026-11-25 |
