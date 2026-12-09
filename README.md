@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Above Average](./practice/spark/above-average) | Spark | Medium | 2026-12-06 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-12-06 |
 | [Competing Standards](./practice/spark/competing-standards) | Spark | Hard | 2026-12-06 |
 | [Competing Standards](./practice/sql/competing-standards) | SQL | Hard | 2026-12-06 |
