@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Category Buyers](./practice/spark/category-buyers) | Spark | Easy | 2026-11-23 |
 | [Category Buyers](./practice/sql/category-buyers) | SQL | Easy | 2026-11-23 |
 | [High-Output Creators](./practice/spark/high-output-creators) | Spark | Medium | 2026-11-23 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-23 |
