@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Freshest Record](./practice/spark/the-freshest-record) | Spark | Medium | 2026-10-31 |
 | [Retailer Data Warehouse Design](./practice/data_modeling/retailer-data-warehouse-design) | Data Modeling | Medium | 2026-10-31 |
 | [7-Check Rolling Average](./practice/spark/7-check-rolling-average) | Spark | Medium | 2026-10-31 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-10-31 |
