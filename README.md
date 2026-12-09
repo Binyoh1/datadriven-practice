@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-28 |
 | [Ad Clickers](./practice/spark/ad-clickers) | Spark | Easy | 2026-11-28 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-28 |
 | [Error Severity Buckets](./practice/spark/error-severity-buckets) | Spark | Hard | 2026-11-28 |
