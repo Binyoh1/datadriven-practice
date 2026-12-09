@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-11-27 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-11-27 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-11-27 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-11-27 |
