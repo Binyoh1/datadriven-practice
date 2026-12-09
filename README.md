@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
 | [Above the Fold](./practice/spark/above-the-fold) | Spark | Medium | 2026-11-16 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-11-16 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-11-15 |
