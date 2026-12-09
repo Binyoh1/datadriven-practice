@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Who We Reached](./practice/spark/who-we-reached) | Spark | Medium | 2026-12-08 |
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-12-08 |
 | [The Path Not Taken](./practice/spark/the-path-not-taken) | Spark | Medium | 2026-12-08 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-12-08 |
