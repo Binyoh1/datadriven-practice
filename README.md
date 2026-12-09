@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Weekend Warriors](./practice/spark/weekend-warriors) | Spark | Medium | 2026-12-08 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-08 |
 | [Who We Reached](./practice/spark/who-we-reached) | Spark | Medium | 2026-12-08 |
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-12-08 |
