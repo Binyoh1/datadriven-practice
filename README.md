@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-11-26 |
 | [Where the Data Breaks](./practice/spark/where-the-data-breaks) | Spark | Medium | 2026-11-26 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
 | [The Slow Build](./practice/spark/the-slow-build) | Spark | Medium | 2026-11-25 |
