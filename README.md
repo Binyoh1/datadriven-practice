@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-10-18 |
 | [The Warm Edges](./practice/spark/the-warm-edges) | Spark | Hard | 2026-10-18 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-18 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
