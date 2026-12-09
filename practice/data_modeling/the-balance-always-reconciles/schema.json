@@ -1,0 +1,276 @@
+{
+  "tables": [
+    {
+      "name": "fct_transactions",
+      "columns": [
+        {
+          "name": "transaction_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "transaction_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "loan_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "loan_installment_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "paid_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "transaction_status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "transaction_type",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "fct_loans",
+      "columns": [
+        {
+          "name": "loan_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "loan_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "loan_product_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "loan_amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "provided_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "maturity_date",
+          "type": "DATE"
+        },
+        {
+          "name": "interest_rate",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "term_length",
+          "type": "INT"
+        },
+        {
+          "name": "loan_status",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_customers",
+      "columns": [
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "customer_id",
+          "type": "UUID"
+        },
+        {
+          "name": "customer_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "birth_date",
+          "type": "DATE"
+        },
+        {
+          "name": "sex",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "registered_address",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "dim_loan_products",
+      "columns": [
+        {
+          "name": "loan_product_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "loan_product",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "standard_interest_rate",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "standard_term_length",
+          "type": "INT"
+        },
+        {
+          "name": "standard_term_unit",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "fct_loan_installments",
+      "columns": [
+        {
+          "name": "installment_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "installment_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "loan_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "installment_number",
+          "type": "INT"
+        },
+        {
+          "name": "due_date",
+          "type": "DATE"
+        },
+        {
+          "name": "principal_due",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "interest_due",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "total_amount_due",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "installment_status"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fct_loans",
+        "column": "customer_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_customers",
+        "column": "customer_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_loans",
+        "column": "loan_product_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_loan_products",
+        "column": "loan_product_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_loan_installments",
+        "column": "loan_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "fct_loans",
+        "column": "loan_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_transactions",
+        "column": "loan_installment_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "fct_loan_installments",
+        "column": "installment_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_transactions",
+        "column": "loan_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "fct_loans",
+        "column": "loan_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
