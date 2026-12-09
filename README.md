@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Monthly Running Total](./practice/spark/monthly-running-total) | Spark | Medium | 2026-10-29 |
 | [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-10-29 |
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-10-28 |
 | [Stock Status](./practice/spark/stock-status) | Spark | Medium | 2026-10-28 |
