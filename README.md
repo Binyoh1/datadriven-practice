@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-11-18 |
 | [The Sales Architecture](./practice/data_modeling/the-sales-architecture) | Data Modeling | Easy | 2026-11-17 |
 | [The Merge Champion](./practice/python/the-merge-champion) | Python | Medium | 2026-11-17 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-17 |
