@@ -17,6 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Top Campaign by User Revenue](./practice/spark/top-campaign-by-user-revenue) | Spark | Medium | 2026-11-29 |
 | [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-11-29 |
 | [DQ Fail Rate by Table](./practice/spark/dq-fail-rate-by-table) | Spark | Medium | 2026-11-29 |
+| [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-11-29 |
 | [Campaigns With Most Clicks](./practice/spark/campaigns-with-most-clicks) | Spark | Easy | 2026-11-29 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-11-29 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-29 |
