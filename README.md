@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Table That Lies](./practice/data_modeling/the-table-that-lies) | Data Modeling | Easy | 2026-11-12 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-11-11 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-11 |

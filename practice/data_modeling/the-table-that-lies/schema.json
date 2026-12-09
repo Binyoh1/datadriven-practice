@@ -1,0 +1,426 @@
+{
+  "tables": [
+    {
+      "name": "session_lines",
+      "columns": [
+        {
+          "name": "session_line_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "session_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "service_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "quantity",
+          "type": "INT"
+        },
+        {
+          "name": "line_amount",
+          "type": "DECIMAL"
+        }
+      ]
+    },
+    {
+      "name": "sessions",
+      "columns": [
+        {
+          "name": "session_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "client_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "store_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "stylist_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "session_amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "session_start_timestamp",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "session_end_timestamp",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "sales_lines",
+      "columns": [
+        {
+          "name": "sale_line_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "sale_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "product_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "quantity",
+          "type": "INT"
+        },
+        {
+          "name": "line_amount",
+          "type": "DECIMAL"
+        }
+      ]
+    },
+    {
+      "name": "sales",
+      "columns": [
+        {
+          "name": "sale_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "client_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "store_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "stylist_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "sale_amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "sale_timestamp",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "clients",
+      "columns": [
+        {
+          "name": "client_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "client_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "client_email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "client_phone",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "stores",
+      "columns": [
+        {
+          "name": "store_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "store_address",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "opened_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "stylists",
+      "columns": [
+        {
+          "name": "stylist_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "stylist_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "store_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "manager_id",
+          "type": "UUID"
+        },
+        {
+          "name": "salary",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "joined_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "columns": [
+        {
+          "name": "product_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "sku",
+          "type": "VARCHAR",
+          "key": "uk"
+        },
+        {
+          "name": "product_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "product_category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_price",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "unit_cost",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "added_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "services",
+      "columns": [
+        {
+          "name": "service_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "service_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "service_category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_price",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "added_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "session_lines",
+        "column": "session_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "sessions",
+        "column": "session_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sales_lines",
+        "column": "sale_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "sales",
+        "column": "sale_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sessions",
+        "column": "client_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "clients",
+        "column": "client_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sales",
+        "column": "client_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "clients",
+        "column": "client_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sales",
+        "column": "store_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "stores",
+        "column": "store_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sessions",
+        "column": "store_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "stores",
+        "column": "store_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "stylists",
+        "column": "store_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "stores",
+        "column": "store_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sessions",
+        "column": "stylist_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "stylists",
+        "column": "stylist_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sales",
+        "column": "stylist_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "stylists",
+        "column": "stylist_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "sales_lines",
+        "column": "product_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "products",
+        "column": "product_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "session_lines",
+        "column": "service_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "services",
+        "column": "service_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
