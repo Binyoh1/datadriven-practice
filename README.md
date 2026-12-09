@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Blind Spot](./practice/spark/the-blind-spot) | Spark | Hard | 2026-11-20 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-11-20 |
 | [Above the Line](./practice/spark/above-the-line) | Spark | Hard | 2026-11-19 |
 | [Above the Line](./practice/sql/above-the-line) | SQL | Hard | 2026-11-19 |
