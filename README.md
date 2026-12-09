@@ -17,6 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Busiest Pipeline Month](./practice/spark/busiest-pipeline-month) | Spark | Medium | 2026-11-22 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-11-22 |
 | [Top Performing Models](./practice/spark/top-performing-models) | Spark | Medium | 2026-11-22 |
+| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [Yesterday's Crown](./practice/spark/yesterday-s-crown) | Spark | Hard | 2026-11-21 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-11-21 |
