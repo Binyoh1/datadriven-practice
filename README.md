@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [7-Check Rolling Average](./practice/spark/7-check-rolling-average) | Spark | Medium | 2026-10-31 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-10-31 |
 | [10 Lowest Uptime Services](./practice/spark/10-lowest-uptime-services) | Spark | Medium | 2026-10-31 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-10-31 |
