@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Auth Endpoint Callers](./practice/spark/auth-endpoint-callers) | Spark | Easy | 2026-10-19 |
 | [Where You Stand](./practice/spark/where-you-stand) | Spark | Hard | 2026-10-19 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [A Number for the Seller](./practice/data_modeling/a-number-for-the-seller) | Data Modeling | Medium | 2026-10-18 |
