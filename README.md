@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-11-28 |
 | [Beyond the Pacific](./practice/spark/beyond-the-pacific) | Spark | Hard | 2026-11-27 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-11-27 |
 | [Only Here](./practice/spark/only-here) | Spark | Hard | 2026-11-27 |
