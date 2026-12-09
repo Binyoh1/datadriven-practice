@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Among Equals](./practice/spark/first-among-equals) | Spark | Medium | 2026-11-23 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-11-23 |
 | [The Above Average](./practice/spark/the-above-average) | Spark | Easy | 2026-11-23 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-11-23 |
