@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-17 |
 | [Time Served](./practice/spark/time-served) | Spark | Medium | 2026-11-16 |
 | [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-11-16 |
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-11-16 |
