@@ -1,0 +1,358 @@
+{
+  "tables": [
+    {
+      "name": "fct_comment_events",
+      "columns": [
+        {
+          "name": "event_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "event_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "comment_id",
+          "type": "UUID"
+        },
+        {
+          "name": "post_id",
+          "type": "UUID"
+        },
+        {
+          "name": "post_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "actor_user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "actor_user_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "content",
+          "type": "TEXT"
+        },
+        {
+          "name": "event_timestamp",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "ingested_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "dim_users",
+      "columns": [
+        {
+          "name": "user_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "username",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_current",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "fct_engagement_events",
+      "columns": [
+        {
+          "name": "event_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "event_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "post_id",
+          "type": "UUID"
+        },
+        {
+          "name": "post_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "actor_user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "engagement_type_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "actor_user_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "event_timestamp",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "ingested_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "fct_follow_events",
+      "columns": [
+        {
+          "name": "event_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "event_id",
+          "type": "UUID"
+        },
+        {
+          "name": "follower_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "followee_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "action_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "event_timestamp",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "ingested_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "dim_users_current",
+      "columns": [
+        {
+          "name": "user_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "username",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_posts",
+      "columns": [
+        {
+          "name": "post_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "post_id",
+          "type": "UUID"
+        },
+        {
+          "name": "author_user_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "content",
+          "type": "TEXT"
+        },
+        {
+          "name": "visibility",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "posted_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_current",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_engagement_types",
+      "columns": [
+        {
+          "name": "engagement_type_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "engagement_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fct_comment_events",
+        "column": "actor_user_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_users",
+        "column": "user_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_engagement_events",
+        "column": "actor_user_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_users",
+        "column": "user_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_users",
+        "column": "user_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_users_current",
+        "column": "user_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_follow_events",
+        "column": "followee_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_users_current",
+        "column": "user_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_follow_events",
+        "column": "follower_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_users_current",
+        "column": "user_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_posts",
+        "column": "author_user_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_users_current",
+        "column": "user_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_engagement_events",
+        "column": "post_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_posts",
+        "column": "post_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_engagement_events",
+        "column": "engagement_type_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_engagement_types",
+        "column": "engagement_type_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
