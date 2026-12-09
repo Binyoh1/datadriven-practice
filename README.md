@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-12-06 |
 | [Device Type Serving Most Users](./practice/spark/device-type-serving-most-users) | Spark | Medium | 2026-12-06 |
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-12-06 |
 | [The String Shrinker](./practice/python/the-string-shrinker) | Python | Hard | 2026-12-05 |
