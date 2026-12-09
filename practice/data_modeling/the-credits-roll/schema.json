@@ -1,0 +1,311 @@
+{
+  "tables": [
+    {
+      "name": "movies",
+      "properties": {
+        "updatePattern": "upsert"
+      },
+      "columns": [
+        {
+          "name": "movie_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "runtime_minutes",
+          "type": "INT"
+        },
+        {
+          "name": "release_date",
+          "type": "DATE"
+        },
+        {
+          "name": "release_year",
+          "type": "INT"
+        },
+        {
+          "name": "added_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "franchise_id",
+          "type": "UUID",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "personnel",
+      "columns": [
+        {
+          "name": "personnel_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "personnel_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "birth_date",
+          "type": "DATE"
+        },
+        {
+          "name": "sex",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "genres",
+      "columns": [
+        {
+          "name": "genre_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "genre_name",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "studios",
+      "columns": [
+        {
+          "name": "studio_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "studio_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "studio_hq_address",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "founding_year",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "film_casts",
+      "columns": [
+        {
+          "name": "cast_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "movie_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "actor_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "character_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "bill_order",
+          "type": "INT"
+        }
+      ]
+    },
+    {
+      "name": "film_credits",
+      "columns": [
+        {
+          "name": "credit_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "movie_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "personnel_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "job_title",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "movie_genres",
+      "columns": [
+        {
+          "name": "movie_genre_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "movie_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "genre_id",
+          "type": "UUID",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "movie_studios",
+      "columns": [
+        {
+          "name": "movie_studio_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "movie_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "studio_id",
+          "type": "UUID",
+          "key": "fk"
+        }
+      ]
+    },
+    {
+      "name": "franchises",
+      "columns": [
+        {
+          "name": "franchise_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "franchise_name",
+          "type": "VARCHAR"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "film_casts",
+        "column": "movie_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "movies",
+        "column": "movie_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "film_casts",
+        "column": "actor_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "personnel",
+        "column": "personnel_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "film_credits",
+        "column": "personnel_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "personnel",
+        "column": "personnel_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "movie_genres",
+        "column": "genre_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "genres",
+        "column": "genre_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "movie_genres",
+        "column": "movie_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "movies",
+        "column": "movie_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "movie_studios",
+        "column": "studio_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "studios",
+        "column": "studio_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "movie_studios",
+        "column": "movie_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "movies",
+        "column": "movie_id"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "movies",
+        "column": "franchise_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "franchises",
+        "column": "franchise_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
