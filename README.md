@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Tag Order](./practice/spark/the-tag-order) | Spark | Medium | 2026-11-04 |
 | [The Tag Order](./practice/sql/the-tag-order) | SQL | Medium | 2026-11-04 |
 | [Food Truck Operations Data Model](./practice/data_modeling/food-truck-operations-data-model) | Data Modeling | Medium | 2026-11-03 |
 | [Familiar Faces](./practice/python/familiar-faces) | Python | Medium | 2026-11-03 |
