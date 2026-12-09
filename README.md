@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-11-23 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-11-23 |
 | [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-11-23 |
 | [Top Product Categories](./practice/spark/top-product-categories) | Spark | Easy | 2026-11-23 |
