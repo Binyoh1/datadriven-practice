@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Kings of the Aisle](./practice/spark/kings-of-the-aisle) | Spark | Hard | 2026-11-19 |
 | [Second Fiddle](./practice/spark/second-fiddle) | Spark | Medium | 2026-11-19 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-11-19 |
 | [Highest Daily Spend](./practice/spark/highest-daily-spend) | Spark | Hard | 2026-11-19 |
