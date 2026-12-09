@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-11-09 |
 | [Second Purchase](./practice/spark/second-purchase) | Spark | Medium | 2026-11-09 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-11-09 |
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-11-08 |
