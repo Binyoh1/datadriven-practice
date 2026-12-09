@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-11-11 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-11 |
 | [High-Value Electronics](./practice/spark/high-value-electronics) | Spark | Hard | 2026-11-11 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-11 |

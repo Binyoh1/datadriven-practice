@@ -1,0 +1,509 @@
+{
+  "tables": [
+    {
+      "name": "dim_regions",
+      "columns": [
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_customer",
+      "properties": {
+        "updatePattern": "append"
+      },
+      "columns": [
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "customer_id",
+          "type": "UUID"
+        },
+        {
+          "name": "customer_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "customer_email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "address_line",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "registered_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_current",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_sales_channels",
+      "columns": [
+        {
+          "name": "channel_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "channel_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "channel_type",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "dim_stores",
+      "columns": [
+        {
+          "name": "store_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "store_id",
+          "type": "UUID",
+          "key": "uk"
+        },
+        {
+          "name": "store_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "store_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "store_address",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "opened_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_employees",
+      "columns": [
+        {
+          "name": "employee_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "employee_id",
+          "type": "UUID"
+        },
+        {
+          "name": "employee_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "position",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "store_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "manager_key",
+          "type": "BIGINT"
+        },
+        {
+          "name": "joined_on",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_products",
+      "properties": {
+        "updatePattern": "append"
+      },
+      "columns": [
+        {
+          "name": "product_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "product_id",
+          "type": "UUID"
+        },
+        {
+          "name": "product_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_price",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "unit_cost",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "name": "dim_date",
+      "columns": [
+        {
+          "name": "date_key",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "calendar_date",
+          "type": "DATE"
+        },
+        {
+          "name": "month_num",
+          "type": "INT"
+        },
+        {
+          "name": "month_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "quarter_num",
+          "type": "INT"
+        },
+        {
+          "name": "quarter",
+          "type": "CHAR"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        },
+        {
+          "name": "year_month",
+          "type": "CHAR"
+        }
+      ]
+    },
+    {
+      "name": "fct_sales_lines",
+      "columns": [
+        {
+          "name": "sales_line_key",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "sale_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "product_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "quantity",
+          "type": "INT"
+        },
+        {
+          "name": "gross_amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "delivery_address_line",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "delivery_region_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "sale_date_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "sale_timestamp",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "fct_sales",
+      "columns": [
+        {
+          "name": "sale_id",
+          "type": "UUID",
+          "key": "pk"
+        },
+        {
+          "name": "customer_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "store_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "employee_key",
+          "type": "BIGINT",
+          "key": "fk"
+        },
+        {
+          "name": "gross_amount",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "payment_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "channel_key",
+          "key": "fk"
+        },
+        {
+          "name": "order_date_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "shipping_date_key",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "delivery_date_key",
+          "type": "INT",
+          "key": "fk"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "dim_customer",
+        "column": "region_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_regions",
+        "column": "region_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_stores",
+        "column": "region_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_regions",
+        "column": "region_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "dim_employees",
+        "column": "store_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_stores",
+        "column": "store_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales_lines",
+        "column": "product_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_products",
+        "column": "product_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales_lines",
+        "column": "delivery_region_key",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_regions",
+        "column": "region_key"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales_lines",
+        "column": "sale_date_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales",
+        "column": "order_date_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales",
+        "column": "shipping_date_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_key"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales",
+        "column": "delivery_date_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_date",
+        "column": "date_key"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales",
+        "column": "channel_key",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "dim_sales_channels",
+        "column": "channel_key",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fct_sales_lines",
+        "column": "sale_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "fct_sales",
+        "column": "sale_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
