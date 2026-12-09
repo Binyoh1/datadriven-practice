@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Above Average Product Prices](./practice/spark/above-average-product-prices) | Spark | Hard | 2026-10-06 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-10-06 |
 | [Big Spenders](./practice/spark/big-spenders) | Spark | Easy | 2026-10-06 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-06 |
