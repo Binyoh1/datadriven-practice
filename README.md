@@ -14,6 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Best in Class](./practice/spark/best-in-class) | Spark | Easy | 2026-11-19 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-11-19 |
 | [Kings of the Aisle](./practice/spark/kings-of-the-aisle) | Spark | Hard | 2026-11-19 |
+| [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-11-19 |
 | [Second Fiddle](./practice/spark/second-fiddle) | Spark | Medium | 2026-11-19 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-11-19 |
 | [Highest Daily Spend](./practice/spark/highest-daily-spend) | Spark | Hard | 2026-11-19 |
