@@ -1,0 +1,51 @@
+{
+  "tables": [
+    {
+      "name": "dim_customers",
+      "columns": [
+        {
+          "name": "customer_version_id",
+          "type": "UUID",
+          "key": "sk"
+        },
+        {
+          "name": "customer_id",
+          "type": "UUID"
+        },
+        {
+          "name": "address_line",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "state_or_province",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "postal_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valid_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "valid_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_current",
+          "type": "BOOLEAN"
+        }
+      ]
+    }
+  ],
+  "relationships": []
+}
