@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-01 |
 | [Activity Histogram](./practice/spark/activity-histogram) | Spark | Easy | 2026-12-01 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-12-01 |
 | [Provider Cost Change H1](./practice/spark/provider-cost-change-h1) | Spark | Medium | 2026-12-01 |
