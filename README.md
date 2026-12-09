@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The String Shrinker](./practice/python/the-string-shrinker) | Python | Hard | 2026-12-05 |
 | [Transaction Share of User Spend](./practice/spark/transaction-share-of-user-spend) | Spark | Medium | 2026-12-05 |
 | [Regional Sales Growth QoQ](./practice/spark/regional-sales-growth-qoq) | Spark | Hard | 2026-12-05 |
 | [Regional Sales Growth QoQ](./practice/sql/regional-sales-growth-qoq) | SQL | Hard | 2026-12-05 |
