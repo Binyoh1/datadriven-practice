@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-11 |
 | [Services With Most Checks in 2025](./practice/spark/services-with-most-checks-in-year-1) | Spark | Hard | 2026-11-10 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-11-10 |
 | [The Grid Pivot](./practice/python/the-grid-pivot) | Python | Easy | 2026-11-10 |
