@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-10-31 |
 | [Tenure Mentorship Match](./practice/spark/tenure-mentorship-match) | Spark | Medium | 2026-10-31 |
 | [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-10-31 |
 | [Tiers of Want](./practice/spark/tiers-of-want) | Spark | Hard | 2026-10-30 |
