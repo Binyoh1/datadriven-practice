@@ -1,0 +1,5 @@
+SELECT DISTINCT amount
+FROM cloud_costs
+ORDER BY amount DESC
+OFFSET 1
+LIMIT 1
