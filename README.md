@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Largest Group](./practice/spark/largest-group) | Spark | Easy | 2026-11-19 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-11-19 |
 | [Active Users With April Transactions](./practice/spark/active-users-with-april-transactions) | Spark | Medium | 2026-11-19 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-11-19 |
