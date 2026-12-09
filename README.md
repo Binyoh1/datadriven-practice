@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-11-23 |
 | [Campaign Conversion Window](./practice/spark/campaign-conversion-window) | Spark | Hard | 2026-11-23 |
 | [Campaign Conversion Window](./practice/sql/campaign-conversion-window) | SQL | Hard | 2026-11-23 |
 | [The Seventh Day](./practice/spark/the-seventh-day) | Spark | Hard | 2026-11-23 |
