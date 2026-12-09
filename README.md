@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Batch Job Performance Tiers](./practice/spark/batch-job-performance-tiers) | Spark | Easy | 2026-11-24 |
 | [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Easy | 2026-11-24 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Biggest Deployment Decline](./practice/spark/biggest-deployment-decline) | Spark | Medium | 2026-11-24 |
