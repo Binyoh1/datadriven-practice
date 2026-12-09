@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-11-27 |
 | [Only Here](./practice/spark/only-here) | Spark | Hard | 2026-11-27 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-11-27 |
 | [The Last Known Good](./practice/python/the-last-known-good) | Python | Medium | 2026-11-27 |
