@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Big Spenders](./practice/spark/big-spenders) | Spark | Easy | 2026-10-06 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-06 |
 | [Active Token Owners in 2026](./practice/spark/active-token-owners-in-year) | Spark | Easy | 2026-10-06 |
 | [Active Campaigns](./practice/spark/active-campaigns) | Spark | Hard | 2026-10-06 |
