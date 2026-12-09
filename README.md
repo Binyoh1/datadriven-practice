@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-03 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-02 |
 | [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-02 |
