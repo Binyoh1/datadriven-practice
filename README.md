@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Peak Spending Month](./practice/spark/peak-spending-month) | Spark | Easy | 2026-11-07 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
 | [Where They Used to Live](./practice/data_modeling/where-they-used-to-live) | Data Modeling | Easy | 2026-11-06 |
 | [Above Average Interactions](./practice/spark/above-average-interactions) | Spark | Medium | 2026-11-06 |
