@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Grid Pivot](./practice/python/the-grid-pivot) | Python | Easy | 2026-11-10 |
 | [Cloud Cost Trend Analysis](./practice/spark/cloud-cost-trend-analysis) | Spark | Medium | 2026-11-09 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-11-09 |
 | [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
