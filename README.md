@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Error Category Breakdown](./practice/spark/error-category-breakdown) | Spark | Medium | 2026-10-27 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
 | [Pipeline Overhead by Environment](./practice/spark/pipeline-overhead-by-environment) | Spark | Medium | 2026-10-26 |
 | [Pipeline Overhead by Environment](./practice/sql/pipeline-overhead-by-environment) | SQL | Medium | 2026-10-26 |
