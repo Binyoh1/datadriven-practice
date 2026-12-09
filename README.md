@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Recent Price Drops](./practice/spark/recent-price-drops) | Spark | Hard | 2026-12-04 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-12-04 |
 | [The Cannibalization Report](./practice/spark/the-cannibalization-report) | Spark | Hard | 2026-12-04 |
 | [The Cannibalization Report](./practice/sql/the-cannibalization-report) | SQL | Hard | 2026-12-04 |
