@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Mutual Channel Connections](./practice/spark/mutual-channel-connections) | Spark | Medium | 2026-12-10 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-10 |
 | [Ebb and Flow](./practice/spark/ebb-and-flow) | Spark | Hard | 2026-12-09 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-12-09 |
