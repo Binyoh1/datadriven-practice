@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top N Keys](./practice/python/top-n-keys) | Python | Medium | 2026-12-10 |
 | [What Won't Convert](./practice/python/what-won-t-convert) | Python | Medium | 2026-12-10 |
 | [The Top Reviewer](./practice/python/the-top-reviewer) | Python | Medium | 2026-12-10 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-12-10 |
