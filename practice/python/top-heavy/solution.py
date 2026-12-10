@@ -1,7 +1,6 @@
 def inverted_triangle(n: int) -> list[str]:
-  asterisks = []
+  asterisk = []
   while n > 0:
-    asterisks.append("*" * n)
+    asterisk.append("*" * n)
     n -= 1
-
-  return asterisks
+  return asterisk
