@@ -1,19 +1,9 @@
 import pyspark.sql.functions as F
 
-engineering = (
-  chat_msgs
-  .filter(F.col('channel') == F.lit("#engineering"))
-)
-
-data_team = (
-  chat_msgs
-  .filter(F.col('channel') == F.lit("#data-team"))
-)
-
 result = (
-  engineering
+  chat_msgs.filter(F.col('channel') == F.lit("#engineering"))
   .join(
-    data_team,
+    chat_msgs.filter(F.col('channel') == F.lit("#data-team")),
     on='sender_id',
     how="inner"
   )
