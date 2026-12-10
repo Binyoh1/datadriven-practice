@@ -1,4 +1,5 @@
 def sort_by_value(d: dict) -> list:
-  sorted_d = sorted(d, key=lambda k: (-d[k], k))
+  pairs = [[k, v] for k, v in d.items()]
+  pairs.sort(key=lambda k: (-k[1], k[0]))
   
-  return [[k, d[k]] for k in sorted_d]
+  return pairs
