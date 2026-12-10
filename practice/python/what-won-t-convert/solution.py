@@ -3,7 +3,7 @@ def cast_to_int(values: list) -> list:
   for v in values:
     try:
       result.append(int(v))
-    except:
+    except (ValueError, TypeError):
       result.append(None)
   
   return result
