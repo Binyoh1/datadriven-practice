@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-12-11 |
 | [The Token Census](./practice/spark/the-token-census) | Spark | Easy | 2026-12-11 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-12-11 |
 | [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-12-11 |
