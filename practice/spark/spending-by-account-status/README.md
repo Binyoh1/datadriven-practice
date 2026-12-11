@@ -13,7 +13,7 @@
 | Accepted | on the first submission |
 | Time | 3 min |
 | Hints | none |
-| Query complexity | O(n²), the optimum is O(n log n) |
+| Query complexity | O(n log n), optimal |
 | Concepts | Counting, Distinct Counting, Deduplication, Grouping, Group Filtering, Outer Joins, Sorting Results, Query Basics, Sums & Averages, Filtering |
 
 The accepted solution is in [`solution.py`](./solution.py).
