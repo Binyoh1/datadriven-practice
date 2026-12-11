@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-12-11 |
 | [User Session Roster](./practice/spark/user-session-roster) | Spark | Easy | 2026-12-11 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-12-11 |
 | [Department Snapshot](./practice/spark/department-snapshot) | Spark | Easy | 2026-12-11 |
