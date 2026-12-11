@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-12-11 |
 | [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-12-11 |
 | [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-12-11 |
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-12-11 |
