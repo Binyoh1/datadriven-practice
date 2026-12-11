@@ -1,20 +1,29 @@
+WITH user_sessions AS (
+  SELECT 
+    feat_name,
+    COUNT(feat_id) AS session_rows,
+    MAX(updated) AS last_seen_session
+  FROM ml_features
+  WHERE avg_val IS NOT NULL
+    AND source = 'user_sessions'
+  GROUP BY feat_name
+),
+page_views AS (
+  SELECT 
+    feat_name,
+    COUNT(feat_id) AS page_rows,
+    MAX(updated) AS last_seen_page
+  FROM ml_features
+  WHERE avg_val IS NOT NULL
+    AND source = 'page_views'
+  GROUP BY feat_name
+)
 SELECT 
-  feat_name,
-  SUM(CASE WHEN source = 'user_sessions' THEN 1 END) AS session_rows,
-  SUM(CASE WHEN source = 'page_views' THEN 1 END) AS page_rows,
-  MAX(CASE WHEN source = 'user_sessions' THEN updated END) AS last_seen_session,
-  MAX(CASE WHEN source = 'page_views' THEN updated END) AS last_seen_page
-FROM ml_features
-WHERE avg_val IS NOT NULL
-  AND feat_name IN (
-    SELECT feat_name
-    FROM ml_features
-    WHERE source = 'user_sessions'
-  )
-  AND feat_name IN (
-    SELECT feat_name
-    FROM ml_features
-    WHERE source = 'page_views'
-  )
-GROUP BY feat_name
-ORDER BY feat_name
+  us.feat_name,
+  us.session_rows,
+  pv.page_rows,
+  us.last_seen_session,
+  pv.last_seen_page
+FROM user_sessions us
+JOIN page_views pv ON us.feat_name = pv.feat_name
+ORDER BY us.feat_name
