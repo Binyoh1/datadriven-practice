@@ -1,4 +1,4 @@
-SELECT
+SELECT 
   u.account_status,
   COUNT(t.transaction_id) AS transaction_count,
   COUNT(DISTINCT u.user_id) AS user_count,
