@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Feature Name Intersection](./practice/spark/feature-name-intersection) | Spark | Medium | 2026-12-11 |
 | [Feature Name Intersection](./practice/sql/feature-name-intersection) | SQL | Medium | 2026-12-11 |
 | [The Value Sorter](./practice/python/the-value-sorter) | Python | Medium | 2026-12-10 |
 | [Top N Keys](./practice/python/top-n-keys) | Python | Medium | 2026-12-10 |
