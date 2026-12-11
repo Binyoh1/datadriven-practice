@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Department Snapshot](./practice/spark/department-snapshot) | Spark | Easy | 2026-12-11 |
 | [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-12-11 |
 | [Feature Name Intersection](./practice/spark/feature-name-intersection) | Spark | Medium | 2026-12-11 |
 | [Feature Name Intersection](./practice/sql/feature-name-intersection) | SQL | Medium | 2026-12-11 |
