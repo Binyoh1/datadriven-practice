@@ -3,10 +3,7 @@ WITH user_views AS (
     user_id,
     COUNT(view_id) AS total_views
   FROM page_views
-  WHERE viewed_at >= (
-    SELECT MAX(viewed_at)
-    FROM page_views
-  ) - INTERVAL '60 days'
+  WHERE viewed_at >= CURRENT_DATE() - INTERVAL '60 days'
   GROUP BY user_id
   HAVING COUNT(view_id) > 10
 ),
