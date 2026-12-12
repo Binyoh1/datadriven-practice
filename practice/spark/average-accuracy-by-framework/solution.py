@@ -15,5 +15,5 @@ result = (
     ).alias('release_version')
   )
   .agg(F.round(F.avg('accuracy'), 2).alias('avg_accuracy'))
-  .filter(F.col('release_version').cast("decimal").between(1.0, 2.1))
+  .filter(F.col('release_version').cast("double").between(1.0, 2.1))
 )
