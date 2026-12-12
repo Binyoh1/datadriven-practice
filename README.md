@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-12-12 |
 | [The Transaction Breakdown](./practice/spark/the-transaction-breakdown) | Spark | Medium | 2026-12-12 |
 | [The Transaction Breakdown](./practice/sql/the-transaction-breakdown) | SQL | Medium | 2026-12-12 |
 | [The Phantom Readers](./practice/spark/the-phantom-readers) | Spark | Medium | 2026-12-12 |
