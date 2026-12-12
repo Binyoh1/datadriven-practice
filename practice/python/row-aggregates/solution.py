@@ -1,2 +1,9 @@
 def row_sums(matrix: list[list]) -> list:
-  return [sum(row) for row in matrix]
+  result = []
+  for row in matrix:
+    total = 0
+    for val in row:
+      total += val
+    result.append(total)
+    
+  return result
