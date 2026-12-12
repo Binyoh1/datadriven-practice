@@ -1,28 +1,18 @@
-WITH user_views AS (
-  SELECT 
-    user_id,
-    COUNT(view_id) AS total_views
-  FROM page_views
-  WHERE viewed_at >= CURRENT_DATE() - INTERVAL '60 days'
-  GROUP BY user_id
-  HAVING COUNT(view_id) > 10
-),
-user_no_transactions AS (
-  SELECT 
-    u.user_id,
-    u.username,
-    u.email
-  FROM users u
-  LEFT JOIN transactions t ON u.user_id = t.user_id
-  WHERE t.user_id IS NULL
-)
 SELECT 
-  ut.user_id,
-  ut.username,
-  ut.email,
-  uv.total_views
-FROM user_no_transactions ut
-JOIN user_views uv ON ut.user_id = uv.user_id
+  u.user_id,
+  u.username,
+  u.email,
+  COUNT(pv.view_id) AS total_views
+FROM users u
+JOIN page_views pv ON u.user_id = pv.user_id
+  AND pv.viewed_at >= CURRENT_DATE() - INTERVAL '60 days'
+LEFT JOIN transactions t on u.user_id = t.user_id
+WHERE t.user_id IS NULL
+GROUP BY 
+  u.user_id,
+  u.username,
+  u.email
+HAVING COUNT(pv.view_id) > 10
 ORDER BY 
-  uv.total_views DESC,
-  ut.username
+  total_views DESC,
+  u.username
