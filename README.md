@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-12-12 |
 | [Active API Tokens](./practice/spark/active-api-tokens) | Spark | Easy | 2026-12-11 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-12-11 |
 | [The Token Census](./practice/spark/the-token-census) | Spark | Easy | 2026-12-11 |
