@@ -7,6 +7,11 @@ result = (
     on='user_id',
     how="inner"
   )
+  .join(
+    transactions,
+    on='user_id',
+    how="left_anti"
+  )
   .groupBy(
     F.col('user_id'),
     F.col('username'),
@@ -14,17 +19,6 @@ result = (
   )
   .agg(F.count('view_id').alias('total_views'))
   .filter(F.col('total_views') > 10)
-  .join(
-    transactions,
-    on='user_id',
-    how="left_anti"
-  )
-  .select(
-    F.col('user_id'),
-    F.col('username'),
-    F.col('email'),
-    F.col('total_views')
-  )
   .orderBy(
     F.desc('total_views'),
     F.asc('username')
