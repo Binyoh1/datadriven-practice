@@ -1,35 +1,24 @@
 import pyspark.sql.functions as F
 
-user_views = (
-  page_views
-  .filter(F.col('viewed_at') >= F.date_add(F.current_date(), -60))
-  .groupBy('user_id')
-  .agg(F.count('view_id').alias('total_views'))
-  .filter(F.col('total_views') > 10)
-)
-
-user_no_transactions = (
+result = (
   users
+  .join(
+    page_views.filter(F.col('viewed_at') >= F.date_add(F.current_date(), -60)),
+    on='user_id',
+    how="inner"
+  )
   .join(
     transactions,
     on='user_id',
     how="left_anti"
   )
-)
-
-result = (
-  user_views
-  .join(
-    user_no_transactions,
-    on='user_id',
-    how="inner"
-  )
-  .select(
+  .groupBy(
     F.col('user_id'),
     F.col('username'),
-    F.col('email'),
-    F.col('total_views')
+    F.col('email')
   )
+  .agg(F.count('view_id').alias('total_views'))
+  .filter(F.col('total_views') > 10)
   .orderBy(
     F.desc('total_views'),
     F.asc('username')
