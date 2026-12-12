@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-12-12 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-12-12 |
 | [Fault Lines](./practice/spark/fault-lines) | Spark | Hard | 2026-12-12 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-12-12 |
