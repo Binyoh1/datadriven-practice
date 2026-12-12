@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Accuracy by Framework](./practice/spark/average-accuracy-by-framework) | Spark | Hard | 2026-12-12 |
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-12-12 |
 | [The Opening Run](./practice/spark/the-opening-run) | Spark | Easy | 2026-12-12 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-12-12 |
