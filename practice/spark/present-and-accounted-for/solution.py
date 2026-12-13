@@ -4,14 +4,15 @@ result = (
   products.alias('p')
   .join(
     transactions.alias('t'),
-    on=(
-      (F.col('p.product_id') == F.col('t.product_id'))
-      & (F.col('p.category') == F.lit("Electronics"))
-    ),
+    on='product_id',
     how="left"
   )
   .groupBy('product_name')
-  .agg(F.coalesce(F.sum('total_amount'), 0).alias('electronics_total'))
+  .agg(
+    F.coalesce(F.sum(
+      F.when(F.col('category') == F.lit("Electronics"), F.col('total_amount'))), 0)
+        .alias('electronics_total')
+  )
   .orderBy(
     F.desc('electronics_total'),
     F.asc('product_name')
