@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-12-13 |
 | [Present and Accounted For](./practice/spark/present-and-accounted-for) | Spark | Hard | 2026-12-13 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-13 |
 | [The Legacy Hunt](./practice/spark/the-legacy-hunt) | Spark | Medium | 2026-12-13 |
