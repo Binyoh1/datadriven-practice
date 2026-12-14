@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-12-14 |
 | [High-Rated In-Stock Percentage](./practice/spark/high-rated-in-stock-percentage) | Spark | Easy | 2026-12-14 |
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-12-14 |
 | [Alert Response Breakdown](./practice/spark/alert-response-breakdown) | Spark | Medium | 2026-12-14 |
