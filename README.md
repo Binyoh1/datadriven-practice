@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-14 |
 | [Spending Range](./practice/spark/spending-range) | Spark | Hard | 2026-12-14 |
 | [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-12-14 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
