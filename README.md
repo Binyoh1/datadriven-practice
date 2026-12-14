@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-12-14 |
 | [Alert Response Breakdown](./practice/spark/alert-response-breakdown) | Spark | Medium | 2026-12-14 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-14 |
 | [Spending Range](./practice/spark/spending-range) | Spark | Hard | 2026-12-14 |
