@@ -2,7 +2,7 @@
 
 *Some regions pack more cost per node than others.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/cost_density_extremes)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/cost_density_extremes)
 
 ## How it went
 
