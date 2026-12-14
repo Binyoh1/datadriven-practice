@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
 | [Top 10 Batch Jobs](./practice/spark/top-10-batch-jobs) | Spark | Medium | 2026-12-14 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-12-13 |
