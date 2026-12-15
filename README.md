@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Every Line on the Receipt](./practice/python/every-line-on-the-receipt) | Python | Easy | 2026-12-15 |
 | [What Never Arrives](./practice/spark/what-never-arrives) | Spark | Medium | 2026-12-15 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-12-14 |
