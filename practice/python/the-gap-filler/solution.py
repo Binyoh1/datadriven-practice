@@ -1,15 +1,10 @@
 def the_gap_filler(values: list):
-  if not values:
-    return []
-  
-  valid = values[0]
-  result = [valid]
-  for val in values[1:]:
-    if val == None:
-      result.append(valid)
-    else:
-      result.append(val)
+  result = []
+  valid = None
+  for val in values:
+    if val is not None:
       valid = val
+    result.append(valid)
       
   return result
   
