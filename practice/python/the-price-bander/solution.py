@@ -1,11 +1,11 @@
 def price_tiers(prices):
   result = {}
-  for key in prices:
-    if prices[key] < 10:
-      result[key] = "low"
-    elif prices[key] < 50:
-      result[key] = "mid"
+  for item, price in prices.items():
+    if price < 10:
+      result[item] = "low"
+    elif price < 50:
+      result[item] = "mid"
     else:
-      result[key] = "high"
+      result[item] = "high"
   
   return result
