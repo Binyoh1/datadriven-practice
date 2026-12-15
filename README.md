@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Line Cutter](./practice/python/the-line-cutter) | Python | Easy | 2026-12-15 |
 | [The Gap Filler](./practice/python/the-gap-filler) | Python | Easy | 2026-12-15 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-12-15 |
 | [Every Line on the Receipt](./practice/python/every-line-on-the-receipt) | Python | Easy | 2026-12-15 |
