@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Price Bander](./practice/python/the-price-bander) | Python | Easy | 2026-12-15 |
 | [The Multiplication Trail](./practice/python/the-multiplication-trail) | Python | Easy | 2026-12-15 |
 | [The Line Cutter](./practice/python/the-line-cutter) | Python | Easy | 2026-12-15 |
 | [The Gap Filler](./practice/python/the-gap-filler) | Python | Easy | 2026-12-15 |
