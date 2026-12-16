@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top 2 Busiest API Slots](./practice/spark/top-2-busiest-api-slots) | Spark | Hard | 2026-12-16 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-12-16 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-12-15 |
