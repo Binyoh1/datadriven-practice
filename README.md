@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-16 |
 | [Left On](./practice/spark/left-on) | Spark | Hard | 2026-12-16 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-12-16 |
 | [Top 2 Busiest API Slots](./practice/spark/top-2-busiest-api-slots) | Spark | Hard | 2026-12-16 |
