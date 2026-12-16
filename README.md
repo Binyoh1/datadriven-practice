@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-12-16 |
 | [Price Rank](./practice/spark/price-rank) | Spark | Easy | 2026-12-16 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-16 |
 | [Left On](./practice/spark/left-on) | Spark | Hard | 2026-12-16 |
