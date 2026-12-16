@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-12-15 |
 | [The Price Bander](./practice/python/the-price-bander) | Python | Easy | 2026-12-15 |
 | [The Multiplication Trail](./practice/python/the-multiplication-trail) | Python | Easy | 2026-12-15 |
