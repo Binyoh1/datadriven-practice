@@ -7,5 +7,5 @@ def prefix_based_word_replacement(roots: list[str], sentence: str):
         word = root
     outputs.append(word)
     
-  return(" ".join(outputs))
+  return " ".join(outputs)
   
