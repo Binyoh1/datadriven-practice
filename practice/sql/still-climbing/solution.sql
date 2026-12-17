@@ -1,7 +1,11 @@
 SELECT 
   svc_name,
   FLOOR(
-    NULLIF(AVG(CASE WHEN MONTH(checked) = 3 THEN 1 ELSE 0 END), 1) * 100
+    SUM(CASE WHEN MONTH(checked) = 3 THEN 1 ELSE 0 END) * 100
+    / (
+      SUM(CASE WHEN MONTH(checked) = 3 THEN 1 ELSE 0 END)
+      + SUM(CASE WHEN MONTH(checked) = 2 THEN 1 END)
+    )
   ) AS march_share_pct
 FROM svc_health
 WHERE checked >= '2026-02-01'
