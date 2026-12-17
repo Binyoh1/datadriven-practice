@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Among Results](./practice/spark/first-among-results) | Spark | Hard | 2026-12-17 |
 | [First Among Results](./practice/sql/first-among-results) | SQL | Hard | 2026-12-17 |
 | [Campaign Revenue Totals](./practice/spark/campaign-revenue-totals) | Spark | Easy | 2026-12-17 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-17 |
