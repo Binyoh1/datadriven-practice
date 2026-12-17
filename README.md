@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Loudest in the Room](./practice/spark/loudest-in-the-room) | Spark | Hard | 2026-12-17 |
 | [Loudest in the Room](./practice/sql/loudest-in-the-room) | SQL | Hard | 2026-12-17 |
 | [Still Climbing](./practice/spark/still-climbing) | Spark | Hard | 2026-12-17 |
 | [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-12-17 |
