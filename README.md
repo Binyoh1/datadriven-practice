@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-17 |
 | [Completion Rate](./practice/spark/completion-rate) | Spark | Hard | 2026-12-17 |
 | [Completion Rate](./practice/sql/completion-rate) | SQL | Hard | 2026-12-17 |
 | [First Among Results](./practice/spark/first-among-results) | Spark | Hard | 2026-12-17 |
