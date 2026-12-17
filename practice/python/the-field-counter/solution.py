@@ -1,6 +1,6 @@
 def count_key_occurrences(records, key):
   result = {}
-  for r in records:
-    if key in r:
-      result[r[key]] = result.get(r[key], 0) + 1
+  for record in records:
+    if key in record:
+      result[record[key]] = result.get(record[key], 0) + 1
   return result
