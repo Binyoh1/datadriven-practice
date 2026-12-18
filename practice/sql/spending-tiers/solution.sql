@@ -12,8 +12,8 @@ ovr_avg AS (
 SELECT 
   ua.user_id,
   CASE 
-    WHEN (ua.avg_amount - oa.ovr_avg) * 100.0 / oa.ovr_avg > 5.0 THEN 'high'
-    WHEN (avg_amount - oa.ovr_avg) * 100.0 / oa.ovr_avg < -5.0 THEN 'low'
+    WHEN (ua.avg_amount - oa.ovr_avg) * 1.0 / oa.ovr_avg > 0.05 THEN 'high'
+    WHEN (avg_amount - oa.ovr_avg) * 1.0 / oa.ovr_avg < -0.05 THEN 'low'
     ELSE 'medium'
   END AS tier
 FROM user_avgs ua
