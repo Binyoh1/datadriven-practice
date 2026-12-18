@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Did We Actually Make Money?](./practice/spark/did-we-actually-make-money) | Spark | Medium | 2026-12-18 |
 | [Endpoint Performance Report](./practice/spark/endpoint-performance-report) | Spark | Medium | 2026-12-18 |
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-12-18 |
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-12-18 |
