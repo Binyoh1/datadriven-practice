@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Spending Tiers](./practice/spark/spending-tiers) | Spark | Medium | 2026-12-18 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-12-18 |
 | [Kings of the Calendar](./practice/spark/kings-of-the-calendar) | Spark | Hard | 2026-12-18 |
 | [Kings of the Calendar](./practice/sql/kings-of-the-calendar) | SQL | Hard | 2026-12-18 |
