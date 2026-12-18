@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
 | [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-12-17 |
 | [Loudest in the Room](./practice/spark/loudest-in-the-room) | Spark | Hard | 2026-12-17 |
 | [Loudest in the Room](./practice/sql/loudest-in-the-room) | SQL | Hard | 2026-12-17 |
