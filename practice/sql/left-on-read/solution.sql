@@ -1,11 +1,12 @@
 SELECT 
   campaign,
-  SUM(CASE WHEN opened THEN 1 ELSE 0 END) AS open_count
+  SUM(opened) AS open_count
 FROM push_notifs
 WHERE campaign IS NOT NULL
 GROUP BY campaign
-HAVING SUM(CASE WHEN opened THEN 1 ELSE 0 END) > (
-  SELECT AVG(CASE WHEN opened THEN 1 ELSE 0 END)
+HAVING SUM(opened) > (
+  SELECT SUM(opened) * 1.0 / COUNT(DISTINCT campaign)
   FROM push_notifs
+  WHERE campaign IS NOT NULL
 )
 ORDER BY open_count DESC
