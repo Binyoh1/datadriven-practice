@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Kings of the Calendar](./practice/sql/kings-of-the-calendar) | SQL | Hard | 2026-12-18 |
 | [Left on Read](./practice/spark/left-on-read) | Spark | Hard | 2026-12-18 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-12-18 |
 | [Did We Actually Make Money?](./practice/spark/did-we-actually-make-money) | Spark | Medium | 2026-12-18 |
