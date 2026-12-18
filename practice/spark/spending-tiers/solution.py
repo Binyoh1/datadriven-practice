@@ -13,8 +13,8 @@ result = (
   .crossJoin(ovr_avg)
   .select(
     F.col('user_id'),
-    F.when((F.col('avg_amount') - F.col('ovr_avg')) / F.col('ovr_avg') > 0.05, F.lit("high"))
-      .when((F.col('avg_amount') - F.col('ovr_avg')) / F.col('ovr_avg') < -0.05, F.lit("low"))
+    F.when(F.col('avg_amount') > F.col('ovr_avg') * 1.05, F.lit("high"))
+      .when(F.col('avg_amount') < F.col('ovr_avg') * 0.95, F.lit("low"))
       .otherwise(F.lit("medium"))
       .alias('tier')
   )
