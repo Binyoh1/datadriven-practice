@@ -1,17 +1,16 @@
-WITH category_max AS (
+SELECT 
+  category,
+  product_name,
+  price
+FROM (
   SELECT 
     category,
-    MAX(price) AS max_price
+    product_name,
+    price,
+    MAX(price) OVER (PARTITION BY category) AS max_cat_price
   FROM products
-  GROUP BY category
 )
-SELECT 
-  cm.category,
-  p.product_name,
-  p.price
-FROM products p
-JOIN category_max cm ON p.category = cm.category
-  AND p.price = cm.max_price
+WHERE price = max_cat_price
 ORDER BY 
-  cm.category,
-  p.product_name
+  category,
+  product_name
