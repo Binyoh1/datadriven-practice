@@ -1,8 +1,4 @@
-SELECT 
-  category,
-  product_name,
-  price
-FROM (
+WITH product_ranking AS (
   SELECT 
     category,
     product_name,
@@ -13,6 +9,11 @@ FROM (
     ) AS product_rank
   FROM products
 )
+SELECT 
+  category,
+  product_name,
+  price
+FROM product_ranking
 WHERE product_rank = 1
 ORDER BY 
   category,
