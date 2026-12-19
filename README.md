@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-12-19 |
 | [Customers Without Orders](./practice/spark/customers-without-orders) | Spark | Easy | 2026-12-19 |
 | [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Easy | 2026-12-19 |
 | [Priciest Item in Each Category](./practice/spark/priciest-item-in-each-category) | Spark | Easy | 2026-12-19 |
