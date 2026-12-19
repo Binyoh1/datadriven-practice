@@ -7,10 +7,13 @@ FROM (
     category,
     product_name,
     price,
-    MAX(price) OVER (PARTITION BY category) AS max_cat_price
+    RANK() OVER (
+      PARTITION BY category
+      ORDER BY price DESC
+    ) AS product_rank
   FROM products
 )
-WHERE price = max_cat_price
+WHERE product_rank = 1
 ORDER BY 
   category,
   product_name
