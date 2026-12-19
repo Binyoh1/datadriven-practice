@@ -1,28 +1,22 @@
 import pyspark.sql.functions as F
+from pyspark.sql.window import Window
 
-cat_max = (
-  products
-  .groupBy('category')
-  .agg(F.max('price').alias('max_price'))
-)
+ws_category_max = Window.partitionBy('category')
 
 result = (
   products.alias('p')
-  .join(
-    cat_max.alias('cm'),
-    on=(
-      (F.col('p.category') == F.col('cm.category')) 
-      & (F.col('p.price') == F.col('cm.max_price'))
-    ),
-    how="inner"
+  .withColumn(
+    'max_cat_price',
+    F.max('price').over(ws_category_max)
   )
   .select(
-    F.col('cm.category'),
-    F.col('p.product_name'),
-    F.col('p.price')
+    F.col('category'),
+    F.col('product_name'),
+    F.col('price'),
   )
+  .filter(F.col('price') == F.col('max_cat_price'))
   .orderBy(
-    F.asc('cm.category'),
-    F.asc('p.product_name')
+    F.asc('category'),
+    F.asc('product_name')
   )
 )
