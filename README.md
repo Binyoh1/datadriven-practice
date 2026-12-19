@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Customers Without Orders](./practice/spark/customers-without-orders) | Spark | Easy | 2026-12-19 |
 | [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Easy | 2026-12-19 |
 | [Priciest Item in Each Category](./practice/spark/priciest-item-in-each-category) | Spark | Easy | 2026-12-19 |
 | [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-12-19 |
