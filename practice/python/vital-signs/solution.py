@@ -4,9 +4,7 @@ def final_health(initial_health, changes):
     result += c
     if result < 0:
       result = 0
-      continue
-    if result > 100:
+    elif result > 100:
       result = 100
-      continue
   
   return result
