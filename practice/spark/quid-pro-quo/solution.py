@@ -1,19 +1,27 @@
 import pyspark.sql.functions as F
 
+repo_reviewers = (
+  code_reviews
+  .select(
+    F.col('repo_name'),
+    F.col('reviewer')
+  )
+  .distinct()
+)
+
 result = (
-  code_reviews.alias('cr1')
+  repo_reviewers.alias('rr1')
   .join(
-    code_reviews.alias('cr2'),
+    repo_reviewers.alias('rr2'),
     on=(
-      (F.col('cr1.repo_name') == F.col('cr2.repo_name'))
-      & (F.col('cr1.reviewer') < F.col('cr2.reviewer'))
+      (F.col('rr1.repo_name') == F.col('rr2.repo_name'))
+      & (F.col('rr1.reviewer') < F.col('rr2.reviewer'))
     ),
     how="inner"
   )
   .select(
-    F.col('cr1.repo_name'),
-    F.col('cr1.reviewer').alias('first_engineer'),
-    F.col('cr2.reviewer').alias('second_engineer')
+    F.col('rr1.repo_name'),
+    F.col('rr1.reviewer').alias('first_engineer'),
+    F.col('rr2.reviewer').alias('second_engineer')
   )
-  .distinct()
 )
