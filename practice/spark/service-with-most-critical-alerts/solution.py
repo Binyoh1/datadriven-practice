@@ -2,13 +2,9 @@ import pyspark.sql.functions as F
 
 critical_counts = (
   alert_events
+  .filter(F.lower('severity') == F.lit("critical"))
   .groupBy('svc_name')
-  .agg(
-    F.sum(
-      F.when(F.lower('severity') == F.lit("critical"), 1)
-        .otherwise(0)
-    ).alias('critical_alerts')
-  )
+  .agg(F.count('alert_id').alias('critical_alerts'))
 )
 
 result = (
