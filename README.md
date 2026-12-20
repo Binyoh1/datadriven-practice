@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Quid Pro Quo](./practice/spark/quid-pro-quo) | Spark | Medium | 2026-12-20 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Medium | 2026-12-20 |
 | [The Quiet Alarms](./practice/spark/the-quiet-alarms) | Spark | Easy | 2026-12-19 |
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-12-19 |
