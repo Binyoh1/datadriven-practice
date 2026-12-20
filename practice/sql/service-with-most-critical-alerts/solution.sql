@@ -1,10 +1,9 @@
 WITH critical_counts AS (
   SELECT
     svc_name,
-    SUM(CASE 
-      WHEN LOWER(severity) = 'critical' THEN 1 ELSE 0 
-    END) AS critical_alerts
+    COUNT(alert_id) AS critical_alerts
   FROM alert_events
+  WHERE LOWER(severity) = 'critical'
   GROUP BY svc_name
 )
 SELECT 
