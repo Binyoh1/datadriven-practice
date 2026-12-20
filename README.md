@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Peak Company](./practice/spark/peak-company) | Spark | Hard | 2026-12-20 |
 | [Peak Company](./practice/sql/peak-company) | SQL | Hard | 2026-12-20 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-20 |
 | [Vital Signs](./practice/python/vital-signs) | Python | Hard | 2026-12-20 |
