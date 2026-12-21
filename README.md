@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Service With Most Critical Alerts](./practice/spark/service-with-most-critical-alerts) | Spark | Hard | 2026-12-20 |
 | [Service With Most Critical Alerts](./practice/sql/service-with-most-critical-alerts) | SQL | Hard | 2026-12-20 |
 | [Peak Company](./practice/spark/peak-company) | Spark | Hard | 2026-12-20 |
