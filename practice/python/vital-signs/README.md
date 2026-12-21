@@ -2,7 +2,7 @@
 
 *The score on the dashboard only has so much room to move.*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/vital_signs)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/vital_signs)
 
 ## How it went
 

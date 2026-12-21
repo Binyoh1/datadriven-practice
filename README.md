@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Peak Company](./practice/spark/peak-company) | Spark | Hard | 2026-12-20 |
 | [Peak Company](./practice/sql/peak-company) | SQL | Hard | 2026-12-20 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-20 |
-| [Vital Signs](./practice/python/vital-signs) | Python | Hard | 2026-12-20 |
+| [Vital Signs](./practice/python/vital-signs) | Python | Easy | 2026-12-20 |
 | [Quid Pro Quo](./practice/spark/quid-pro-quo) | Spark | Easy | 2026-12-20 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
 | [The Quiet Alarms](./practice/spark/the-quiet-alarms) | Spark | Easy | 2026-12-19 |
