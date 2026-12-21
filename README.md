@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Click Revenue](./practice/spark/click-revenue) | Spark | Medium | 2026-12-21 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-12-21 |
 | [Clean Averages](./practice/spark/clean-averages) | Spark | Medium | 2026-12-21 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-12-21 |
