@@ -12,7 +12,7 @@
 | Accepted | on the first submission |
 | Time | 13 min |
 | Hints | none |
-| Query complexity | O(n log n), the optimum is O(n) |
+| Query complexity | O(n), optimal |
 | Concepts | Deduplication, Execution Order, Grouping, Group Filtering, Set Membership, Inner Joins, Query Basics, Filtering |
 
 The accepted solution is in [`solution.sql`](./solution.sql).
