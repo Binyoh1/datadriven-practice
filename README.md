@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-20 |
 | [Vital Signs](./practice/python/vital-signs) | Python | Hard | 2026-12-20 |
 | [Quid Pro Quo](./practice/spark/quid-pro-quo) | Spark | Medium | 2026-12-20 |
-| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Medium | 2026-12-20 |
+| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
 | [The Quiet Alarms](./practice/spark/the-quiet-alarms) | Spark | Easy | 2026-12-19 |
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-12-19 |
 | [Events by Month Across Years](./practice/spark/events-by-month-across-years) | Spark | Easy | 2026-12-19 |
