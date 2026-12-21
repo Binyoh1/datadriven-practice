@@ -12,7 +12,7 @@
 | Accepted | on the first submission |
 | Time | 6 min |
 | Hints | none |
-| Query complexity | O(n log n), the optimum is O(n) |
+| Query complexity | O(n), optimal |
 | Concepts | Counting, Grouping, Group Filtering, Null Handling, Query Basics, Sums & Averages, Filtering |
 
 The accepted solution is in [`solution.sql`](./solution.sql).

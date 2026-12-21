@@ -6,4 +6,3 @@ FROM products
 WHERE rating IS NOT NULL
 GROUP BY category
 HAVING COUNT(product_id) >= 3
-ORDER BY rated_products DESC
