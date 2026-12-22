@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Lines on the Map](./practice/spark/lines-on-the-map) | Spark | Medium | 2026-12-22 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-12-22 |
 | [Everyone Counts](./practice/spark/everyone-counts) | Spark | Medium | 2026-12-22 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-12-22 |
