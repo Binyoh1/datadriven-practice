@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Everyone Counts](./practice/spark/everyone-counts) | Spark | Medium | 2026-12-22 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-12-22 |
 | [Hottest Regions by CPU](./practice/spark/hottest-regions-by-cpu) | Spark | Hard | 2026-12-21 |
 | [Hottest Regions by CPU](./practice/sql/hottest-regions-by-cpu) | SQL | Hard | 2026-12-21 |
