@@ -531,7 +531,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Warm Edges](./practice/spark/the-warm-edges) | Spark | Hard | 2026-10-18 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-18 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
-| [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-10-17 |
+| [People by the Numbers](./practice/spark/people-by-the-numbers) | Spark | Easy | 2026-10-17 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
 | [Paid Attention](./practice/spark/paid-attention) | Spark | Medium | 2026-10-16 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
