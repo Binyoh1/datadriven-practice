@@ -1,8 +1,8 @@
-# Busiest Pipeline Month
+# The Wrong Month
 
-*One month, more pipeline runs than any other.*
+*Maintenance can have the other eleven*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/busiest_pipeline_month)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_wrong_month)
 
 ## How it went
 
