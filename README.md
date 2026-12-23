@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Click Revenue](./practice/spark/click-revenue) | Spark | Medium | 2026-12-21 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-12-21 |
 | [Clean Averages](./practice/spark/clean-averages) | Spark | Medium | 2026-12-21 |
-| [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-12-21 |
+| [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-21 |
 | [Sent From Elsewhere](./practice/spark/sent-from-elsewhere) | Spark | Easy | 2026-12-21 |
 | [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Service With Most Critical Alerts](./practice/spark/service-with-most-critical-alerts) | Spark | Hard | 2026-12-20 |
