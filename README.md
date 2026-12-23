@@ -234,7 +234,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-03 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-02 |
 | [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-02 |
-| [The Date Sorter](./practice/python/the-date-sorter) | Python | Medium | 2026-12-02 |
+| [Days Out of Place](./practice/python/days-out-of-place) | Python | Medium | 2026-12-02 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
 | [Who Comes Early](./practice/spark/who-comes-early) | Spark | Hard | 2026-12-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
