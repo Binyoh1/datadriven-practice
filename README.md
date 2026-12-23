@@ -112,7 +112,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-12-12 |
 | [The Opening Run](./practice/spark/the-opening-run) | Spark | Easy | 2026-12-12 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-12-12 |
-| [Active API Tokens](./practice/spark/active-api-tokens) | Spark | Easy | 2026-12-11 |
+| [Keys That Turned](./practice/spark/keys-that-turned) | Spark | Easy | 2026-12-11 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-12-11 |
 | [The Token Census](./practice/spark/the-token-census) | Spark | Easy | 2026-12-11 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-12-11 |
