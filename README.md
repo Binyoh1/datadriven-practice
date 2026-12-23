@@ -552,7 +552,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Big Spenders](./practice/spark/big-spenders) | Spark | Easy | 2026-10-06 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-06 |
 | [Active Token Owners in 2026](./practice/spark/active-token-owners-in-year) | Spark | Easy | 2026-10-06 |
-| [Active Campaigns](./practice/spark/active-campaigns) | Spark | Hard | 2026-10-06 |
+| [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-10-06 |
 | [Annual Cloud Spend Summary](./practice/spark/annual-cloud-spend-summary) | Spark | Easy | 2026-10-06 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-06 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-10-06 |
