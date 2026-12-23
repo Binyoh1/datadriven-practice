@@ -440,7 +440,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Verify Commit ID Uniqueness](./practice/spark/verify-commit-id-uniqueness) | Spark | Easy | 2026-11-06 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-06 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
-| [The Tag Order](./practice/spark/the-tag-order) | Spark | Medium | 2026-11-04 |
+| [Rough Landings](./practice/spark/rough-landings) | Spark | Medium | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [Food Truck Operations Data Model](./practice/data_modeling/food-truck-operations-data-model) | Data Modeling | Medium | 2026-11-03 |
 | [Familiar Faces](./practice/python/familiar-faces) | Python | Medium | 2026-11-03 |
