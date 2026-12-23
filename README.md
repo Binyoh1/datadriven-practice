@@ -265,7 +265,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-11-28 |
 | [Where the Line Breaks](./practice/python/where-the-line-breaks) | Python | Hard | 2026-11-28 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-11-28 |
-| [Explode List](./practice/python/explode-list) | Python | Easy | 2026-11-28 |
+| [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-11-28 |
 | [Trend Spotter](./practice/spark/trend-spotter) | Spark | Medium | 2026-11-28 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-28 |
 | [The Price of Curiosity](./practice/spark/the-price-of-curiosity) | Spark | Easy | 2026-11-28 |
