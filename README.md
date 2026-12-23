@@ -472,7 +472,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-29 |
 | [The Long Sell](./practice/spark/the-long-sell) | Spark | Medium | 2026-10-29 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
-| [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-10-28 |
+| [On the Clock](./practice/python/on-the-clock) | Python | Hard | 2026-10-28 |
 | [Nothing Left to Sell](./practice/spark/nothing-left-to-sell) | Spark | Medium | 2026-10-28 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
 | [Sight Unseen](./practice/spark/sight-unseen) | Spark | Medium | 2026-10-27 |
