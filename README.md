@@ -307,7 +307,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Campaign Click Rate](./practice/sql/campaign-click-rate) | SQL | Hard | 2026-11-25 |
 | [Balance of Arms](./practice/spark/balance-of-arms) | Spark | Hard | 2026-11-25 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-25 |
-| [The Chunked Reader](./practice/python/the-chunked-reader) | Python | Medium | 2026-11-25 |
+| [Small Bites Only](./practice/python/small-bites-only) | Python | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/spark/the-lion-s-share) | Spark | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
 | [Deploy Outcomes by Service](./practice/spark/deploy-outcomes-by-service) | Spark | Medium | 2026-11-25 |
