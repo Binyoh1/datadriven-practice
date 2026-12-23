@@ -229,7 +229,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-12-01 |
 | [Session-Fit Content](./practice/spark/session-fit-content) | Spark | Medium | 2026-12-01 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-12-01 |
-| [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-12-01 |
+| [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-12-01 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-12-01 |
 | [Double Vision](./practice/spark/double-vision) | Spark | Medium | 2026-12-01 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-01 |
