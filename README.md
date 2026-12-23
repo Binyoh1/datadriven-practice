@@ -437,7 +437,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-11-09 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-11-09 |
 | [Family Letters](./practice/python/family-letters) | Python | Hard | 2026-11-09 |
-| [Metric Trend by Department](./practice/spark/metric-trend-by-department) | Spark | Easy | 2026-11-09 |
+| [The Annual Review](./practice/spark/the-annual-review) | Spark | Easy | 2026-11-09 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-11-09 |
 | [The Second Time Around](./practice/spark/the-second-time-around) | Spark | Medium | 2026-11-09 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
