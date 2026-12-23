@@ -549,7 +549,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-07 |
 | [Never Came Cheap](./practice/spark/never-came-cheap) | Spark | Hard | 2026-10-06 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-06 |
-| [Big Spenders](./practice/spark/big-spenders) | Spark | Easy | 2026-10-06 |
+| [The Inner Circle](./practice/spark/the-inner-circle) | Spark | Easy | 2026-10-06 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-10-06 |
 | [The Keyholders](./practice/spark/the-keyholders) | Spark | Easy | 2026-10-06 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-10-06 |
