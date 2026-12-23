@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Gap Between Neighbors](./practice/spark/the-gap-between-neighbors) | Spark | Hard | 2026-12-23 |
 | [The Gap Between Neighbors](./practice/sql/the-gap-between-neighbors) | SQL | Hard | 2026-12-23 |
 | [Extreme Category Totals](./practice/spark/extreme-category-totals) | Spark | Hard | 2026-12-23 |
 | [Extreme Category Totals](./practice/sql/extreme-category-totals) | SQL | Hard | 2026-12-23 |
