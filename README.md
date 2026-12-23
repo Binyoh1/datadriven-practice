@@ -153,7 +153,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-12-08 |
 | [Both Ways](./practice/spark/both-ways) | Spark | Medium | 2026-12-08 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-12-08 |
-| [Returning Buyers](./practice/spark/returning-buyers) | Spark | Hard | 2026-12-08 |
+| [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-12-08 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-08 |
 | [The Rotated Array](./practice/python/the-rotated-array) | Python | Easy | 2026-12-08 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2026-12-08 |
