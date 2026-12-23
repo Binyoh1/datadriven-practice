@@ -99,7 +99,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-12-14 |
 | [High-Rated In-Stock Percentage](./practice/spark/high-rated-in-stock-percentage) | Spark | Easy | 2026-12-14 |
-| [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-12-14 |
+| [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-12-14 |
 | [Sleepless on Call](./practice/spark/sleepless-on-call) | Spark | Medium | 2026-12-14 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-14 |
 | [Spending Range](./practice/spark/spending-range) | Spark | Hard | 2026-12-14 |
