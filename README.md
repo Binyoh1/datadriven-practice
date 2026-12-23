@@ -358,7 +358,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [First Light](./practice/spark/first-light) | Spark | Hard | 2026-11-20 |
 | [First Light](./practice/sql/first-light) | SQL | Hard | 2026-11-20 |
 | [Device Mix](./practice/spark/device-mix) | Spark | Medium | 2026-11-20 |
-| [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-11-20 |
+| [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-11-20 |
 | [The Blind Spot](./practice/spark/the-blind-spot) | Spark | Hard | 2026-11-20 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-11-20 |
 | [Above the Line](./practice/spark/above-the-line) | Spark | Hard | 2026-11-19 |
