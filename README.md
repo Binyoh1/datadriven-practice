@@ -509,7 +509,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-10-20 |
 | [The Retail Blueprint](./practice/data_modeling/the-retail-blueprint) | Data Modeling | Medium | 2026-10-19 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-19 |
-| [Above Category Average](./practice/spark/above-category-average) | Spark | Medium | 2026-10-19 |
+| [The Shop Window](./practice/spark/the-shop-window) | Spark | Medium | 2026-10-19 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-10-19 |
 | [Average Spending by Account Status](./practice/spark/average-spending-by-account-status) | Spark | Medium | 2026-10-19 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-10-19 |
