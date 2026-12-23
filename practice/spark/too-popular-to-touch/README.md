@@ -1,8 +1,8 @@
-# Shared Endpoints
+# Too Popular to Touch
 
-*Shared credentials across endpoints.*
+*Break this one and everybody calls*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/shared_endpoints)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/too_popular_to_touch)
 
 ## How it went
 
