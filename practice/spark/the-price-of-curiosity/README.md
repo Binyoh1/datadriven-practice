@@ -1,8 +1,8 @@
-# Ad Clickers
+# The Price of Curiosity
 
-*Who clicked? What did they spend?*
+*We know who clicks the ads*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/ad_clickers)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_price_of_curiosity)
 
 ## How it went
 

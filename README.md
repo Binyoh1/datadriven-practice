@@ -268,7 +268,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Explode List](./practice/python/explode-list) | Python | Easy | 2026-11-28 |
 | [Trend Spotter](./practice/spark/trend-spotter) | Spark | Medium | 2026-11-28 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-28 |
-| [Ad Clickers](./practice/spark/ad-clickers) | Spark | Easy | 2026-11-28 |
+| [The Price of Curiosity](./practice/spark/the-price-of-curiosity) | Spark | Easy | 2026-11-28 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-28 |
 | [Repeat Offenders](./practice/spark/repeat-offenders) | Spark | Hard | 2026-11-28 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-28 |
