@@ -529,7 +529,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Above Their Station](./practice/spark/above-their-station) | Spark | Medium | 2026-10-15 |
 | [Above Their Station](./practice/sql/above-their-station) | SQL | Medium | 2026-10-15 |
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-10-14 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-14 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-14 |
 | [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-10-13 |
 | [Build Success vs Failure by Repo](./practice/spark/build-success-vs-failure-by-repo) | Spark | Medium | 2026-10-13 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
