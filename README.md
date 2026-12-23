@@ -475,7 +475,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-10-28 |
 | [Stock Status](./practice/spark/stock-status) | Spark | Medium | 2026-10-28 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
-| [Buyers Who Never Browsed](./practice/spark/buyers-who-never-browsed) | Spark | Medium | 2026-10-27 |
+| [Sight Unseen](./practice/spark/sight-unseen) | Spark | Medium | 2026-10-27 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-10-27 |
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-10-27 |
 | [Error Category Breakdown](./practice/spark/error-category-breakdown) | Spark | Medium | 2026-10-27 |
