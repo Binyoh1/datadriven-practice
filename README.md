@@ -522,7 +522,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [The Middle Shelf](./practice/spark/the-middle-shelf) | Spark | Easy | 2026-10-20 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-10-20 |
-| [The Retail Blueprint](./practice/data_modeling/the-retail-blueprint) | Data Modeling | Medium | 2026-10-19 |
+| [Scene of the Sale](./practice/data_modeling/scene-of-the-sale) | Data Modeling | Medium | 2026-10-19 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-19 |
 | [The Shop Window](./practice/spark/the-shop-window) | Spark | Medium | 2026-10-19 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-10-19 |
