@@ -314,7 +314,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
 | [The Slow Build](./practice/spark/the-slow-build) | Spark | Medium | 2026-11-25 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-11-25 |
-| [Cloud Cost Breakdown by Provider](./practice/spark/cloud-cost-breakdown-by-provider) | Spark | Medium | 2026-11-25 |
+| [Heavy Clouds Back East](./practice/spark/heavy-clouds-back-east) | Spark | Medium | 2026-11-25 |
 | [Heavy Clouds Back East](./practice/sql/heavy-clouds-back-east) | SQL | Medium | 2026-11-25 |
 | [Between Worlds](./practice/spark/between-worlds) | Spark | Hard | 2026-11-25 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-25 |
