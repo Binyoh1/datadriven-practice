@@ -465,7 +465,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-31 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-10-31 |
 | [Tenure Mentorship Match](./practice/spark/tenure-mentorship-match) | Spark | Medium | 2026-10-31 |
-| [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-10-31 |
+| [The Repo Elder](./practice/sql/the-repo-elder) | SQL | Medium | 2026-10-31 |
 | [Tiers of Want](./practice/spark/tiers-of-want) | Spark | Hard | 2026-10-30 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-30 |
 | [The Celebrity Problem](./practice/data_modeling/the-celebrity-problem) | Data Modeling | Medium | 2026-10-29 |
