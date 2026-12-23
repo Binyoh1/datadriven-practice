@@ -1,8 +1,8 @@
-# Cheapest Cost Per Region
+# A Low Bar
 
-*Lowest spend per region.*
+*The cheapest charge makes others suspicious*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/cheapest_cost_per_region)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/a_low_bar)
 
 ## How it went
 
