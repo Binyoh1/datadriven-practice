@@ -1,8 +1,8 @@
-# Second Highest Cloud Cost
+# Heir Apparent
 
-*The second biggest bill on record.*
+*The biggest bill could be bogus*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/second_highest_cloud_cost)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/heir_apparent)
 
 ## How it went
 
