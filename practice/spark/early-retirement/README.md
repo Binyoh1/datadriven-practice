@@ -1,8 +1,8 @@
-# Feature Name Intersection
+# Early Retirement
 
-*Training names versus serving names. The overlap.*
+*Another pipeline already has its job*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/feature_name_intersection)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/early_retirement)
 
 ## How it went
 
