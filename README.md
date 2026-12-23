@@ -495,7 +495,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
 | [The Crown Jewels](./practice/spark/the-crown-jewels) | Spark | Easy | 2026-10-22 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-22 |
-| [Views by Content Type](./practice/spark/views-by-content-type) | Spark | Easy | 2026-10-22 |
+| [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-22 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-22 |
 | [Average Watch Time by Format](./practice/spark/average-watch-time-by-format) | Spark | Easy | 2026-10-22 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-10-22 |
