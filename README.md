@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Never Been Sold](./practice/spark/never-been-sold) | Spark | Easy | 2026-12-19 |
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-12-19 |
 | [Priciest Item in Each Category](./practice/spark/priciest-item-in-each-category) | Spark | Easy | 2026-12-19 |
-| [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-12-19 |
+| [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-12-19 |
 | [The Placement Fixer](./practice/python/the-placement-fixer) | Python | Easy | 2026-12-19 |
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-12-19 |
 | [Spending Tiers](./practice/spark/spending-tiers) | Spark | Medium | 2026-12-18 |
