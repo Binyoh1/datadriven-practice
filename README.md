@@ -319,7 +319,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Deploy Outcomes by Service](./practice/sql/deploy-outcomes-by-service) | SQL | Medium | 2026-11-25 |
 | [Cheapest Line for Network-Heavy Teams](./practice/spark/cheapest-line-for-network-heavy-teams) | Spark | Easy | 2026-11-24 |
 | [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Easy | 2026-11-24 |
-| [Batch Job Performance Tiers](./practice/spark/batch-job-performance-tiers) | Spark | Easy | 2026-11-24 |
+| [The Performance Review](./practice/spark/the-performance-review) | Spark | Easy | 2026-11-24 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-11-24 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Under Observation](./practice/spark/under-observation) | Spark | Medium | 2026-11-24 |
