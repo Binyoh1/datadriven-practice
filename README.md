@@ -176,7 +176,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Competing Standards](./practice/spark/competing-standards) | Spark | Hard | 2026-12-06 |
 | [Competing Standards](./practice/sql/competing-standards) | SQL | Hard | 2026-12-06 |
 | [Average Sessions Per User](./practice/spark/average-sessions-per-user) | Spark | Easy | 2026-12-06 |
-| [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-12-06 |
+| [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-12-06 |
 | [The Last Checkout](./practice/spark/the-last-checkout) | Spark | Hard | 2026-12-06 |
 | [While Supplies Last](./practice/spark/while-supplies-last) | Spark | Medium | 2026-12-06 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-06 |
