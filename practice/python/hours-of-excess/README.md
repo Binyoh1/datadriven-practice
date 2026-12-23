@@ -1,8 +1,8 @@
-# Detect Outliers
+# Hours of Excess
 
-*Most values are normal. Some are suspicious.*
+*This much data needs an explanation*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/detect_outliers)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/hours_of_excess)
 
 ## How it went
 
