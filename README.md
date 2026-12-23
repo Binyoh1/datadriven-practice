@@ -206,7 +206,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Highest and Lowest Cloud Costs](./practice/spark/highest-and-lowest-cloud-costs) | Spark | Medium | 2026-12-06 |
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-12-06 |
 | [Device Type Serving Most Users](./practice/spark/device-type-serving-most-users) | Spark | Medium | 2026-12-06 |
-| [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-12-06 |
+| [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-12-06 |
 | [Same as a Minute Ago](./practice/python/same-as-a-minute-ago) | Python | Hard | 2026-12-05 |
 | [Transaction Share of User Spend](./practice/spark/transaction-share-of-user-spend) | Spark | Medium | 2026-12-05 |
 | [Transaction Share of User Spend](./practice/sql/transaction-share-of-user-spend) | SQL | Medium | 2026-12-05 |
