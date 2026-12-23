@@ -292,7 +292,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Last Known Good](./practice/python/the-last-known-good) | Python | Medium | 2026-11-27 |
 | [Quality Gate](./practice/python/quality-gate) | Python | Medium | 2026-11-27 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-11-27 |
-| [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-11-27 |
+| [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-11-27 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-11-27 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-11-27 |
 | [Best in Show](./practice/spark/best-in-show) | Spark | Medium | 2026-11-26 |
