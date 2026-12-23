@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-12-22 |
 | [Everyone Counts](./practice/spark/everyone-counts) | Spark | Medium | 2026-12-22 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-12-22 |
-| [Hottest Regions by CPU](./practice/spark/hottest-regions-by-cpu) | Spark | Hard | 2026-12-21 |
+| [Running Hot](./practice/spark/running-hot) | Spark | Hard | 2026-12-21 |
 | [Running Hot](./practice/sql/running-hot) | SQL | Hard | 2026-12-21 |
 | [Both Sides of the Shelf](./practice/spark/both-sides-of-the-shelf) | Spark | Medium | 2026-12-21 |
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-21 |
