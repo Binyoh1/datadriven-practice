@@ -1,8 +1,8 @@
-# Find the Fifth Largest Cost
+# Sky High Charges
 
-*Not the biggest. Not the smallest. The fifth.*
+*The top five is getting crowded*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/find_the_fifth_largest_cost)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/sky_high_charges)
 
 ## How it went
 

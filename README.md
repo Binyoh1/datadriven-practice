@@ -197,7 +197,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Mirror Image](./practice/python/the-mirror-image) | Python | Easy | 2026-12-06 |
 | [Low-Volume Stream Topics](./practice/spark/low-volume-stream-topics) | Spark | Easy | 2026-12-06 |
 | [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-12-06 |
-| [Find the Fifth Largest Cost](./practice/spark/find-the-fifth-largest-cost) | Spark | Medium | 2026-12-06 |
+| [Sky High Charges](./practice/spark/sky-high-charges) | Spark | Medium | 2026-12-06 |
 | [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-12-06 |
 | [Never the Same Again](./practice/spark/never-the-same-again) | Spark | Medium | 2026-12-06 |
 | [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-12-06 |
