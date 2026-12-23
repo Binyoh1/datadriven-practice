@@ -515,7 +515,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Still Watching](./practice/spark/still-watching) | Spark | Easy | 2026-10-22 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-10-22 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
-| [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-10-21 |
+| [Initials Only](./practice/python/initials-only) | Python | Easy | 2026-10-21 |
 | [Act Your Age](./practice/spark/act-your-age) | Spark | Easy | 2026-10-21 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-10-21 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-21 |
