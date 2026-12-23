@@ -1,8 +1,8 @@
-# The Numbered Chair
+# Beyond the Podium
 
-*A standing list. Position n holds one entry.*
+*Fourth place has a name too*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_numbered_chair)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/beyond_the_podium)
 
 ## How it went
 

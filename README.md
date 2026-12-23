@@ -116,7 +116,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-12-11 |
 | [The Token Census](./practice/spark/the-token-census) | Spark | Easy | 2026-12-11 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-12-11 |
-| [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-12-11 |
+| [Beyond the Podium](./practice/python/beyond-the-podium) | Python | Medium | 2026-12-11 |
 | [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-12-11 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-11 |
 | [Signs of Life](./practice/spark/signs-of-life) | Spark | Easy | 2026-12-11 |
