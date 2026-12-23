@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Priciest Item in Each Category](./practice/spark/priciest-item-in-each-category) | Spark | Easy | 2026-12-19 |
 | [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-12-19 |
 | [The Placement Fixer](./practice/python/the-placement-fixer) | Python | Easy | 2026-12-19 |
-| [Group Average](./practice/python/group-average) | Python | Easy | 2026-12-19 |
+| [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-12-19 |
 | [Spending Tiers](./practice/spark/spending-tiers) | Spark | Medium | 2026-12-18 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-12-18 |
 | [Kings of the Calendar](./practice/spark/kings-of-the-calendar) | Spark | Hard | 2026-12-18 |
