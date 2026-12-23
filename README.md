@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Running Hot](./practice/sql/running-hot) | SQL | Hard | 2026-12-21 |
 | [Both Sides of the Shelf](./practice/spark/both-sides-of-the-shelf) | Spark | Medium | 2026-12-21 |
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-21 |
-| [Click Revenue](./practice/spark/click-revenue) | Spark | Medium | 2026-12-21 |
+| [Nobody We Know](./practice/spark/nobody-we-know) | Spark | Medium | 2026-12-21 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-12-21 |
 | [Pride of Place](./practice/spark/pride-of-place) | Spark | Medium | 2026-12-21 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-21 |
