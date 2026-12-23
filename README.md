@@ -505,7 +505,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-22 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-22 |
 | [Average Watch Time by Format](./practice/spark/average-watch-time-by-format) | Spark | Easy | 2026-10-22 |
-| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-10-22 |
+| [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-10-22 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
 | [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-10-21 |
 | [Act Your Age](./practice/spark/act-your-age) | Spark | Easy | 2026-10-21 |
