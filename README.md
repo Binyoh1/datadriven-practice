@@ -446,7 +446,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Familiar Faces](./practice/python/familiar-faces) | Python | Medium | 2026-11-03 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-11-03 |
 | [The Full Picture](./practice/spark/the-full-picture) | Spark | Hard | 2026-11-03 |
-| [The Full Picture](./practice/sql/the-full-picture) | SQL | Hard | 2026-11-03 |
+| [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-11-03 |
 | [Shared Category Purchasers](./practice/spark/shared-category-purchasers) | Spark | Medium | 2026-11-02 |
 | [Shared Category Purchasers](./practice/sql/shared-category-purchasers) | SQL | Medium | 2026-11-02 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-02 |
