@@ -349,7 +349,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Q by Q](./practice/spark/q-by-q) | Spark | Medium | 2026-11-21 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
 | [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-21 |
-| [Spending by Account Status](./practice/spark/spending-by-account-status) | Spark | Medium | 2026-11-20 |
+| [Friends in Low Standing](./practice/spark/friends-in-low-standing) | Spark | Medium | 2026-11-20 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-11-20 |
 | [Down the Rabbit Hole](./practice/spark/down-the-rabbit-hole) | Spark | Medium | 2026-11-20 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-11-20 |
