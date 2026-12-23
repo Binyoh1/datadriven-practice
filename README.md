@@ -532,7 +532,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-14 |
 | [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-10-13 |
 | [Build Success vs Failure by Repo](./practice/spark/build-success-vs-failure-by-repo) | Spark | Medium | 2026-10-13 |
-| [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
+| [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [Platform Speed](./practice/spark/platform-speed) | Spark | Medium | 2026-10-12 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Above the Curve](./practice/spark/above-the-curve) | Spark | Medium | 2026-10-11 |
