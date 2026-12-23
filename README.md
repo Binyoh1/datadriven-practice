@@ -415,7 +415,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Every Line Remembered](./practice/data_modeling/every-line-remembered) | Data Modeling | Easy | 2026-11-11 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-11-11 |
 | [High-Value Electronics](./practice/spark/high-value-electronics) | Spark | Hard | 2026-11-11 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-11 |
+| [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-11 |
 | [Services With Most Checks in 2025](./practice/spark/services-with-most-checks-in-year-1) | Spark | Hard | 2026-11-10 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-11-10 |
 | [The Grid Pivot](./practice/python/the-grid-pivot) | Python | Easy | 2026-11-10 |
