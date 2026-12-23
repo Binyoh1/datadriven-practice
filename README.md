@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Loudest Rooms](./practice/spark/the-loudest-rooms) | Spark | Medium | 2026-12-23 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-12-23 |
 | [Regional Status](./practice/spark/regional-status) | Spark | Hard | 2026-12-23 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-12-23 |
