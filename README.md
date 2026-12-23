@@ -105,7 +105,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Fault Lines](./practice/spark/fault-lines) | Spark | Hard | 2026-12-12 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-12-12 |
 | [The Transaction Breakdown](./practice/spark/the-transaction-breakdown) | Spark | Medium | 2026-12-12 |
-| [The Transaction Breakdown](./practice/sql/the-transaction-breakdown) | SQL | Medium | 2026-12-12 |
+| [Past Its Prime](./practice/sql/past-its-prime) | SQL | Medium | 2026-12-12 |
 | [The Phantom Readers](./practice/spark/the-phantom-readers) | Spark | Medium | 2026-12-12 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
 | [Versions of the Truth](./practice/spark/versions-of-the-truth) | Spark | Hard | 2026-12-12 |
