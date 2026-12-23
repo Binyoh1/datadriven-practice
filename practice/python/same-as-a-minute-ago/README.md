@@ -1,8 +1,8 @@
-# The String Shrinker
+# Same as a Minute Ago
 
-*Compress the string. Shorter wins.*
+*Boring nights make the shortest reports*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_string_shrinker)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/same_as_a_minute_ago)
 
 ## How it went
 
