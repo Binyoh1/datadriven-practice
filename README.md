@@ -292,7 +292,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-11-26 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-26 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-11-26 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-11-26 |
+| [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-11-26 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-11-26 |
 | [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-11-26 |
 | [Where the Data Breaks](./practice/spark/where-the-data-breaks) | Spark | Medium | 2026-11-26 |
