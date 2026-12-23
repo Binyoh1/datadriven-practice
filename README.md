@@ -492,7 +492,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Feature Vote Winner](./practice/spark/feature-vote-winner) | Spark | Hard | 2026-10-24 |
 | [Feature Vote Winner](./practice/sql/feature-vote-winner) | SQL | Hard | 2026-10-24 |
 | [Deployment Duration by Status](./practice/spark/deployment-duration-by-status) | Spark | Medium | 2026-10-23 |
-| [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
+| [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [The Crown Jewels](./practice/spark/the-crown-jewels) | Spark | Easy | 2026-10-22 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-22 |
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-22 |
