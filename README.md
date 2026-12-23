@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Pride of Place](./practice/spark/pride-of-place) | Spark | Medium | 2026-12-21 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-21 |
 | [Sent From Elsewhere](./practice/spark/sent-from-elsewhere) | Spark | Easy | 2026-12-21 |
-| [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
+| [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
 | [Service With Most Critical Alerts](./practice/spark/service-with-most-critical-alerts) | Spark | Hard | 2026-12-20 |
 | [Service With Most Critical Alerts](./practice/sql/service-with-most-critical-alerts) | SQL | Hard | 2026-12-20 |
 | [Peak Company](./practice/spark/peak-company) | Spark | Hard | 2026-12-20 |
