@@ -86,7 +86,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [High-Rated In-Stock Percentage](./practice/spark/high-rated-in-stock-percentage) | Spark | Easy | 2026-12-14 |
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-12-14 |
 | [Alert Response Breakdown](./practice/spark/alert-response-breakdown) | Spark | Medium | 2026-12-14 |
-| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-14 |
+| [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-14 |
 | [Spending Range](./practice/spark/spending-range) | Spark | Hard | 2026-12-14 |
 | [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-12-14 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
