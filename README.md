@@ -436,7 +436,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
 | [Where They Used to Live](./practice/data_modeling/where-they-used-to-live) | Data Modeling | Easy | 2026-11-06 |
 | [Above Average Interactions](./practice/spark/above-average-interactions) | Spark | Medium | 2026-11-06 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-11-06 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-06 |
 | [Verify Commit ID Uniqueness](./practice/spark/verify-commit-id-uniqueness) | Spark | Easy | 2026-11-06 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-06 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
