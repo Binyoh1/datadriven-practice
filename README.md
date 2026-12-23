@@ -157,7 +157,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-08 |
 | [The Rotated Array](./practice/python/the-rotated-array) | Python | Easy | 2026-12-08 |
 | [Top Repos by Successful Builds](./practice/spark/top-repos-by-successful-builds) | Spark | Easy | 2026-12-08 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-08 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Medium | 2026-12-07 |
 | [The Credits Roll](./practice/data_modeling/the-credits-roll) | Data Modeling | Medium | 2026-12-07 |
 | [The Ninety-Day Comeback](./practice/spark/the-ninety-day-comeback) | Spark | Medium | 2026-12-07 |
