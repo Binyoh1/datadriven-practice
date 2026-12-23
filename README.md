@@ -357,7 +357,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-11-20 |
 | [First Light](./practice/spark/first-light) | Spark | Hard | 2026-11-20 |
 | [First Light](./practice/sql/first-light) | SQL | Hard | 2026-11-20 |
-| [Device Mix](./practice/spark/device-mix) | Spark | Medium | 2026-11-20 |
+| [Three of a Kind](./practice/spark/three-of-a-kind) | Spark | Medium | 2026-11-20 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-11-20 |
 | [The Blind Spot](./practice/spark/the-blind-spot) | Spark | Hard | 2026-11-20 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-11-20 |
