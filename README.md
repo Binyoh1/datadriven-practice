@@ -202,7 +202,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Easy | 2026-12-04 |
 | [Window Shopping](./practice/spark/window-shopping) | Spark | Hard | 2026-12-04 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
-| [The Cannibalization Report](./practice/spark/the-cannibalization-report) | Spark | Hard | 2026-12-04 |
+| [The New Arrival](./practice/spark/the-new-arrival) | Spark | Hard | 2026-12-04 |
 | [The New Arrival](./practice/sql/the-new-arrival) | SQL | Hard | 2026-12-04 |
 | [Quarters Apart](./practice/spark/quarters-apart) | Spark | Hard | 2026-12-04 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-12-04 |

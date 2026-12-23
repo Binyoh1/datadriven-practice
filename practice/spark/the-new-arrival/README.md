@@ -1,8 +1,8 @@
-# The Cannibalization Report
+# The New Arrival
 
-*The new product launched. The old one suffered.*
+*Old products dread launch day*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_cannibalization_report)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_new_arrival)
 
 ## How it went
 
