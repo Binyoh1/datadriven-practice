@@ -1,8 +1,8 @@
-# High-Rated In-Stock Percentage
+# The Good Stuff
 
-*Highly rated and in stock. A rare combo.*
+*Everyone recommends what nobody can buy*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/high_rated_in_stock_percentage)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_good_stuff)
 
 ## How it went
 
