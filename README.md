@@ -454,7 +454,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Runner-Up](./practice/python/the-runner-up) | Python | Medium | 2026-11-02 |
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
 | [The Score Sorter](./practice/python/the-score-sorter) | Python | Medium | 2026-11-01 |
-| [Click-Through by Campaign](./practice/spark/click-through-by-campaign) | Spark | Medium | 2026-11-01 |
+| [The Cold Shoulder](./practice/spark/the-cold-shoulder) | Spark | Medium | 2026-11-01 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
 | [Heard You the First Time](./practice/spark/heard-you-the-first-time) | Spark | Medium | 2026-10-31 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-10-31 |
