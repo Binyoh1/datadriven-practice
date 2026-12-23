@@ -551,7 +551,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Average Compensation by Department and Status](./practice/spark/average-compensation-by-department-and-status) | Spark | Hard | 2026-10-09 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-10-09 |
 | [Top Accuracy Model](./practice/spark/top-accuracy-model) | Spark | Hard | 2026-10-08 |
-| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-10-08 |
+| [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-10-08 |
 | [Bronze Medal](./practice/spark/bronze-medal) | Spark | Medium | 2026-10-07 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-07 |
 | [Never Came Cheap](./practice/spark/never-came-cheap) | Spark | Hard | 2026-10-06 |
