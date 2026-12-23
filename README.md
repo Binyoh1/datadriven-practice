@@ -501,7 +501,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-10-22 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
 | [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-10-21 |
-| [Ad Revenue by Age Bucket](./practice/spark/ad-revenue-by-age-bucket) | Spark | Easy | 2026-10-21 |
+| [Act Your Age](./practice/spark/act-your-age) | Spark | Easy | 2026-10-21 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-10-21 |
 | [Distinct Product Categories](./practice/spark/distinct-product-categories) | Spark | Easy | 2026-10-21 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-21 |
