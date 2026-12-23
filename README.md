@@ -380,7 +380,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-11-19 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-11-19 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-19 |
-| [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
+| [Second Thoughts](./practice/spark/second-thoughts) | Spark | Medium | 2026-11-19 |
 | [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-11-19 |
 | [Back for More](./practice/spark/back-for-more) | Spark | Easy | 2026-11-18 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-18 |
