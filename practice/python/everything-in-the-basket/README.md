@@ -1,8 +1,8 @@
-# Every Line on the Receipt
+# Everything in the Basket
 
-*Nested deep inside the receipt. Pull every item out.*
+*Your groceries know where you were*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/every_line_on_the_receipt)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/everything_in_the_basket)
 
 ## How it went
 
