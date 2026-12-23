@@ -461,7 +461,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Retailer Data Warehouse Design](./practice/data_modeling/retailer-data-warehouse-design) | Data Modeling | Medium | 2026-10-31 |
 | [7-Check Rolling Average](./practice/spark/7-check-rolling-average) | Spark | Medium | 2026-10-31 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-10-31 |
-| [10 Lowest Uptime Services](./practice/spark/10-lowest-uptime-services) | Spark | Medium | 2026-10-31 |
+| [Rock Bottom](./practice/spark/rock-bottom) | Spark | Medium | 2026-10-31 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-31 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-10-31 |
 | [Tenure Mentorship Match](./practice/spark/tenure-mentorship-match) | Spark | Medium | 2026-10-31 |
