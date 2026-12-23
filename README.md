@@ -332,7 +332,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-11-24 |
 | [Category Buyers](./practice/spark/category-buyers) | Spark | Easy | 2026-11-23 |
 | [Category Buyers](./practice/sql/category-buyers) | SQL | Easy | 2026-11-23 |
-| [High-Output Creators](./practice/spark/high-output-creators) | Spark | Medium | 2026-11-23 |
+| [Sixty Minutes of Fame](./practice/spark/sixty-minutes-of-fame) | Spark | Medium | 2026-11-23 |
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-11-23 |
 | [First Among Equals](./practice/spark/first-among-equals) | Spark | Medium | 2026-11-23 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-11-23 |
