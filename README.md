@@ -387,7 +387,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Second Fiddle](./practice/spark/second-fiddle) | Spark | Medium | 2026-11-19 |
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-11-19 |
 | [Highest Daily Spend](./practice/spark/highest-daily-spend) | Spark | Hard | 2026-11-19 |
-| [Highest Daily Spend](./practice/sql/highest-daily-spend) | SQL | Hard | 2026-11-19 |
+| [The Daily Crown](./practice/sql/the-daily-crown) | SQL | Hard | 2026-11-19 |
 | [Largest Group](./practice/spark/largest-group) | Spark | Easy | 2026-11-19 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-11-19 |
 | [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-11-19 |
