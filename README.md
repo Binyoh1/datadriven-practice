@@ -410,7 +410,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-11-16 |
 | [Who Stayed](./practice/spark/who-stayed) | Spark | Hard | 2026-11-16 |
 | [Who Stayed](./practice/sql/who-stayed) | SQL | Hard | 2026-11-15 |
-| [Market Share](./practice/spark/market-share) | Spark | Hard | 2026-11-15 |
+| [While Supplies Lasted](./practice/spark/while-supplies-lasted) | Spark | Hard | 2026-11-15 |
 | [While Supplies Lasted](./practice/sql/while-supplies-lasted) | SQL | Hard | 2026-11-15 |
 | [Across the Aisles](./practice/spark/across-the-aisles) | Spark | Hard | 2026-11-15 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-15 |
