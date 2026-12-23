@@ -447,7 +447,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-11-03 |
 | [Earning Their Keep](./practice/spark/earning-their-keep) | Spark | Hard | 2026-11-03 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-11-03 |
-| [Shared Category Purchasers](./practice/spark/shared-category-purchasers) | Spark | Medium | 2026-11-02 |
+| [Kindred Carts](./practice/spark/kindred-carts) | Spark | Medium | 2026-11-02 |
 | [Kindred Carts](./practice/sql/kindred-carts) | SQL | Medium | 2026-11-02 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-02 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-11-02 |
