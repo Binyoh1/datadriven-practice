@@ -564,7 +564,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-06 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-10-06 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-06 |
-| [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-10-06 |
+| [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-10-06 |
 
 <!-- datadriven:index:end -->
 
