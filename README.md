@@ -353,7 +353,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Beyond the Signup](./practice/spark/beyond-the-signup) | Spark | Hard | 2026-11-22 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-11-22 |
 | [Busiest Pipeline Month](./practice/spark/busiest-pipeline-month) | Spark | Medium | 2026-11-22 |
-| [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-11-22 |
+| [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-11-22 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
