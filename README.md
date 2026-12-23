@@ -432,7 +432,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [New vs Returning User Share](./practice/sql/new-vs-returning-user-share) | SQL | Hard | 2026-11-08 |
 | [Open Wounds](./practice/spark/open-wounds) | Spark | Hard | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
-| [Peak Spending Month](./practice/spark/peak-spending-month) | Spark | Easy | 2026-11-07 |
+| [Heavy Weather](./practice/spark/heavy-weather) | Spark | Easy | 2026-11-07 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
 | [Where They Used to Live](./practice/data_modeling/where-they-used-to-live) | Data Modeling | Easy | 2026-11-06 |
 | [Can't Stay Away](./practice/spark/can-t-stay-away) | Spark | Medium | 2026-11-06 |
