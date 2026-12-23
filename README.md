@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Quiet Months](./practice/spark/the-quiet-months) | Spark | Hard | 2026-12-23 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-23 |
 | [Peak Season](./practice/spark/peak-season) | Spark | Hard | 2026-12-23 |
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-12-23 |
