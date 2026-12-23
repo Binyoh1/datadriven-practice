@@ -363,7 +363,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-11-20 |
 | [Above the Line](./practice/spark/above-the-line) | Spark | Hard | 2026-11-19 |
 | [Above the Line](./practice/sql/above-the-line) | SQL | Hard | 2026-11-19 |
-| [The Row Count Surprise](./practice/spark/the-row-count-surprise) | Spark | Easy | 2026-11-19 |
+| [The Unmatched](./practice/spark/the-unmatched) | Spark | Easy | 2026-11-19 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-11-19 |
 | [Best in Class](./practice/spark/best-in-class) | Spark | Easy | 2026-11-19 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-11-19 |
