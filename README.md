@@ -351,7 +351,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-21 |
 | [Spending by Account Status](./practice/spark/spending-by-account-status) | Spark | Medium | 2026-11-20 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-11-20 |
-| [Power Users by Session Activity](./practice/spark/power-users-by-session-activity) | Spark | Medium | 2026-11-20 |
+| [Down the Rabbit Hole](./practice/spark/down-the-rabbit-hole) | Spark | Medium | 2026-11-20 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-11-20 |
 | [Build Success Rate by Trigger](./practice/spark/build-success-rate-by-trigger) | Spark | Easy | 2026-11-20 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-11-20 |
