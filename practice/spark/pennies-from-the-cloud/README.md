@@ -1,8 +1,8 @@
-# Highest and Lowest Cloud Costs
+# Pennies From the Cloud
 
-*The extremes in cloud spending.*
+*The cheapest charge needs explaining too*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/highest_and_lowest_cloud_costs)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/pennies_from_the_cloud)
 
 ## How it went
 

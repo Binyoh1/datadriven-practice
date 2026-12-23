@@ -203,7 +203,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-12-06 |
 | [Last Migration Record](./practice/spark/last-migration-record) | Spark | Easy | 2026-12-06 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-12-06 |
-| [Highest and Lowest Cloud Costs](./practice/spark/highest-and-lowest-cloud-costs) | Spark | Medium | 2026-12-06 |
+| [Pennies From the Cloud](./practice/spark/pennies-from-the-cloud) | Spark | Medium | 2026-12-06 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-12-06 |
 | [Nearly the Favorite](./practice/spark/nearly-the-favorite) | Spark | Medium | 2026-12-06 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-12-06 |
