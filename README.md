@@ -540,7 +540,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Selling Where Nobody Lives](./practice/spark/selling-where-nobody-lives) | Spark | Medium | 2026-10-10 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-10 |
 | [Suspected Bot Sessions](./practice/spark/suspected-bot-sessions) | Spark | Medium | 2026-10-10 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-10 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-10 |
 | [Average Compensation by Department and Status](./practice/spark/average-compensation-by-department-and-status) | Spark | Hard | 2026-10-09 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-10-09 |
 | [Top Accuracy Model](./practice/spark/top-accuracy-model) | Spark | Hard | 2026-10-08 |
