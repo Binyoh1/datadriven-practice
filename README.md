@@ -375,7 +375,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Highest Daily Spend](./practice/sql/highest-daily-spend) | SQL | Hard | 2026-11-19 |
 | [Largest Group](./practice/spark/largest-group) | Spark | Easy | 2026-11-19 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-11-19 |
-| [Active Users With April Transactions](./practice/spark/active-users-with-april-transactions) | Spark | Medium | 2026-11-19 |
+| [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-11-19 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-11-19 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/spark/days-with-more-edited-than-unedited-messages) | Spark | Medium | 2026-11-19 |
