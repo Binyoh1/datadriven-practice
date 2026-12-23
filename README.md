@@ -216,7 +216,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-12-03 |
 | [The Opening Crowd](./practice/spark/the-opening-crowd) | Spark | Hard | 2026-12-03 |
 | [The Opening Crowd](./practice/sql/the-opening-crowd) | SQL | Hard | 2026-12-03 |
-| [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-12-03 |
+| [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-03 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-03 |
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-12-02 |
