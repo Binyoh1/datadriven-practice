@@ -520,7 +520,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-10-19 |
 | [Status Symbols](./practice/spark/status-symbols) | Spark | Medium | 2026-10-19 |
 | [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-10-19 |
-| [Auth Endpoint Callers](./practice/spark/auth-endpoint-callers) | Spark | Easy | 2026-10-19 |
+| [Comings and Goings](./practice/spark/comings-and-goings) | Spark | Easy | 2026-10-19 |
 | [Where You Stand](./practice/spark/where-you-stand) | Spark | Hard | 2026-10-19 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-18 |
