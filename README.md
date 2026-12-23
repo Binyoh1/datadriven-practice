@@ -152,7 +152,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-12-09 |
 | [Under the Line](./practice/spark/under-the-line) | Spark | Hard | 2026-12-09 |
 | [Under the Line](./practice/sql/under-the-line) | SQL | Hard | 2026-12-09 |
-| [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-12-09 |
+| [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-12-09 |
 | [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-12-09 |
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Medium | 2026-12-09 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-12-09 |
