@@ -179,7 +179,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-12-07 |
 | [The Version Parade](./practice/python/the-version-parade) | Python | Medium | 2026-12-07 |
 | [Shared Endpoints](./practice/spark/shared-endpoints) | Spark | Medium | 2026-12-07 |
-| [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-12-07 |
+| [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-12-07 |
 | [Above the Rest](./practice/spark/above-the-rest) | Spark | Medium | 2026-12-06 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-12-06 |
 | [Competing Standards](./practice/spark/competing-standards) | Spark | Hard | 2026-12-06 |
