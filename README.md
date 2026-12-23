@@ -305,7 +305,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Cloud Cost Breakdown by Provider](./practice/sql/cloud-cost-breakdown-by-provider) | SQL | Medium | 2026-11-25 |
 | [Between Worlds](./practice/spark/between-worlds) | Spark | Hard | 2026-11-25 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-25 |
-| [Campaign Click Rate](./practice/spark/campaign-click-rate) | Spark | Hard | 2026-11-25 |
+| [The Right Crowd](./practice/spark/the-right-crowd) | Spark | Hard | 2026-11-25 |
 | [Campaign Click Rate](./practice/sql/campaign-click-rate) | SQL | Hard | 2026-11-25 |
 | [Balance of Arms](./practice/spark/balance-of-arms) | Spark | Hard | 2026-11-25 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-25 |
