@@ -132,7 +132,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Feature Name Intersection](./practice/spark/feature-name-intersection) | Spark | Medium | 2026-12-11 |
 | [Feature Name Intersection](./practice/sql/feature-name-intersection) | SQL | Medium | 2026-12-11 |
 | [Know Your Place](./practice/python/know-your-place) | Python | Medium | 2026-12-10 |
-| [Top N Keys](./practice/python/top-n-keys) | Python | Medium | 2026-12-10 |
+| [Room at the Top](./practice/python/room-at-the-top) | Python | Medium | 2026-12-10 |
 | [What Won't Convert](./practice/python/what-won-t-convert) | Python | Medium | 2026-12-10 |
 | [The Top Reviewer](./practice/python/the-top-reviewer) | Python | Medium | 2026-12-10 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-12-10 |

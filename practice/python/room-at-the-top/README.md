@@ -1,8 +1,8 @@
-# Top N Keys
+# Room at the Top
 
-*Most of them do not matter. The few that do stand out.*
+*Somebody good won't hear their name*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/top_n_keys)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/room_at_the_top)
 
 ## How it went
 
