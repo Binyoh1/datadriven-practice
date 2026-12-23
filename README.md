@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-21 |
 | [Click Revenue](./practice/spark/click-revenue) | Spark | Medium | 2026-12-21 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-12-21 |
-| [Clean Averages](./practice/spark/clean-averages) | Spark | Medium | 2026-12-21 |
+| [Pride of Place](./practice/spark/pride-of-place) | Spark | Medium | 2026-12-21 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-21 |
 | [Sent From Elsewhere](./practice/spark/sent-from-elsewhere) | Spark | Easy | 2026-12-21 |
 | [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |

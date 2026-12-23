@@ -1,8 +1,8 @@
-# Clean Averages
+# Pride of Place
 
-*Merchandising only cares about the categories customers actually rate.*
+*2 hits won't make the homepage*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/clean_averages)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/pride_of_place)
 
 ## How it went
 
