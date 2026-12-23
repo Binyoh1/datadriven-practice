@@ -1,8 +1,8 @@
-# The Value Sorter
+# Know Your Place
 
-*The order was always negotiable.*
+*Your number decides where you stand*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_value_sorter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/know_your_place)
 
 ## How it went
 
