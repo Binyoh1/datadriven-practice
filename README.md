@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-12-19 |
 | [Events by Month Across Years](./practice/spark/events-by-month-across-years) | Spark | Easy | 2026-12-19 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-12-19 |
-| [Customers Without Orders](./practice/spark/customers-without-orders) | Spark | Easy | 2026-12-19 |
+| [Never Been Sold](./practice/spark/never-been-sold) | Spark | Easy | 2026-12-19 |
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-12-19 |
 | [Priciest Item in Each Category](./practice/spark/priciest-item-in-each-category) | Spark | Easy | 2026-12-19 |
 | [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-12-19 |
