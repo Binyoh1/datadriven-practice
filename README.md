@@ -503,7 +503,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-10-21 |
 | [Act Your Age](./practice/spark/act-your-age) | Spark | Easy | 2026-10-21 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-10-21 |
-| [Distinct Product Categories](./practice/spark/distinct-product-categories) | Spark | Easy | 2026-10-21 |
+| [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-21 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [Budget-Friendly Products](./practice/spark/budget-friendly-products) | Spark | Easy | 2026-10-20 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-10-20 |
