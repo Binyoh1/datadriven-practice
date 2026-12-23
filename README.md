@@ -524,7 +524,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-18 |
 | [The Coin Vault](./practice/python/the-coin-vault) | Python | Medium | 2026-10-18 |
-| [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-10-18 |
+| [Your Number's Up](./practice/python/your-number-s-up) | Python | Easy | 2026-10-18 |
 | [The Warm Edges](./practice/spark/the-warm-edges) | Spark | Hard | 2026-10-18 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-18 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
