@@ -340,7 +340,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-11-23 |
 | [First Among Equals](./practice/spark/first-among-equals) | Spark | Medium | 2026-11-23 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-11-23 |
-| [The Above Average](./practice/spark/the-above-average) | Spark | Easy | 2026-11-23 |
+| [A Cut Above](./practice/spark/a-cut-above) | Spark | Easy | 2026-11-23 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-11-23 |
 | [Seven Days Later](./practice/spark/seven-days-later) | Spark | Hard | 2026-11-23 |
 | [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-11-23 |

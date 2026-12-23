@@ -1,8 +1,8 @@
-# The Above Average
+# A Cut Above
 
-*What counts as good depends on the company you keep.*
+*Some spoons think they're jewelry*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_above_average)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/a_cut_above)
 
 ## How it went
 
