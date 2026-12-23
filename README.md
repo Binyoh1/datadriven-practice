@@ -114,7 +114,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-12-12 |
 | [Keys That Turned](./practice/spark/keys-that-turned) | Spark | Easy | 2026-12-11 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-12-11 |
-| [The Token Census](./practice/spark/the-token-census) | Spark | Easy | 2026-12-11 |
+| [Changing the Locks](./practice/spark/changing-the-locks) | Spark | Easy | 2026-12-11 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-12-11 |
 | [Beyond the Podium](./practice/python/beyond-the-podium) | Python | Medium | 2026-12-11 |
 | [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-12-11 |
