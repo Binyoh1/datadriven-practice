@@ -238,7 +238,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Activity Histogram](./practice/spark/activity-histogram) | Spark | Easy | 2026-12-01 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-12-01 |
 | [Provider Cost Change H1](./practice/spark/provider-cost-change-h1) | Spark | Medium | 2026-12-01 |
-| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-12-01 |
+| [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-12-01 |
 | [Consistent High-Quantity Revenue](./practice/spark/consistent-high-quantity-revenue) | Spark | Medium | 2026-11-30 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-11-30 |
 | [Cost Density Extremes](./practice/spark/cost-density-extremes) | Spark | Hard | 2026-11-30 |
