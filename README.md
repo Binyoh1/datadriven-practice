@@ -505,7 +505,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-10-21 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-21 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
-| [Budget-Friendly Products](./practice/spark/budget-friendly-products) | Spark | Easy | 2026-10-20 |
+| [The Middle Shelf](./practice/spark/the-middle-shelf) | Spark | Easy | 2026-10-20 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-10-20 |
 | [The Retail Blueprint](./practice/data_modeling/the-retail-blueprint) | Data Modeling | Medium | 2026-10-19 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-19 |
