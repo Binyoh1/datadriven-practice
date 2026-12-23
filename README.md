@@ -516,7 +516,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Auth Endpoint Callers](./practice/spark/auth-endpoint-callers) | Spark | Easy | 2026-10-19 |
 | [Where You Stand](./practice/spark/where-you-stand) | Spark | Hard | 2026-10-19 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
-| [A Number for the Seller](./practice/data_modeling/a-number-for-the-seller) | Data Modeling | Medium | 2026-10-18 |
+| [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-18 |
 | [The Coin Vault](./practice/python/the-coin-vault) | Python | Medium | 2026-10-18 |
 | [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-10-18 |
 | [The Warm Edges](./practice/spark/the-warm-edges) | Spark | Hard | 2026-10-18 |
