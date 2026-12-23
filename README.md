@@ -70,7 +70,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-16 |
 | [Left On](./practice/spark/left-on) | Spark | Hard | 2026-12-16 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-12-16 |
-| [Top 2 Busiest API Slots](./practice/spark/top-2-busiest-api-slots) | Spark | Hard | 2026-12-16 |
+| [The Breaking Hours](./practice/spark/the-breaking-hours) | Spark | Hard | 2026-12-16 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-16 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-12-15 |
