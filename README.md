@@ -424,7 +424,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
 | [Metric Trend by Department](./practice/spark/metric-trend-by-department) | Spark | Easy | 2026-11-09 |
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-11-09 |
-| [Second Purchase](./practice/spark/second-purchase) | Spark | Medium | 2026-11-09 |
+| [The Second Time Around](./practice/spark/the-second-time-around) | Spark | Medium | 2026-11-09 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-09 |
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-11-08 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-08 |
