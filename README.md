@@ -524,7 +524,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/spark/top-metric-values) | Spark | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
-| [High-Spend 2025 Campaigns](./practice/spark/high-spend-year-1-campaigns) | Spark | Medium | 2026-10-16 |
+| [Paid Attention](./practice/spark/paid-attention) | Spark | Medium | 2026-10-16 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
 | [Above Their Station](./practice/spark/above-their-station) | Spark | Medium | 2026-10-15 |
 | [Above Their Station](./practice/sql/above-their-station) | SQL | Medium | 2026-10-15 |
