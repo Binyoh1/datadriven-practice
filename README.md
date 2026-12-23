@@ -419,7 +419,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Services With Most Checks in 2025](./practice/spark/services-with-most-checks-in-year-1) | Spark | Hard | 2026-11-10 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-11-10 |
 | [The Grid Pivot](./practice/python/the-grid-pivot) | Python | Easy | 2026-11-10 |
-| [Cloud Cost Trend Analysis](./practice/spark/cloud-cost-trend-analysis) | Spark | Medium | 2026-11-09 |
+| [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-11-09 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-11-09 |
 | [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
 | [Metric Trend by Department](./practice/spark/metric-trend-by-department) | Spark | Easy | 2026-11-09 |
