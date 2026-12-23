@@ -401,7 +401,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-15 |
 | [Median Failure Rate by Table](./practice/spark/median-failure-rate-by-table) | Spark | Hard | 2026-11-15 |
 | [Median Failure Rate by Table](./practice/sql/median-failure-rate-by-table) | SQL | Hard | 2026-11-15 |
-| [Daily Error Count Change](./practice/spark/daily-error-count-change) | Spark | Medium | 2026-11-15 |
+| [Fresh Trouble](./practice/spark/fresh-trouble) | Spark | Medium | 2026-11-15 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-11-15 |
 | [Follow the Money](./practice/spark/follow-the-money) | Spark | Easy | 2026-11-14 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
