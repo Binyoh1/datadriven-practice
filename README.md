@@ -174,7 +174,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Last Checkout](./practice/spark/the-last-checkout) | Spark | Hard | 2026-12-06 |
 | [Category Sales Summary](./practice/spark/category-sales-summary) | Spark | Medium | 2026-12-06 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-12-06 |
-| [30-Day Page View Counts](./practice/spark/30-day-page-view-counts) | Spark | Medium | 2026-12-06 |
+| [Three Days Short](./practice/spark/three-days-short) | Spark | Medium | 2026-12-06 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-12-06 |
 | [Once and Only Once](./practice/spark/once-and-only-once) | Spark | Medium | 2026-12-06 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
