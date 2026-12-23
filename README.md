@@ -215,7 +215,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Upper Rungs](./practice/spark/the-upper-rungs) | Spark | Easy | 2026-12-03 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-12-03 |
 | [Feature Flag Engagement Impact](./practice/spark/feature-flag-engagement-impact) | Spark | Hard | 2026-12-03 |
-| [Feature Flag Engagement Impact](./practice/sql/feature-flag-engagement-impact) | SQL | Hard | 2026-12-03 |
+| [The Opening Crowd](./practice/sql/the-opening-crowd) | SQL | Hard | 2026-12-03 |
 | [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-12-03 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2026-12-03 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-03 |
