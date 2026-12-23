@@ -533,7 +533,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-10-13 |
 | [When the Build Breaks](./practice/spark/when-the-build-breaks) | Spark | Medium | 2026-10-13 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
-| [Platform Speed](./practice/spark/platform-speed) | Spark | Medium | 2026-10-12 |
+| [Screen Time](./practice/spark/screen-time) | Spark | Medium | 2026-10-12 |
 | [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-10-12 |
 | [Above the Curve](./practice/spark/above-the-curve) | Spark | Medium | 2026-10-11 |
 | [Above the Curve](./practice/sql/above-the-curve) | SQL | Medium | 2026-10-11 |
