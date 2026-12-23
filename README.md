@@ -236,7 +236,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Against the Clock](./practice/spark/against-the-clock) | Spark | Hard | 2026-12-01 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-12-01 |
 | [Activity Histogram](./practice/spark/activity-histogram) | Spark | Easy | 2026-12-01 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-12-01 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-12-01 |
 | [A Cloud for All Seasons](./practice/spark/a-cloud-for-all-seasons) | Spark | Medium | 2026-12-01 |
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-12-01 |
 | [Consistent High-Quantity Revenue](./practice/spark/consistent-high-quantity-revenue) | Spark | Medium | 2026-11-30 |
