@@ -430,7 +430,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Holiday Top Shelf](./practice/spark/the-holiday-top-shelf) | Spark | Hard | 2026-11-11 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-11 |
 | [Services With Most Checks in 2025](./practice/spark/services-with-most-checks-in-year-1) | Spark | Hard | 2026-11-10 |
-| [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-11-10 |
+| [A Year to Forget](./practice/sql/a-year-to-forget) | SQL | Hard | 2026-11-10 |
 | [Breaking Ranks](./practice/python/breaking-ranks) | Python | Easy | 2026-11-10 |
 | [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-11-09 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-11-09 |
