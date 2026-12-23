@@ -1,8 +1,8 @@
-# Error Severity Buckets
+# Repeat Offenders
 
-*Errors sorted by how much they hurt.*
+*We panic on the 51st error*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/error_severity_buckets)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/repeat_offenders)
 
 ## How it went
 
