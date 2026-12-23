@@ -1,8 +1,8 @@
-# The Sequel Spotter
+# A Familiar Opening
 
-*Spot the sequels hiding in the catalog.*
+*The short title said it first*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_sequel_spotter)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/a_familiar_opening)
 
 ## How it went
 
