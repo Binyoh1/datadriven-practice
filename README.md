@@ -530,7 +530,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Above Their Station](./practice/sql/above-their-station) | SQL | Medium | 2026-10-15 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-10-14 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-14 |
-| [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-10-13 |
+| [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-10-13 |
 | [When the Build Breaks](./practice/spark/when-the-build-breaks) | Spark | Medium | 2026-10-13 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [Screen Time](./practice/spark/screen-time) | Spark | Medium | 2026-10-12 |
