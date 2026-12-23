@@ -474,7 +474,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-10-28 |
 | [Stock Status](./practice/spark/stock-status) | Spark | Medium | 2026-10-28 |
-| [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
+| [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
 | [Sight Unseen](./practice/spark/sight-unseen) | Spark | Medium | 2026-10-27 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-10-27 |
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-10-27 |
