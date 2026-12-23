@@ -1,8 +1,8 @@
-# Dictionary Key Intersection
+# Common Ground
 
-*Two dictionaries. What do they share?*
+*They share keys but not values*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/dictionary_key_intersection)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/common_ground)
 
 ## How it went
 
