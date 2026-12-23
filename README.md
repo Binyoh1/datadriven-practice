@@ -170,7 +170,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-12-08 |
 | [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-12-08 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-08 |
-| [The Rotated Array](./practice/python/the-rotated-array) | Python | Easy | 2026-12-08 |
+| [Tomorrow Before Yesterday](./practice/python/tomorrow-before-yesterday) | Python | Easy | 2026-12-08 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2026-12-08 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [The Balance Always Reconciles](./practice/data_modeling/the-balance-always-reconciles) | Data Modeling | Medium | 2026-12-07 |
