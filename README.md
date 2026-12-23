@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [Lines on the Map](./practice/spark/lines-on-the-map) | Spark | Medium | 2026-12-22 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-12-22 |
