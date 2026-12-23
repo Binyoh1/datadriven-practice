@@ -1,8 +1,8 @@
-# Price Rank
+# Expensive Neighbors
 
-*In every category, someone charges the most. Who's on top?*
+*Discounts will cost you your place*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/price_rank)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/expensive_neighbors)
 
 ## How it went
 
