@@ -293,7 +293,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-26 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-11-26 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-11-26 |
-| [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-11-26 |
+| [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-11-26 |
 | [Common Ground](./practice/python/common-ground) | Python | Easy | 2026-11-26 |
 | [Where the Data Breaks](./practice/spark/where-the-data-breaks) | Spark | Medium | 2026-11-26 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
