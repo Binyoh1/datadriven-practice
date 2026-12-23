@@ -104,7 +104,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-12-12 |
 | [Fault Lines](./practice/spark/fault-lines) | Spark | Hard | 2026-12-12 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-12-12 |
-| [The Transaction Breakdown](./practice/spark/the-transaction-breakdown) | Spark | Medium | 2026-12-12 |
+| [Past Its Prime](./practice/spark/past-its-prime) | Spark | Medium | 2026-12-12 |
 | [Past Its Prime](./practice/sql/past-its-prime) | SQL | Medium | 2026-12-12 |
 | [The Phantom Readers](./practice/spark/the-phantom-readers) | Spark | Medium | 2026-12-12 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
