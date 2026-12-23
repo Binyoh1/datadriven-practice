@@ -511,7 +511,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-19 |
 | [The Shop Window](./practice/spark/the-shop-window) | Spark | Medium | 2026-10-19 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-10-19 |
-| [Average Spending by Account Status](./practice/spark/average-spending-by-account-status) | Spark | Medium | 2026-10-19 |
+| [Status Symbols](./practice/spark/status-symbols) | Spark | Medium | 2026-10-19 |
 | [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-10-19 |
 | [Auth Endpoint Callers](./practice/spark/auth-endpoint-callers) | Spark | Easy | 2026-10-19 |
 | [Where You Stand](./practice/spark/where-you-stand) | Spark | Hard | 2026-10-19 |
