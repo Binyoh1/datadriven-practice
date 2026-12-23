@@ -557,7 +557,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-10-10 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-10 |
 | [Average Compensation by Department and Status](./practice/spark/average-compensation-by-department-and-status) | Spark | Hard | 2026-10-09 |
-| [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-10-09 |
+| [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-10-09 |
 | [No Middle Ground](./practice/spark/no-middle-ground) | Spark | Hard | 2026-10-08 |
 | [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-10-08 |
 | [Bronze Medal](./practice/spark/bronze-medal) | Spark | Medium | 2026-10-07 |
