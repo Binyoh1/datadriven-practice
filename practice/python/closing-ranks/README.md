@@ -1,8 +1,8 @@
-# The Merge Champion
+# Closing Ranks
 
-*Many sorted rivers flowing into one.*
+*Being first in line wasn't enough*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_merge_champion)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/closing_ranks)
 
 ## How it went
 
