@@ -470,7 +470,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-30 |
 | [The Celebrity Problem](./practice/data_modeling/the-celebrity-problem) | Data Modeling | Medium | 2026-10-29 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-29 |
-| [Monthly Running Total](./practice/spark/monthly-running-total) | Spark | Medium | 2026-10-29 |
+| [The Long Sell](./practice/spark/the-long-sell) | Spark | Medium | 2026-10-29 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-10-28 |
 | [Stock Status](./practice/spark/stock-status) | Spark | Medium | 2026-10-28 |
