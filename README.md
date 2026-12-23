@@ -332,7 +332,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Seventh Day](./practice/spark/the-seventh-day) | Spark | Hard | 2026-11-23 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-11-23 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Hard | 2026-11-23 |
-| [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-11-23 |
+| [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-11-23 |
 | [Top Product Categories](./practice/spark/top-product-categories) | Spark | Easy | 2026-11-23 |
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
 | [Beyond the Signup](./practice/spark/beyond-the-signup) | Spark | Hard | 2026-11-22 |
