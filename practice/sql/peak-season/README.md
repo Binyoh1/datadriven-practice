@@ -1,0 +1,18 @@
+# Peak Season
+
+*One region, one month. Peak profit.*
+
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/peak_season)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-23 |
+| Accepted | on the first submission |
+| Time | 12 min |
+| Hints | none |
+| Query complexity | O(n log n), optimal |
+| Concepts | Date Parts, Grouping, Inner Joins, Row Limiting, Query Basics, Sums & Averages |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
