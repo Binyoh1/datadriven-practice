@@ -244,7 +244,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Cost Density Extremes](./practice/spark/cost-density-extremes) | Spark | Hard | 2026-11-30 |
 | [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Hard | 2026-11-30 |
 | [The Dormant Accounts](./practice/spark/the-dormant-accounts) | Spark | Hard | 2026-11-30 |
-| [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Hard | 2026-11-30 |
+| [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-11-30 |
 | [Speed and Substance](./practice/spark/speed-and-substance) | Spark | Hard | 2026-11-30 |
 | [Speed and Substance](./practice/sql/speed-and-substance) | SQL | Hard | 2026-11-30 |
 | [The Steady Few](./practice/spark/the-steady-few) | Spark | Medium | 2026-11-30 |
