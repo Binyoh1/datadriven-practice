@@ -90,7 +90,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Spending Range](./practice/spark/spending-range) | Spark | Hard | 2026-12-14 |
 | [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-12-14 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
-| [Top 10 Batch Jobs](./practice/spark/top-10-batch-jobs) | Spark | Medium | 2026-12-14 |
+| [Room to Run](./practice/spark/room-to-run) | Spark | Medium | 2026-12-14 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-12-13 |
 | [Where the Noise Lives](./practice/spark/where-the-noise-lives) | Spark | Medium | 2026-12-13 |
