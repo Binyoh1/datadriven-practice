@@ -1,8 +1,8 @@
-# The Grid Pivot
+# Breaking Ranks
 
-*A different angle reveals a completely different picture.*
+*Side by side becomes single file*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_grid_pivot)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/breaking_ranks)
 
 ## How it went
 
