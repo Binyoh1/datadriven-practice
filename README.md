@@ -388,7 +388,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Second Fiddle](./practice/sql/second-fiddle) | SQL | Medium | 2026-11-19 |
 | [The Daily Crown](./practice/spark/the-daily-crown) | Spark | Hard | 2026-11-19 |
 | [The Daily Crown](./practice/sql/the-daily-crown) | SQL | Hard | 2026-11-19 |
-| [Largest Group](./practice/spark/largest-group) | Spark | Easy | 2026-11-19 |
+| [The Six Figure Club](./practice/spark/the-six-figure-club) | Spark | Easy | 2026-11-19 |
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-11-19 |
 | [In Good Standing](./practice/spark/in-good-standing) | Spark | Medium | 2026-11-19 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-11-19 |
