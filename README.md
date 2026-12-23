@@ -117,7 +117,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Token Census](./practice/spark/the-token-census) | Spark | Easy | 2026-12-11 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-12-11 |
 | [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-12-11 |
-| [The Mirror Index](./practice/python/the-mirror-index) | Python | Medium | 2026-12-11 |
+| [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-12-11 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-11 |
 | [User Session Roster](./practice/spark/user-session-roster) | Spark | Easy | 2026-12-11 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-12-11 |
