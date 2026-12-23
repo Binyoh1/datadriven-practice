@@ -279,7 +279,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-28 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-11-28 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-11-28 |
-| [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-11-28 |
+| [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-11-28 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-11-28 |
 | [Beyond the Pacific](./practice/spark/beyond-the-pacific) | Spark | Hard | 2026-11-27 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-11-27 |
