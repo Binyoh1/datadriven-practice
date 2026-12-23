@@ -230,7 +230,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
 | [The Customer Who Changed](./practice/data_modeling/the-customer-who-changed) | Data Modeling | Medium | 2026-12-01 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-12-01 |
-| [Session-Fit Content](./practice/spark/session-fit-content) | Spark | Medium | 2026-12-01 |
+| [One Sitting](./practice/spark/one-sitting) | Spark | Medium | 2026-12-01 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-12-01 |
 | [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-12-01 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-12-01 |
