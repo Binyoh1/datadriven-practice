@@ -349,7 +349,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-11-21 |
 | [Then and Now](./practice/spark/then-and-now) | Spark | Hard | 2026-11-21 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-11-21 |
-| [Q by Q](./practice/spark/q-by-q) | Spark | Medium | 2026-11-21 |
+| [Before the Freeze](./practice/spark/before-the-freeze) | Spark | Medium | 2026-11-21 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-11-21 |
 | [Friends in Low Standing](./practice/spark/friends-in-low-standing) | Spark | Medium | 2026-11-20 |
