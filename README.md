@@ -465,7 +465,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-02 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-11-02 |
 | [The Runner-Up](./practice/python/the-runner-up) | Python | Medium | 2026-11-02 |
-| [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
+| [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-02 |
 | [Dead Heat](./practice/python/dead-heat) | Python | Medium | 2026-11-01 |
 | [The Cold Shoulder](./practice/spark/the-cold-shoulder) | Spark | Medium | 2026-11-01 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
