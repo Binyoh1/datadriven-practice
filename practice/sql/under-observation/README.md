@@ -1,8 +1,8 @@
-# Biggest Deployment Decline
+# Under Observation
 
-*One service suddenly started shipping faster than the rest. Which one?*
+*Health checks never slowed its releases*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/biggest_deployment_decline)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/under_observation)
 
 ## How it went
 
