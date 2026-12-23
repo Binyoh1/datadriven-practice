@@ -431,7 +431,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Grid Pivot](./practice/python/the-grid-pivot) | Python | Easy | 2026-11-10 |
 | [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-11-09 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-11-09 |
-| [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-09 |
+| [Family Letters](./practice/python/family-letters) | Python | Hard | 2026-11-09 |
 | [Metric Trend by Department](./practice/spark/metric-trend-by-department) | Spark | Easy | 2026-11-09 |
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-11-09 |
 | [The Second Time Around](./practice/spark/the-second-time-around) | Spark | Medium | 2026-11-09 |

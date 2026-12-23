@@ -1,8 +1,8 @@
-# The Word Families
+# Family Letters
 
-*Different spellings, same letters - they belong together.*
+*Listen and silent are secretly related*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_word_families)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/family_letters)
 
 ## How it went
 
