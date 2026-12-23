@@ -1,8 +1,8 @@
-# Highest Daily Spend
+# The Daily Crown
 
-*Somewhere in that window, someone broke the spending record.*
+*Shopping made them royalty until midnight*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/highest_daily_spend)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_daily_crown)
 
 ## How it went
 
