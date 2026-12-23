@@ -334,7 +334,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Under Observation](./practice/spark/under-observation) | Spark | Medium | 2026-11-24 |
 | [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-11-24 |
-| [Category Buyers](./practice/spark/category-buyers) | Spark | Easy | 2026-11-23 |
+| [Three's a Crowd](./practice/spark/three-s-a-crowd) | Spark | Easy | 2026-11-23 |
 | [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-11-23 |
 | [Sixty Minutes of Fame](./practice/spark/sixty-minutes-of-fame) | Spark | Medium | 2026-11-23 |
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-11-23 |
