@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-12-18 |
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-12-18 |
 | [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
-| [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-12-17 |
+| [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-12-17 |
 | [Loudest in the Room](./practice/spark/loudest-in-the-room) | Spark | Hard | 2026-12-17 |
 | [Loudest in the Room](./practice/sql/loudest-in-the-room) | SQL | Hard | 2026-12-17 |
 | [Still Climbing](./practice/spark/still-climbing) | Spark | Hard | 2026-12-17 |
