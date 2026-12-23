@@ -1,8 +1,8 @@
-# Shared Category Purchasers
+# Kindred Carts
 
-*They bought different things from the same aisle.*
+*Somewhere a stranger shops like you*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/shared_category_purchasers)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/kindred_carts)
 
 ## How it went
 
