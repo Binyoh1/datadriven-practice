@@ -201,7 +201,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-06 |
 | [First Migration Record](./practice/spark/first-migration-record) | Spark | Medium | 2026-12-06 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-12-06 |
-| [Last Migration Record](./practice/spark/last-migration-record) | Spark | Easy | 2026-12-06 |
+| [The Last Migration](./practice/spark/the-last-migration) | Spark | Easy | 2026-12-06 |
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-12-06 |
 | [Pennies From the Cloud](./practice/spark/pennies-from-the-cloud) | Spark | Medium | 2026-12-06 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-12-06 |
