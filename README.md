@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Gap Between Neighbors](./practice/spark/the-gap-between-neighbors) | Spark | Hard | 2026-12-23 |
 | [The Gap Between Neighbors](./practice/sql/the-gap-between-neighbors) | SQL | Hard | 2026-12-23 |
 | [Extreme Category Totals](./practice/spark/extreme-category-totals) | Spark | Hard | 2026-12-23 |
-| [Extreme Category Totals](./practice/sql/extreme-category-totals) | SQL | Hard | 2026-12-23 |
+| [Both Ends of the Shelf](./practice/sql/both-ends-of-the-shelf) | SQL | Hard | 2026-12-23 |
 | [The Quiet Months](./practice/spark/the-quiet-months) | Spark | Hard | 2026-12-23 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-23 |
 | [Peak Season](./practice/spark/peak-season) | Spark | Hard | 2026-12-23 |
