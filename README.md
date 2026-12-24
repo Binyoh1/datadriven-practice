@@ -270,7 +270,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-11-29 |
 | [Worth the Click](./practice/spark/worth-the-click) | Spark | Medium | 2026-11-29 |
 | [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-11-29 |
-| [DQ Fail Rate by Table](./practice/spark/dq-fail-rate-by-table) | Spark | Medium | 2026-11-29 |
+| [Table Manners](./practice/spark/table-manners) | Spark | Medium | 2026-11-29 |
 | [Table Manners](./practice/sql/table-manners) | SQL | Medium | 2026-11-29 |
 | [Fame and Fortune](./practice/spark/fame-and-fortune) | Spark | Easy | 2026-11-29 |
 | [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-11-29 |
