@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-12-24 |
 | [Stretched Thin](./practice/spark/stretched-thin) | Spark | Hard | 2026-12-24 |
 | [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-12-24 |
 | [A Cloud Divided](./practice/spark/a-cloud-divided) | Spark | Hard | 2026-12-24 |
