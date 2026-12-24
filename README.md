@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Just Looking](./practice/spark/just-looking) | Spark | Easy | 2026-12-21 |
 | [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
 | [Service With Most Critical Alerts](./practice/spark/service-with-most-critical-alerts) | Spark | Hard | 2026-12-20 |
-| [Service With Most Critical Alerts](./practice/sql/service-with-most-critical-alerts) | SQL | Hard | 2026-12-20 |
+| [A History of Alarm](./practice/sql/a-history-of-alarm) | SQL | Hard | 2026-12-20 |
 | [Peak Company](./practice/spark/peak-company) | Spark | Hard | 2026-12-20 |
 | [Peak Company](./practice/sql/peak-company) | SQL | Hard | 2026-12-20 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-20 |
