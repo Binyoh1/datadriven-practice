@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Loudest Rooms](./practice/spark/the-loudest-rooms) | Spark | Medium | 2026-12-23 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-12-23 |
 | [Regional Status](./practice/spark/regional-status) | Spark | Hard | 2026-12-23 |
-| [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-12-23 |
+| [Short Staffed](./practice/sql/short-staffed) | SQL | Hard | 2026-12-23 |
 | [The Gap Between Neighbors](./practice/spark/the-gap-between-neighbors) | Spark | Hard | 2026-12-23 |
 | [The Gap Between Neighbors](./practice/sql/the-gap-between-neighbors) | SQL | Hard | 2026-12-23 |
 | [Both Ends of the Shelf](./practice/spark/both-ends-of-the-shelf) | Spark | Hard | 2026-12-23 |
