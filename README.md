@@ -503,7 +503,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The High and the Low](./practice/spark/the-high-and-the-low) | Spark | Hard | 2026-10-25 |
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-10-25 |
 | [Fastest Regions by Latency](./practice/spark/fastest-regions-by-latency) | Spark | Easy | 2026-10-24 |
-| [Fastest Regions by Latency](./practice/sql/fastest-regions-by-latency) | SQL | Easy | 2026-10-24 |
+| [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-10-24 |
 | [Feature Vote Winner](./practice/spark/feature-vote-winner) | Spark | Hard | 2026-10-24 |
 | [Feature Vote Winner](./practice/sql/feature-vote-winner) | SQL | Hard | 2026-10-24 |
 | [One and the Same](./practice/spark/one-and-the-same) | Spark | Medium | 2026-10-23 |
