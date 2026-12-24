@@ -146,7 +146,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Know Your Place](./practice/python/know-your-place) | Python | Medium | 2026-12-10 |
 | [Room at the Top](./practice/python/room-at-the-top) | Python | Medium | 2026-12-10 |
 | [Face Value](./practice/python/face-value) | Python | Medium | 2026-12-10 |
-| [The Top Reviewer](./practice/python/the-top-reviewer) | Python | Medium | 2026-12-10 |
+| [Hungry for Opinions](./practice/python/hungry-for-opinions) | Python | Medium | 2026-12-10 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-12-10 |
 | [Somewhere in Between](./practice/python/somewhere-in-between) | Python | Hard | 2026-12-10 |
 | [Double Lives](./practice/spark/double-lives) | Spark | Medium | 2026-12-10 |
