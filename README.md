@@ -268,7 +268,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-11-30 |
 | [Service Reliability Tiers](./practice/spark/service-reliability-tiers) | Spark | Hard | 2026-11-29 |
 | [Service Reliability Tiers](./practice/sql/service-reliability-tiers) | SQL | Hard | 2026-11-29 |
-| [Top Campaign by User Revenue](./practice/spark/top-campaign-by-user-revenue) | Spark | Medium | 2026-11-29 |
+| [Worth the Click](./practice/spark/worth-the-click) | Spark | Medium | 2026-11-29 |
 | [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-11-29 |
 | [DQ Fail Rate by Table](./practice/spark/dq-fail-rate-by-table) | Spark | Medium | 2026-11-29 |
 | [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-11-29 |
