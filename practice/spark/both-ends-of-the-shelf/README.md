@@ -1,8 +1,8 @@
-# Extreme Category Totals
+# Both Ends of the Shelf
 
-*The highest and the lowest. Both are interesting.*
+*Selling badly also makes the list*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/extreme_category_totals)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/both_ends_of_the_shelf)
 
 ## How it went
 
