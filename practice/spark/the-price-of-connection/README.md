@@ -1,8 +1,8 @@
-# Cheapest Line for Network-Heavy Teams
+# The Price of Connection
 
-*Among the network spenders, the smallest single line.*
+*AI wasn't even their biggest bill*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/cheapest_line_for_network_heavy_teams)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_price_of_connection)
 
 ## How it went
 
