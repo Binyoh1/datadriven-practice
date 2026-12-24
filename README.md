@@ -444,7 +444,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-11-08 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-08 |
 | [New vs Returning User Share](./practice/spark/new-vs-returning-user-share) | Spark | Hard | 2026-11-08 |
-| [New vs Returning User Share](./practice/sql/new-vs-returning-user-share) | SQL | Hard | 2026-11-08 |
+| [Fresh Faces](./practice/sql/fresh-faces) | SQL | Hard | 2026-11-08 |
 | [Open Wounds](./practice/spark/open-wounds) | Spark | Hard | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Heavy Weather](./practice/spark/heavy-weather) | Spark | Easy | 2026-11-07 |
