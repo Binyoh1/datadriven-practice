@@ -1,8 +1,8 @@
-# The Weight of the Book
+# The Heaviest Basket
 
-*Every holding pulls its weight. Order the asset classes by what they carry, and let the ties settle by name.*
+*We told everyone we were diversified*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_weight_of_the_book)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_heaviest_basket)
 
 ## How it went
 
