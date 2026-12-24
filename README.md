@@ -103,7 +103,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Sleepless on Call](./practice/spark/sleepless-on-call) | Spark | Medium | 2026-12-14 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-14 |
 | [Spending Range](./practice/spark/spending-range) | Spark | Hard | 2026-12-14 |
-| [Spending Range](./practice/sql/spending-range) | SQL | Hard | 2026-12-14 |
+| [Out of Character](./practice/sql/out-of-character) | SQL | Hard | 2026-12-14 |
 | [Word for Word](./practice/python/word-for-word) | Python | Hard | 2026-12-14 |
 | [Room to Run](./practice/spark/room-to-run) | Spark | Medium | 2026-12-14 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
