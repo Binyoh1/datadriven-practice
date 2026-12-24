@@ -457,7 +457,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Cold Hands](./practice/python/cold-hands) | Python | Medium | 2026-11-04 |
 | [Rough Landings](./practice/spark/rough-landings) | Spark | Medium | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
-| [Food Truck Operations Data Model](./practice/data_modeling/food-truck-operations-data-model) | Data Modeling | Medium | 2026-11-03 |
+| [Parked for Now](./practice/data_modeling/parked-for-now) | Data Modeling | Medium | 2026-11-03 |
 | [Familiar Faces](./practice/python/familiar-faces) | Python | Medium | 2026-11-03 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-11-03 |
 | [Earning Their Keep](./practice/spark/earning-their-keep) | Spark | Hard | 2026-11-03 |
