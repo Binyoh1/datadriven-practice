@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Medium | 2026-12-24 |
 | [The Loudest Rooms](./practice/spark/the-loudest-rooms) | Spark | Medium | 2026-12-23 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-12-23 |
 | [Short Staffed](./practice/spark/short-staffed) | Spark | Hard | 2026-12-23 |
