@@ -115,7 +115,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Legacy Hunt](./practice/spark/the-legacy-hunt) | Spark | Medium | 2026-12-13 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-13 |
 | [A Familiar Opening](./practice/python/a-familiar-opening) | Python | Medium | 2026-12-13 |
-| [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-12-12 |
+| [Every Day Counts](./practice/python/every-day-counts) | Python | Medium | 2026-12-12 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-12-12 |
 | [Fault Lines](./practice/spark/fault-lines) | Spark | Hard | 2026-12-12 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-12-12 |

@@ -1,8 +1,8 @@
-# Row Aggregates
+# Every Day Counts
 
-*Each row holds its own summary.*
+*Saturday can't carry this store alone*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/row_aggregates)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/every_day_counts)
 
 ## How it went
 
