@@ -328,7 +328,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Ship and Tell](./practice/spark/ship-and-tell) | Spark | Medium | 2026-11-25 |
 | [Ship and Tell](./practice/sql/ship-and-tell) | SQL | Medium | 2026-11-25 |
 | [Cheapest Line for Network-Heavy Teams](./practice/spark/cheapest-line-for-network-heavy-teams) | Spark | Easy | 2026-11-24 |
-| [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Easy | 2026-11-24 |
+| [The Price of Connection](./practice/sql/the-price-of-connection) | SQL | Easy | 2026-11-24 |
 | [The Performance Review](./practice/spark/the-performance-review) | Spark | Easy | 2026-11-24 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-11-24 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
