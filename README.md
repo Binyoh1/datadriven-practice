@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-12-24 |
 | [Running Out of Room](./practice/python/running-out-of-room) | Python | Medium | 2026-12-24 |
 | [Three for the Money](./practice/spark/three-for-the-money) | Spark | Hard | 2026-12-24 |
 | [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-12-24 |
