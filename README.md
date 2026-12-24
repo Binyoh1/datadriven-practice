@@ -79,7 +79,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [First Among Results](./practice/sql/first-among-results) | SQL | Hard | 2026-12-17 |
 | [The Price of Attention](./practice/spark/the-price-of-attention) | Spark | Easy | 2026-12-17 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
-| [Profitable Categories by Price](./practice/spark/profitable-categories-by-price) | Spark | Easy | 2026-12-16 |
+| [Shelf Esteem](./practice/spark/shelf-esteem) | Spark | Easy | 2026-12-16 |
 | [Shelf Esteem](./practice/sql/shelf-esteem) | SQL | Easy | 2026-12-16 |
 | [Expensive Neighbors](./practice/spark/expensive-neighbors) | Spark | Easy | 2026-12-16 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-16 |

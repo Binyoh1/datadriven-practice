@@ -1,8 +1,8 @@
-# Profitable Categories by Price
+# Shelf Esteem
 
-*The most profitable categories.*
+*Three stars still gets you featured*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/profitable_categories_by_price)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/shelf_esteem)
 
 ## How it went
 
