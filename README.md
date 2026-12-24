@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-16 |
 | [Back to Our Roots](./practice/python/back-to-our-roots) | Python | Medium | 2026-12-16 |
 | [The Second Summit](./practice/python/the-second-summit) | Python | Easy | 2026-12-15 |
-| [The Price Bander](./practice/python/the-price-bander) | Python | Easy | 2026-12-15 |
+| [The Price of Status](./practice/python/the-price-of-status) | Python | Easy | 2026-12-15 |
 | [Down the Signal Chain](./practice/python/down-the-signal-chain) | Python | Easy | 2026-12-15 |
 | [The Line Cutter](./practice/python/the-line-cutter) | Python | Easy | 2026-12-15 |
 | [Nothing New to Report](./practice/python/nothing-new-to-report) | Python | Easy | 2026-12-15 |

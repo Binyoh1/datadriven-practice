@@ -1,8 +1,8 @@
-# The Price Bander
+# The Price of Status
 
-*Different prices, different treatment.*
+*50 bucks makes anything fancy*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_price_bander)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_price_of_status)
 
 ## How it went
 
