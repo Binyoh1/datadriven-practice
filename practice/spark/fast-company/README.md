@@ -1,8 +1,8 @@
-# Fastest Regions by Latency
+# Fast Company
 
-*The fastest regions. Benchmarked.*
+*The slow pages weren't invited*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/fastest_regions_by_latency)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/fast_company)
 
 ## How it went
 
