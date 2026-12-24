@@ -264,7 +264,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Speed and Substance](./practice/sql/speed-and-substance) | SQL | Hard | 2026-11-30 |
 | [The Steady Few](./practice/spark/the-steady-few) | Spark | Medium | 2026-11-30 |
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-11-30 |
-| [The Single Bit](./practice/python/the-single-bit) | Python | Easy | 2026-11-30 |
+| [Raised by Twos](./practice/python/raised-by-twos) | Python | Easy | 2026-11-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-11-30 |
 | [Slow Pulse](./practice/spark/slow-pulse) | Spark | Hard | 2026-11-29 |
 | [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-11-29 |
