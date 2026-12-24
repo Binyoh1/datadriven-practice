@@ -1,8 +1,8 @@
-# Quantile Calculator
+# Somewhere in Between
 
-*Mark the boundary value at a given point.*
+*Both neighbors are a little right*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/quantile_calculator)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/somewhere_in_between)
 
 ## How it went
 

@@ -145,7 +145,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Face Value](./practice/python/face-value) | Python | Medium | 2026-12-10 |
 | [The Top Reviewer](./practice/python/the-top-reviewer) | Python | Medium | 2026-12-10 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-12-10 |
-| [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-10 |
+| [Somewhere in Between](./practice/python/somewhere-in-between) | Python | Hard | 2026-12-10 |
 | [Double Lives](./practice/spark/double-lives) | Spark | Medium | 2026-12-10 |
 | [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-12-10 |
 | [Ebb and Flow](./practice/spark/ebb-and-flow) | Spark | Hard | 2026-12-09 |
