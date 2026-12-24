@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-12-19 |
 | [Assigned Seats](./practice/python/assigned-seats) | Python | Easy | 2026-12-19 |
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-12-19 |
-| [Spending Tiers](./practice/spark/spending-tiers) | Spark | Medium | 2026-12-18 |
+| [The Usual Spenders](./practice/spark/the-usual-spenders) | Spark | Medium | 2026-12-18 |
 | [The Usual Spenders](./practice/sql/the-usual-spenders) | SQL | Medium | 2026-12-18 |
 | [Kings of the Calendar](./practice/spark/kings-of-the-calendar) | Spark | Hard | 2026-12-18 |
 | [Kings of the Calendar](./practice/sql/kings-of-the-calendar) | SQL | Hard | 2026-12-18 |
