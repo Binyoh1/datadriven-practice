@@ -209,7 +209,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-12-06 |
 | [Same as a Minute Ago](./practice/python/same-as-a-minute-ago) | Python | Hard | 2026-12-05 |
 | [Transaction Share of User Spend](./practice/spark/transaction-share-of-user-spend) | Spark | Medium | 2026-12-05 |
-| [Transaction Share of User Spend](./practice/sql/transaction-share-of-user-spend) | SQL | Medium | 2026-12-05 |
+| [Worth Its Weight](./practice/sql/worth-its-weight) | SQL | Medium | 2026-12-05 |
 | [Regional Sales Growth QoQ](./practice/spark/regional-sales-growth-qoq) | Spark | Hard | 2026-12-05 |
 | [Regional Sales Growth QoQ](./practice/sql/regional-sales-growth-qoq) | SQL | Hard | 2026-12-05 |
 | [The First of Their Kind](./practice/python/the-first-of-their-kind) | Python | Hard | 2026-12-04 |
