@@ -211,7 +211,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Worth Its Weight](./practice/spark/worth-its-weight) | Spark | Medium | 2026-12-05 |
 | [Worth Its Weight](./practice/sql/worth-its-weight) | SQL | Medium | 2026-12-05 |
 | [Regional Sales Growth QoQ](./practice/spark/regional-sales-growth-qoq) | Spark | Hard | 2026-12-05 |
-| [Regional Sales Growth QoQ](./practice/sql/regional-sales-growth-qoq) | SQL | Hard | 2026-12-05 |
+| [When the Weather Turns](./practice/sql/when-the-weather-turns) | SQL | Hard | 2026-12-05 |
 | [The First of Their Kind](./practice/python/the-first-of-their-kind) | Python | Hard | 2026-12-04 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-12-04 |
 | [Mixed Signals](./practice/python/mixed-signals) | Python | Easy | 2026-12-04 |

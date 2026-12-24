@@ -1,8 +1,8 @@
-# Regional Sales Growth QoQ
+# When the Weather Turns
 
-*Quarter-over-quarter growth. Region by region.*
+*We knew these shoppers before Christmas*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/regional_sales_growth_qoq)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/when_the_weather_turns)
 
 ## How it went
 
