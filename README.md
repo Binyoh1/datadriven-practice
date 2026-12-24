@@ -473,7 +473,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
 | [Heard You the First Time](./practice/spark/heard-you-the-first-time) | Spark | Medium | 2026-10-31 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-10-31 |
-| [Retailer Data Warehouse Design](./practice/data_modeling/retailer-data-warehouse-design) | Data Modeling | Medium | 2026-10-31 |
+| [The Usual Customers](./practice/data_modeling/the-usual-customers) | Data Modeling | Medium | 2026-10-31 |
 | [Slow to Answer](./practice/spark/slow-to-answer) | Spark | Medium | 2026-10-31 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-31 |
 | [Rock Bottom](./practice/spark/rock-bottom) | Spark | Medium | 2026-10-31 |
