@@ -1,8 +1,8 @@
-# Cost Density Extremes
+# Local Weather
 
-*Some regions pack more cost per node than others.*
+*Our cheapest cloud is expensive elsewhere*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/cost_density_extremes)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/local_weather)
 
 ## How it went
 
