@@ -137,7 +137,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Signs of Life](./practice/spark/signs-of-life) | Spark | Easy | 2026-12-11 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-12-11 |
 | [Department Snapshot](./practice/spark/department-snapshot) | Spark | Easy | 2026-12-11 |
-| [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-12-11 |
+| [Left Blank](./practice/sql/left-blank) | SQL | Easy | 2026-12-11 |
 | [Early Retirement](./practice/spark/early-retirement) | Spark | Medium | 2026-12-11 |
 | [Early Retirement](./practice/sql/early-retirement) | SQL | Medium | 2026-12-11 |
 | [Know Your Place](./practice/python/know-your-place) | Python | Medium | 2026-12-10 |
