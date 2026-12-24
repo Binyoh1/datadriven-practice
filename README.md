@@ -504,7 +504,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The High and the Low](./practice/sql/the-high-and-the-low) | SQL | Hard | 2026-10-25 |
 | [Fast Company](./practice/spark/fast-company) | Spark | Easy | 2026-10-24 |
 | [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-10-24 |
-| [Feature Vote Winner](./practice/spark/feature-vote-winner) | Spark | Hard | 2026-10-24 |
+| [Before the Sweep](./practice/spark/before-the-sweep) | Spark | Hard | 2026-10-24 |
 | [Before the Sweep](./practice/sql/before-the-sweep) | SQL | Hard | 2026-10-24 |
 | [One and the Same](./practice/spark/one-and-the-same) | Spark | Medium | 2026-10-23 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |

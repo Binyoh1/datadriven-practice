@@ -1,8 +1,8 @@
-# Feature Vote Winner
+# Before the Sweep
 
-*Users voted with their clicks. Who won?*
+*Feature flags get one last check*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/feature_vote_winner)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/before_the_sweep)
 
 ## How it went
 
