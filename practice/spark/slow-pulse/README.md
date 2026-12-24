@@ -1,8 +1,8 @@
-# Service Reliability Tiers
+# Slow Pulse
 
-*Reliability tiers. Based on uptime.*
+*Everyone suspects the slow server*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/service_reliability_tiers)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/slow_pulse)
 
 ## How it went
 

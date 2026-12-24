@@ -266,7 +266,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Steady Few](./practice/sql/the-steady-few) | SQL | Medium | 2026-11-30 |
 | [The Single Bit](./practice/python/the-single-bit) | Python | Easy | 2026-11-30 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-11-30 |
-| [Service Reliability Tiers](./practice/spark/service-reliability-tiers) | Spark | Hard | 2026-11-29 |
+| [Slow Pulse](./practice/spark/slow-pulse) | Spark | Hard | 2026-11-29 |
 | [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-11-29 |
 | [Worth the Click](./practice/spark/worth-the-click) | Spark | Medium | 2026-11-29 |
 | [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-11-29 |
