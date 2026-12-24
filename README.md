@@ -397,7 +397,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-11-19 |
 | [Back for More](./practice/spark/back-for-more) | Spark | Easy | 2026-11-18 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-18 |
-| [The Sales Architecture](./practice/data_modeling/the-sales-architecture) | Data Modeling | Easy | 2026-11-17 |
+| [Where the Money Came From](./practice/data_modeling/where-the-money-came-from) | Data Modeling | Easy | 2026-11-17 |
 | [Closing Ranks](./practice/python/closing-ranks) | Python | Medium | 2026-11-17 |
 | [Where Quality Breaks](./practice/spark/where-quality-breaks) | Spark | Medium | 2026-11-17 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-17 |
