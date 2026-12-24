@@ -1,8 +1,8 @@
-# New vs Returning User Share
+# Fresh Faces
 
-*Fresh faces versus familiar ones.*
+*This month's crowd looks awfully familiar*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/new_vs_returning_user_share)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/fresh_faces)
 
 ## How it went
 
