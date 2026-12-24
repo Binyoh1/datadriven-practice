@@ -63,7 +63,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-12-18 |
 | [Did We Actually Make Money?](./practice/spark/did-we-actually-make-money) | Spark | Medium | 2026-12-18 |
 | [Endpoint Performance Report](./practice/spark/endpoint-performance-report) | Spark | Medium | 2026-12-18 |
-| [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-12-18 |
+| [Heavy Traffic](./practice/sql/heavy-traffic) | SQL | Medium | 2026-12-18 |
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-12-18 |
 | [The Heaviest Basket](./practice/python/the-heaviest-basket) | Python | Easy | 2026-12-18 |
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-12-17 |
