@@ -273,7 +273,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [DQ Fail Rate by Table](./practice/spark/dq-fail-rate-by-table) | Spark | Medium | 2026-11-29 |
 | [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-11-29 |
 | [Campaigns With Most Clicks](./practice/spark/campaigns-with-most-clicks) | Spark | Easy | 2026-11-29 |
-| [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-11-29 |
+| [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-11-29 |
 | [The First Door](./practice/spark/the-first-door) | Spark | Medium | 2026-11-29 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
 | [The Portfolio](./practice/python/the-portfolio) | Python | Hard | 2026-11-28 |
