@@ -498,7 +498,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Person They Were Then](./practice/data_modeling/the-person-they-were-then) | Data Modeling | Medium | 2026-10-27 |
 | [Anatomy of a Crash](./practice/spark/anatomy-of-a-crash) | Spark | Medium | 2026-10-27 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-27 |
-| [Pipeline Overhead by Environment](./practice/spark/pipeline-overhead-by-environment) | Spark | Medium | 2026-10-26 |
+| [The Weight of Failure](./practice/spark/the-weight-of-failure) | Spark | Medium | 2026-10-26 |
 | [The Weight of Failure](./practice/sql/the-weight-of-failure) | SQL | Medium | 2026-10-26 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-10-26 |
 | [Nobody's Pager](./practice/spark/nobody-s-pager) | Spark | Easy | 2026-10-25 |
