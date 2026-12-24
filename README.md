@@ -269,7 +269,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Service Reliability Tiers](./practice/spark/service-reliability-tiers) | Spark | Hard | 2026-11-29 |
 | [Service Reliability Tiers](./practice/sql/service-reliability-tiers) | SQL | Hard | 2026-11-29 |
 | [Top Campaign by User Revenue](./practice/spark/top-campaign-by-user-revenue) | Spark | Medium | 2026-11-29 |
-| [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-11-29 |
+| [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-11-29 |
 | [DQ Fail Rate by Table](./practice/spark/dq-fail-rate-by-table) | Spark | Medium | 2026-11-29 |
 | [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-11-29 |
 | [Fame and Fortune](./practice/spark/fame-and-fortune) | Spark | Easy | 2026-11-29 |
