@@ -254,7 +254,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-12-01 |
 | [A Cloud for All Seasons](./practice/spark/a-cloud-for-all-seasons) | Spark | Medium | 2026-12-01 |
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-12-01 |
-| [Consistent High-Quantity Revenue](./practice/spark/consistent-high-quantity-revenue) | Spark | Medium | 2026-11-30 |
+| [Never Just One](./practice/spark/never-just-one) | Spark | Medium | 2026-11-30 |
 | [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-11-30 |
 | [Local Weather](./practice/spark/local-weather) | Spark | Hard | 2026-11-30 |
 | [Local Weather](./practice/sql/local-weather) | SQL | Hard | 2026-11-30 |
