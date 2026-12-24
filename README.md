@@ -422,7 +422,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Follow the Money](./practice/spark/follow-the-money) | Spark | Easy | 2026-11-14 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-14 |
-| [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
+| [Sky High](./practice/spark/sky-high) | Spark | Medium | 2026-11-13 |
 | [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-13 |
 | [Holding Pressure](./practice/python/holding-pressure) | Python | Hard | 2026-11-13 |
 | [The Table That Lies](./practice/data_modeling/the-table-that-lies) | Data Modeling | Easy | 2026-11-12 |
