@@ -1,6 +1,6 @@
 # Absent Without Leave
 
-*Between the first name and the last, the ones who never showed. Account for them.*
+*Not every number reported for duty*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/absent_without_leave)
 
