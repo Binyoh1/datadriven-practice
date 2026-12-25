@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-25 |
 | [The Understudies](./practice/spark/the-understudies) | Spark | Easy | 2026-12-25 |
 | [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-12-24 |
