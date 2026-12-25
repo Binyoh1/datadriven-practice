@@ -1,6 +1,6 @@
 # Kings of the Calendar
 
-*Every month has a winner.*
+*Sell out and lose your crown*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/kings_of_the_calendar)
 
