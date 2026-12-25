@@ -1,6 +1,6 @@
 # The Line Cutter
 
-*Did everyone with an A-pass get through before the B-crowd arrived?*
+*Group B swears everyone waited*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_line_cutter)
 
