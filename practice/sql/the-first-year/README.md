@@ -1,6 +1,6 @@
 # The First Year
 
-*Activated early. A good sign.*
+*Come back before your anniversary*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_first_year)
 
