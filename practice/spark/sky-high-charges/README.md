@@ -1,6 +1,6 @@
 # Sky High Charges
 
-*The top five is getting crowded*
+*The top 5 is getting crowded*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/sky_high_charges)
 
