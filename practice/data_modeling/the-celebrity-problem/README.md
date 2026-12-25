@@ -1,6 +1,6 @@
 # The Celebrity Problem
 
-*One post. A million notifications. Something has to give.*
+*Her breakfast photo feeds 90 million*
 
 [Data Modeling · Medium · on DataDriven](https://datadriven.io/problems/the_celebrity_problem)
 
