@@ -8,17 +8,6 @@ non_transacting = (
     on='user_id',
     how="left_anti"
   )
-  .select(F.col('user_id'))
-  .distinct()
-)
-
-result = (
-  user_sessions
-  .join(
-    non_transacting,
-    on='user_id',
-    how="inner"
-  )
   .groupBy(
     F.date_format(F.col('session_start'), F.lit("yyyy-MM")).alias('session_month')
   )
