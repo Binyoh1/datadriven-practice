@@ -1,6 +1,6 @@
 # The Screens They Carry
 
-*One age cohort, and every kind of screen it reaches for.*
+*Turning 30 takes several chargers*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/the_screens_they_carry)
 
