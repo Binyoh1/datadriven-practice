@@ -1,6 +1,6 @@
 # The Sneaky Twins
 
-*They look different but they are the same inside.*
+*They scrambled their DNA to hide*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_sneaky_twins)
 
