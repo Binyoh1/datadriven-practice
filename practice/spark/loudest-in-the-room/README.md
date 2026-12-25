@@ -1,6 +1,6 @@
 # Loudest in the Room
 
-*Every day, a few endpoints carry the load. Surface them.*
+*A stray space stole the crown*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/loudest_in_the_room)
 
