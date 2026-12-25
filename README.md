@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Nothing in the Bag](./practice/sql/nothing-in-the-bag) | SQL | Hard | 2026-12-25 |
 | [Double or Nothing](./practice/spark/double-or-nothing) | Spark | Hard | 2026-12-25 |
 | [Double or Nothing](./practice/sql/double-or-nothing) | SQL | Hard | 2026-12-25 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-25 |
