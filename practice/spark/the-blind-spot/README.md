@@ -1,6 +1,6 @@
 # The Blind Spot
 
-*Two coworkers saw what you missed*
+*2 coworkers saw what you missed*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/the_blind_spot)
 
