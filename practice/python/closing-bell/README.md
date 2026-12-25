@@ -1,6 +1,6 @@
 # Closing Bell
 
-*Every share you own, priced at today's close. Tally the gains.*
+*Today decides if you bought well*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/closing_bell)
 
