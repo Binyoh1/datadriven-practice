@@ -1,6 +1,6 @@
 # Both Sides of the Shelf
 
-*A key for reading, a key for writing. Find who was handed both.*
+*You cannot merge just one token*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/both_sides_of_the_shelf)
 
