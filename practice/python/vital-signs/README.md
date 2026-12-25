@@ -1,6 +1,6 @@
 # Vital Signs
 
-*The score on the dashboard only has so much room to move.*
+*You can only flatline so hard*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/vital_signs)
 
