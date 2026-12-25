@@ -1,8 +1,5 @@
 def nth_highest_level(readings, n):
-  dedup = []
-  for r in readings:
-    if r not in dedup:
-      dedup.append(r)
+  dedup = list(set(readings))
   sorted_dedup = sorted(dedup, reverse=True)
   
   if len(sorted_dedup) < n:
