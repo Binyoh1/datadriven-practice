@@ -1,6 +1,6 @@
 # The Portfolio
 
-*Count every bed under a name. The largest holdings rise first.*
+*Enough bunk beds beat a mansion*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_portfolio)
 
