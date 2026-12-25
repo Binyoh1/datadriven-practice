@@ -1,6 +1,6 @@
 # The Disputed Fare
 
-*One charge is hiding two rides*
+*One charge is hiding 2 rides*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_disputed_fare)
 
