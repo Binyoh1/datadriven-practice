@@ -1,6 +1,6 @@
 # The First of Their Kind
 
-*When the same record arrives twice, only the first one survives.*
+*We already have one of you*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_first_of_their_kind)
 
