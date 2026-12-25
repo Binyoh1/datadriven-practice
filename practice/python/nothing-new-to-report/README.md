@@ -1,6 +1,6 @@
 # Nothing New to Report
 
-*Old news is filling the silence*
+*Monday covered for Tuesday and Wednesday*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/nothing_new_to_report)
 
