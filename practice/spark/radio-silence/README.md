@@ -1,6 +1,6 @@
 # Radio Silence
 
-*Some codebases stop speaking for too long.*
+*Somewhere between two commits everyone vanished*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/radio_silence)
 
