@@ -1,6 +1,6 @@
 # Faces in the Crowd
 
-*New arrivals keep showing up. Count the ones you have not seen yet.*
+*You are only a stranger once*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/faces_in_the_crowd)
 
