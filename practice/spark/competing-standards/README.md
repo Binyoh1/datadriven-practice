@@ -1,6 +1,6 @@
 # Competing Standards
 
-*Every framework has a star model.*
+*Popular frameworks still have to perform*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/competing_standards)
 
