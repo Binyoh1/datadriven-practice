@@ -1,6 +1,6 @@
 # The Opening Run
 
-*Before the tuning, before the records. What the first pass carried home.*
+*Your first shift set the bar*
 
 [Spark · Easy · on DataDriven](https://datadriven.io/problems/the_opening_run)
 
