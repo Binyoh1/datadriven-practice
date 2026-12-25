@@ -1,6 +1,6 @@
 # Down the Line
 
-*Load has to keep moving. Pass it down the line.*
+*Last in line just got lucky*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/down_the_line)
 
