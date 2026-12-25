@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fast Enough](./practice/spark/fast-enough) | Spark | Medium | 2026-12-25 |
 | [Fast Enough](./practice/sql/fast-enough) | SQL | Medium | 2026-12-25 |
 | [Nothing in the Bag](./practice/spark/nothing-in-the-bag) | Spark | Hard | 2026-12-25 |
 | [Nothing in the Bag](./practice/sql/nothing-in-the-bag) | SQL | Hard | 2026-12-25 |
