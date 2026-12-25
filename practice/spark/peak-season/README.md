@@ -1,6 +1,6 @@
 # Peak Season
 
-*One region, one month. Peak profit.*
+*Finance crowned a month without checking*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/peak_season)
 
