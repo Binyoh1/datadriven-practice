@@ -1,6 +1,6 @@
 # Familiar Faces
 
-*The same signals keep coming back. Count how often they meet.*
+*Production has seen this one before*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/familiar_faces)
 
