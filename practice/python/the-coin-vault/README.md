@@ -1,6 +1,6 @@
 # The Coin Vault
 
-*Exact change only - and you want to use as few coins as possible.*
+*Big coins always leave first*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_coin_vault)
 
