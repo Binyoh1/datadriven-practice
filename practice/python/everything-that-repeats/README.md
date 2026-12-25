@@ -1,6 +1,6 @@
 # Everything That Repeats
 
-*Say it once, then say how many times it stayed.*
+*One of a kind still counts*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/everything_that_repeats)
 
