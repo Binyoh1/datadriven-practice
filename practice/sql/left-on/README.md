@@ -1,6 +1,6 @@
 # Left On
 
-*Some switches never got flipped back.*
+*The temporary switch just turned three*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/left_on)
 
