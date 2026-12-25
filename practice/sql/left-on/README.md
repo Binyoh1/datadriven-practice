@@ -1,6 +1,6 @@
 # Left On
 
-*The temporary switch just turned three*
+*Temporary was over 2 years ago*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/left_on)
 
