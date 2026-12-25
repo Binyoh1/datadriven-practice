@@ -1,6 +1,6 @@
 # Only Here
 
-*Exclusive to one source. Missing from the other.*
+*Money knows things clicks never will*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/only_here)
 
