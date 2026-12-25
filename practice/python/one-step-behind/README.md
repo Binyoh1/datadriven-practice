@@ -1,6 +1,6 @@
 # One Step Behind
 
-*What came before this row?*
+*Only the first reading sits alone*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/one_step_behind)
 
