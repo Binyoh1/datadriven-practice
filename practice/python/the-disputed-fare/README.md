@@ -1,6 +1,6 @@
 # The Disputed Fare
 
-*One charge, two legs. Finance needs to know which two.*
+*One charge is hiding two rides*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_disputed_fare)
 
