@@ -1,6 +1,6 @@
 # The Warm Edges
 
-*Some edges keep the cache warm. Measure what they carry.*
+*Cold servers need not apply*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/the_warm_edges)
 
