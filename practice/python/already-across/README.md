@@ -1,6 +1,6 @@
 # Already Across
 
-*The notice came twice. The work is owed once.*
+*Some files beat the movers there*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/already_across)
 
