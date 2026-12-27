@@ -3,5 +3,8 @@ SELECT
   p.product_name,
   p.category
 FROM products p
-LEFT JOIN transactions t ON p.product_id = t.product_id
-WHERE t.product_id IS NULL
+WHERE NOT EXISTS (
+  SELECT 1
+  FROM transactions t
+  WHERE t.product_id = p.product_id
+)

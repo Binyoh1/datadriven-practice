@@ -12,7 +12,7 @@
 | Accepted | on the first submission |
 | Time | 21 min |
 | Hints | none |
-| Query complexity | O(n), the optimum is O(n²) |
+| Query complexity | O(n²), optimal |
 | Concepts | Query Basics, Filtering |
 
 The accepted solution is in [`solution.sql`](./solution.sql).
