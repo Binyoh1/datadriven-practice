@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-12-27 |
 | [The Loudest Voice](./practice/python/the-loudest-voice) | Python | Medium | 2026-12-27 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-27 |
 | [The Quiet Shelf](./practice/spark/the-quiet-shelf) | Spark | Hard | 2026-12-27 |
