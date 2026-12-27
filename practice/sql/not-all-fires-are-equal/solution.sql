@@ -10,3 +10,4 @@ FROM alert_events a
 JOIN valid_svc v ON a.svc_name = v.svc_name
   AND YEAR(a.fired_at) = 2026
 GROUP BY LOWER(a.severity)
+HAVING COUNT(alert_id) > 1
