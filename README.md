@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Not All Fires Are Equal](./practice/spark/not-all-fires-are-equal) | Spark | Medium | 2026-12-27 |
 | [Not All Fires Are Equal](./practice/sql/not-all-fires-are-equal) | SQL | Medium | 2026-12-27 |
 | [Price Check](./practice/spark/price-check) | Spark | Medium | 2026-12-27 |
 | [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-12-27 |
