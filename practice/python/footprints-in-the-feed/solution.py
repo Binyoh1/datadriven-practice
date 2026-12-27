@@ -1,5 +1,4 @@
 def aggregate_trades(lines: list[str]) -> list:
-  result = []
   date_bytes = {}
   date_exchange = {}
   for line in lines:
