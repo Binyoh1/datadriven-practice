@@ -1,6 +1,6 @@
 # Both Ways
 
-*Refunds never check the calendar*
+*Some money walks back out*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/both_ways)
 
