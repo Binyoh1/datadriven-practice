@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-12-27 |
 | [Once Upon a Word](./practice/python/once-upon-a-word) | Python | Medium | 2026-12-27 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-12-27 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-12-27 |
