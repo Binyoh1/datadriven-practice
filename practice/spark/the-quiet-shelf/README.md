@@ -2,7 +2,7 @@
 
 *Dust was their only customer*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_shelf)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_shelf)
 
 ## How it went
 
