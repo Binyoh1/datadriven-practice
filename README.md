@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Nothing in the Bag](./practice/sql/nothing-in-the-bag) | SQL | Hard | 2026-12-25 |
 | [Double or Nothing](./practice/spark/double-or-nothing) | Spark | Hard | 2026-12-25 |
 | [Double or Nothing](./practice/sql/double-or-nothing) | SQL | Hard | 2026-12-25 |
-| [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-25 |
+| [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Easy | 2026-12-25 |
 | [The Understudies](./practice/spark/the-understudies) | Spark | Easy | 2026-12-25 |
 | [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-12-24 |
