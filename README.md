@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Loudest Voice](./practice/python/the-loudest-voice) | Python | Medium | 2026-12-27 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-27 |
 | [The Quiet Shelf](./practice/spark/the-quiet-shelf) | Spark | Hard | 2026-12-27 |
-| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-27 |
+| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-27 |
 | [The Long Way Down](./practice/python/the-long-way-down) | Python | Easy | 2026-12-26 |
 | [Nobody's Byline](./practice/spark/nobody-s-byline) | Spark | Easy | 2026-12-26 |
 | [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Easy | 2026-12-26 |
