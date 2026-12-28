@@ -4,7 +4,7 @@ WITH salary_ranking AS (
     employee_id,
     emp_name,
     salary,
-    ROW_NUMBER() OVER (
+    RANK() OVER (
       PARTITION BY department
       ORDER BY salary DESC
     ) AS salary_rank
