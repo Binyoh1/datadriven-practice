@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |
 | [Raise Season](./practice/spark/raise-season) | Spark | Medium | 2026-12-28 |
 | [Raise Season](./practice/sql/raise-season) | SQL | Medium | 2026-12-28 |
 | [The Big Screen Crowd](./practice/spark/the-big-screen-crowd) | Spark | Medium | 2026-12-27 |
