@@ -2,7 +2,7 @@
 
 *Our lift robot is under orders*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_long_way_down)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_long_way_down)
 
 ## How it went
 
