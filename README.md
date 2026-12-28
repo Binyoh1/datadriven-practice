@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-23 |
 | [Peak Season](./practice/spark/peak-season) | Spark | Hard | 2026-12-23 |
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-12-23 |
-| [The Highest Draw](./practice/python/the-highest-draw) | Python | Medium | 2026-12-23 |
+| [The Highest Draw](./practice/python/the-highest-draw) | Python | Hard | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/spark/many-receipts-few-faces) | Spark | Easy | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [Lines on the Map](./practice/spark/lines-on-the-map) | Spark | Medium | 2026-12-22 |
