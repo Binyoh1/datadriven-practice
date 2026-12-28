@@ -71,7 +71,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-12-21 |
 | [Pride of Place](./practice/spark/pride-of-place) | Spark | Medium | 2026-12-21 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-12-21 |
-| [Just Looking](./practice/spark/just-looking) | Spark | Easy | 2026-12-21 |
+| [Just Looking](./practice/spark/just-looking) | Spark | Medium | 2026-12-21 |
 | [Just Looking](./practice/sql/just-looking) | SQL | Medium | 2026-12-21 |
 | [A History of Alarm](./practice/spark/a-history-of-alarm) | Spark | Hard | 2026-12-20 |
 | [A History of Alarm](./practice/sql/a-history-of-alarm) | SQL | Hard | 2026-12-20 |

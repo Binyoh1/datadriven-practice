@@ -2,7 +2,7 @@
 
 *That's what the TV buyers said*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/just_looking)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/just_looking)
 
 ## How it went
 
