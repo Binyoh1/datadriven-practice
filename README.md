@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 | [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-12-24 |
 | [The First Year](./practice/spark/the-first-year) | Spark | Hard | 2026-12-24 |
 | [The First Year](./practice/sql/the-first-year) | SQL | Hard | 2026-12-24 |
-| [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Medium | 2026-12-24 |
+| [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Hard | 2026-12-24 |
 | [The Loudest Rooms](./practice/spark/the-loudest-rooms) | Spark | Medium | 2026-12-23 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-12-23 |
 | [Short Staffed](./practice/spark/short-staffed) | Spark | Hard | 2026-12-23 |
