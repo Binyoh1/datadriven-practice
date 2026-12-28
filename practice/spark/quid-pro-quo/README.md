@@ -2,7 +2,7 @@
 
 *Friends don't let friends fail review*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/quid_pro_quo)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/quid_pro_quo)
 
 ## How it went
 
