@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What Monday Remembers](./practice/spark/what-monday-remembers) | Spark | Medium | 2026-12-29 |
 | [What Monday Remembers](./practice/sql/what-monday-remembers) | SQL | Medium | 2026-12-29 |
 | [Second in Line](./practice/python/second-in-line) | Python | Easy | 2026-12-28 |
 | [Raise Season](./practice/spark/raise-season) | Spark | Medium | 2026-12-28 |
