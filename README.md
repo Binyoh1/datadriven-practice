@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-12-30 |
 | [Actually Available](./practice/spark/actually-available) | Spark | Easy | 2026-12-30 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-30 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-30 |
