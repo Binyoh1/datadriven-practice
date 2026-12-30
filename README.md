@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Actually Available](./practice/spark/actually-available) | Spark | Easy | 2026-12-30 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-30 |
 | [Active Duo](./practice/spark/active-duo) | Spark | Easy | 2026-12-30 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-30 |
