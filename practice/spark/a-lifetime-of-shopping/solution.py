@@ -11,7 +11,7 @@ result = (
   .agg(
     F.min('transaction_date').alias('first_purchase'),
     F.max('transaction_date').alias('latest_purchase'),
-    F.sum('total_amount').alias('lifetime_spend')
+    F.round(F.sum('total_amount'), 2).alias('lifetime_spend')
   )
   .orderBy(F.asc('username'))
 )
