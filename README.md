@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Portrait of the Ordinary](./practice/python/portrait-of-the-ordinary) | Python | Easy | 2026-12-31 |
 | [One Rung Down](./practice/spark/one-rung-down) | Spark | Medium | 2026-12-31 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [A Lifetime of Shopping](./practice/spark/a-lifetime-of-shopping) | Spark | Easy | 2026-12-30 |
