@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Age of Discovery](./practice/spark/age-of-discovery) | Spark | Hard | 2026-12-31 |
 | [Age of Discovery](./practice/sql/age-of-discovery) | SQL | Hard | 2026-12-31 |
 | [Portrait of the Ordinary](./practice/python/portrait-of-the-ordinary) | Python | Easy | 2026-12-31 |
 | [One Rung Down](./practice/spark/one-rung-down) | Spark | Medium | 2026-12-31 |
