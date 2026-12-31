@@ -7,4 +7,3 @@ GROUP BY
   region,
   role
 HAVING COUNT(DISTINCT SPLIT_PART(hostname, '-', 1)) > 1
-ORDER BY hostname_count DESC
