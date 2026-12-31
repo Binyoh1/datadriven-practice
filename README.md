@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/binyoh), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2026-12-31 |
 | [Capital Offenses](./practice/spark/capital-offenses) | Spark | Hard | 2026-12-31 |
 | [Capital Offenses](./practice/sql/capital-offenses) | SQL | Hard | 2026-12-31 |
 | [Age of Discovery](./practice/spark/age-of-discovery) | Spark | Hard | 2026-12-31 |
