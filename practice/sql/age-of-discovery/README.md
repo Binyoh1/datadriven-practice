@@ -12,7 +12,7 @@
 | Accepted | on the first submission |
 | Time | 13 min |
 | Hints | none |
-| Query complexity | O(n), the optimum is O(n log n) |
+| Query complexity | O(n log n), optimal |
 | Concepts | Conditional Logic, Conditional Aggregation, Counting, Grouping, Inner Joins, Null Handling, Query Basics, Sums & Averages |
 
 The accepted solution is in [`solution.sql`](./solution.sql).

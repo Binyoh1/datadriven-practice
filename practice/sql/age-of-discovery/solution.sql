@@ -10,3 +10,4 @@ FROM users u
 JOIN search_queries sq ON u.user_id = sq.user_id
   AND u.age_bucket IS NOT NULL
 GROUP BY u.age_bucket
+ORDER BY u.age_bucket
