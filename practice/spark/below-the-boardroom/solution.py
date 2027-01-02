@@ -1,18 +1,15 @@
 import pyspark.sql.functions as F
+from pyspark.sql.window import Window
 
-third_highest = (
-  employees
-  .select(F.col('salary').alias('third_highest'))
-  .distinct()
-  .orderBy(F.desc('third_highest'))
-  .limit(3)
-  .offset(2)
-)
+ws_salary_rank = Window.orderBy(F.desc('salary'))
 
 result = (
   employees
-  .crossJoin(third_highest)
-  .filter(F.col('salary') == F.col('third_highest'))
+  .withColumn(
+    'salary_rank',
+    F.dense_rank().over(ws_salary_rank)
+  )
+  .filter(F.col('salary_rank') == 3)
   .select(
     F.col('employee_id'),
     F.col('emp_name'),
