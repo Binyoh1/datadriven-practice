@@ -3,12 +3,13 @@ SELECT
   emp_name, 
   department,
   salary
-FROM employees
-WHERE salary = (
-  SELECT DISTINCT
-    salary
+FROM (
+  SELECT 
+    employee_id,
+    emp_name,
+    department,
+    salary,
+    DENSE_RANK() OVER (ORDER BY salary DESC) AS salary_rank
   FROM employees
-  ORDER BY salary DESC
-  OFFSET 2
-  LIMIT 1
 )
+WHERE salary_rank = 3
